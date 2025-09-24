@@ -1,0 +1,14 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are overwhelmingly composed of punctuation marks, punctuation combinations, or very short function words ('or'). Many inputs include variations in leading spaces or different types of dashes ('-', '–', '—').
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Punctuation-to-Punctuation Mapping**: The dominant pattern is that punctuation-based inputs map to other punctuation marks, symbols, or variations/combinations of the input characters. This includes:
+    *   **Dashes/Hyphens**: Inputs like ' -', ' –', '—', and '-""' all map to various forms of dashes, hyphens, or quotation marks combined with hyphens, often including the input itself and closely related forms.
+    *   **Colons**: Inputs ':', '):', and ':""' map to various colon-related symbols, often including common emoticons or special characters like '™:'.
+    *   **Parentheses/Brackets**: Inputs like '""),', '),', and '.).' map to different combinations of parentheses, brackets, periods, and other symbols, often including unicode symbols like '®'.
+2.  **Self-Reference and Variants**: Many output lists contain the input string itself or its very close textual variants (e.g., ':', ' -', ')-', ' or', ' –', '):', '.).', '-""', ':""', ' —' all contain their input string or a direct stylistic variant). This indicates a transformation or lookup primarily within the domain of text characters.
+3.  **Semantic/Logical Mapping for Words**: The single word input ' or' maps to itself in different casings and its logical operator equivalent ('||'), demonstrating a semantic/logical mapping for linguistic inputs.
+4.  **Sensitivity to Exact String**: The mappings are precise based on the exact input string, including leading spaces and specific dash types, leading to distinct output sets even for visually similar inputs (e.g., '-', '–', '—').
+
+Overall, the function appears to categorize inputs primarily as either punctuation/symbols or very short function words and then provides a list of textually or logically related variants.","The input strings are predominantly punctuation marks or combinations thereof, along with one short function word, featuring variations in leading spaces and character types.","The function maps punctuation-based input strings to other related punctuation marks, symbols, or textual variants, often including the input itself, while a short function word input maps to its logical equivalent, demonstrating a focus on character-level transformations and associations."

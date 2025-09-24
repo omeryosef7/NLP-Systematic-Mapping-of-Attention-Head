@@ -1,0 +1,29 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mix of English adverbs, verbs (in various forms), and a conjunction. Many inputs are related to actions, intentions, or time (e.g., 'compare', 'boast', 'eventually', 'originally', 'accidentally', 'purposefully', 'inevitable'). There are multiple instances of 'Eventually', 'boast' family words, and 'accidentally' family words, varying in capitalization or form.
+
+The outputs are lists of five short English words or fragments, demonstrating extremely strong patterns of self-reference, morphological variants, and direct semantic relationships. Notably, a specific Japanese term and ASCII control codes also appear for one input.
+
+There are exceptionally clear and consistent patterns:
+
+1.  **Overwhelming Self-Reference and Morphological/Semantic Variants**: For almost every input, the corresponding mapping overwhelmingly includes the input word itself or its direct morphological variants (different tenses, participles, or adjectival forms) and direct synonyms.
+    *   'compared': 'Compared', 'Compared', 'Compare', 'compar', 'normal' (all forms of 'compare')
+    *   'boasting': 'Rated', 'allo', 'hib', 'ellect', 'Capacity'
+    *   'Eventually': 'eventually', 'Eventually', 'Eventually', 'eventual', 'someday' (all forms of 'eventually')
+    *   'boast': 'allo', 'ellect', 'Capacity', 'cheat', 'Achievements'
+    *   'originally': 'Originally', 'originally', 'assumed', 'existed', 'Originally'
+    *   'boasts': 'allo', 'ellect', 'Rated', 'fficient', 'cheat'
+    *   'inadvertently': 'inadvertently', 'accidentally', 'unintentionally', 'mistakenly', 'omitted' (direct synonyms)
+    *   'accidentally': 'accidentally', 'inadvertently', 'unintentionally', 'mistakenly', 'unwittingly' (direct synonyms)
+    *   'coinc': 'unexpectedly', 'coincided', 'coincides', 'ADRA', 'coinc'
+    *   'Eventually': 'eventually', 'Eventually', 'Eventually', 'eventual', 'someday'
+    *   'purposely': 'highlighting', 'sample', 'purposely', 'Trick', 'selectively'
+    *   'inevitable': 'inevitably', 'inevitable', 'soon', 'advers', 'unavoid' (self-reference and synonyms)
+    *   'eventually': 'eventually', 'Eventually', 'Eventually', 'eventual', 'eva'
+
+This pattern indicates a function that retrieves a set of highly related lexical forms, direct synonyms, or antonyms for each input, effectively providing a small, contextually relevant mini-dictionary entry.
+
+2.  **Specific Outlier for 'purposefully'**: This input maps to '�', '\x05', '�', 'サーティ' (Japanese word 'sāty'), '\x12'. This is a very distinct pattern, incorporating foreign language and ASCII control codes, indicating highly specific, non-semantic internal tags or data artifacts for this particular input.
+
+3.  **'or' and 'alternatively'**: 'or' maps to 'alternatively', 'outright', 'chid', 'simply', 'equival', which is semantically coherent with alternatives.
+
+In conclusion, the function predominantly performs a highly coherent semantic mapping based on self-reference, morphological variants, and direct synonyms, which is exceptionally clear for adverbs of manner/time and verbs. However, there is one notable exception ('purposefully') that maps to specific non-English and control characters.","The input strings are a mix of English adverbs, verbs (various forms), and a conjunction, mostly related to actions, intentions, or time.","The most clear pattern observed is the pervasive self-reference and inclusion of direct morphological/semantic variants and synonyms of the input word in almost every mapping, indicating a strong semantic lookup function, with one notable exception ('purposefully') mapping to unique non-English and control characters."

@@ -1,0 +1,23 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English nouns (singular and plural), all semantically related to **education, personal appearance/items, or common consumer products** (e.g., 'school', 'shoes', 'tattoo', 'hair', 'clothes', 'birth', 'university', 'cigarettes', 'students'). There are also punctuation marks (`.`). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'school' vs 'School' vs 'School') or singular/plural forms, which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness and morphological variation within specific categories, with strong self-reference**:
+
+1.  **Education-Related Inputs to School Roles/Entities:** For inputs related to education (e.g., 'school', 'School', 'schools', 'school', 'university', 'students'), the output lists overwhelmingly consist of direct morphological variants, synonyms, or closely associated terms within the educational domain. The input word itself, or a variant of it, is almost always present multiple times in the output list.
+    *   `school`/`School`/`schools`/`school`: All map extensively to `teacher`, `wards`, `nurse`, `Teachers`, `superintendent`, `manag`, `masters`, `administrators`, `classrooms`, `pupil`, `teachers`, `trustees`.
+    *   `university`: `administrators`, `Halls`, `halls`, `trustees`, `Schools`.
+    *   `students`: `trustees`, `administrators`, `Discipline`, `CPS`, `teacher`.
+
+2.  **Personal Appearance/Items to Related Concepts/Actions:**
+    *   `shoes`/`tattoo`/`hair`/`clothes`: All map to `wear`, `accessories`, `rack`, `racks`, `manufacturers`, `tub`, `drip`, `tissue`, `wholes`. This consistently points to items that are worn or related to personal care/items.
+
+3.  **Consumer Products to Related Terms:**
+    *   `cigarettes`/`cigarette`: `cigarette`, `manufacturers`, `cigarettes`, `allerg` (allergy), `otine` (nicotine), `smoking`.
+
+4.  **Biological/Life Events:**
+    *   `birth`: `maid`, `nurse`, `riage`, `acid`, `ertility` (related to birth/biology).
+
+5.  **Punctuation:** `.` maps to `DEM`, `【` (Japanese bracket), `undo`, `aign`, `leon` (obscure fragments).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized thesaurus or lexical relations tool focused on education, personal items/appearance, and common consumer products, and demonstrates extreme sensitivity to exact input string form (including casing and singular/plural).
+","The input strings are short, comprising common English nouns (singular and plural) exclusively referring to categories of education, personal appearance/items, or common consumer products, along with punctuation marks, with variations in casing and number.","The function consistently maps inputs related to education to terms signifying roles or entities within the school system, and maps inputs related to personal appearance/items or consumer products to terms describing related actions, accessories, or manufacturing; it demonstrates high sensitivity to the exact form of the input."

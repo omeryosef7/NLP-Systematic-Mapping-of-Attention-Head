@@ -1,0 +1,1117 @@
+{
+  "head_0_0": {
+    "layer": 0,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_0_1": {
+    "layer": 0,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_0_2": {
+    "layer": 0,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_0_3": {
+    "layer": 0,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_0_4": {
+    "layer": 0,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_0_5": {
+    "layer": 0,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_0_6": {
+    "layer": 0,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_0_7": {
+    "layer": 0,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_1_0": {
+    "layer": 1,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_1_1": {
+    "layer": 1,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_1_2": {
+    "layer": 1,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_1_3": {
+    "layer": 1,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_1_4": {
+    "layer": 1,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_1_5": {
+    "layer": 1,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_1_6": {
+    "layer": 1,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_1_7": {
+    "layer": 1,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_2_0": {
+    "layer": 2,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_2_1": {
+    "layer": 2,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_2_2": {
+    "layer": 2,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_2_3": {
+    "layer": 2,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_2_4": {
+    "layer": 2,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_2_5": {
+    "layer": 2,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_2_6": {
+    "layer": 2,
+    "head": 6,
+    "good_clusters": [
+      {
+        "cluster_id": "threshold__overlap_false__thr_0.50_cluster_patterns/22",
+        "cluster_description": "Female First Names",
+        "score": 0.44,
+        "rank": 2,
+        "total_heads_in_cluster": 208,
+        "percentile": 99.51923076923077
+      },
+      {
+        "cluster_id": "threshold__overlap_false__thr_0.35_cluster_patterns/22",
+        "cluster_description": "Female First Names",
+        "score": 0.44,
+        "rank": 1,
+        "total_heads_in_cluster": 208,
+        "percentile": 100.0
+      },
+      {
+        "cluster_id": "threshold__overlap_true__thr_0.35_cluster_patterns/17",
+        "cluster_description": "Software Development Practices",
+        "score": 0.44,
+        "rank": 1,
+        "total_heads_in_cluster": 208,
+        "percentile": 100.0
+      },
+      {
+        "cluster_id": "threshold__overlap_false__thr_0.25_cluster_patterns/22",
+        "cluster_description": "Female First Names",
+        "score": 0.28,
+        "rank": 1,
+        "total_heads_in_cluster": 208,
+        "percentile": 100.0
+      }
+    ]
+  },
+  "head_2_7": {
+    "layer": 2,
+    "head": 7,
+    "good_clusters": [
+      {
+        "cluster_id": "threshold__overlap_false__thr_0.50_cluster_patterns/22",
+        "cluster_description": "Female First Names",
+        "score": 0.46,
+        "rank": 1,
+        "total_heads_in_cluster": 208,
+        "percentile": 100.0
+      },
+      {
+        "cluster_id": "threshold__overlap_false__thr_0.35_cluster_patterns/22",
+        "cluster_description": "Female First Names",
+        "score": 0.44,
+        "rank": 1,
+        "total_heads_in_cluster": 208,
+        "percentile": 100.0
+      },
+      {
+        "cluster_id": "threshold__overlap_true__thr_0.35_cluster_patterns/17",
+        "cluster_description": "Software Development Practices",
+        "score": 0.44,
+        "rank": 1,
+        "total_heads_in_cluster": 208,
+        "percentile": 100.0
+      },
+      {
+        "cluster_id": "threshold__overlap_false__thr_0.25_cluster_patterns/22",
+        "cluster_description": "Female First Names",
+        "score": 0.28,
+        "rank": 1,
+        "total_heads_in_cluster": 208,
+        "percentile": 100.0
+      }
+    ]
+  },
+  "head_3_0": {
+    "layer": 3,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_3_1": {
+    "layer": 3,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_3_2": {
+    "layer": 3,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_3_3": {
+    "layer": 3,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_3_4": {
+    "layer": 3,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_3_5": {
+    "layer": 3,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_3_6": {
+    "layer": 3,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_3_7": {
+    "layer": 3,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_4_0": {
+    "layer": 4,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_4_1": {
+    "layer": 4,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_4_2": {
+    "layer": 4,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_4_3": {
+    "layer": 4,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_4_4": {
+    "layer": 4,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_4_5": {
+    "layer": 4,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_4_6": {
+    "layer": 4,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_4_7": {
+    "layer": 4,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_5_0": {
+    "layer": 5,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_5_1": {
+    "layer": 5,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_5_2": {
+    "layer": 5,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_5_3": {
+    "layer": 5,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_5_4": {
+    "layer": 5,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_5_5": {
+    "layer": 5,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_5_6": {
+    "layer": 5,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_5_7": {
+    "layer": 5,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_6_0": {
+    "layer": 6,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_6_1": {
+    "layer": 6,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_6_2": {
+    "layer": 6,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_6_3": {
+    "layer": 6,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_6_4": {
+    "layer": 6,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_6_5": {
+    "layer": 6,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_6_6": {
+    "layer": 6,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_6_7": {
+    "layer": 6,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_7_0": {
+    "layer": 7,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_7_1": {
+    "layer": 7,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_7_2": {
+    "layer": 7,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_7_3": {
+    "layer": 7,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_7_4": {
+    "layer": 7,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_7_5": {
+    "layer": 7,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_7_6": {
+    "layer": 7,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_7_7": {
+    "layer": 7,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_8_0": {
+    "layer": 8,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_8_1": {
+    "layer": 8,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_8_2": {
+    "layer": 8,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_8_3": {
+    "layer": 8,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_8_4": {
+    "layer": 8,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_8_5": {
+    "layer": 8,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_8_6": {
+    "layer": 8,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_8_7": {
+    "layer": 8,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_9_0": {
+    "layer": 9,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_9_1": {
+    "layer": 9,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_9_2": {
+    "layer": 9,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_9_3": {
+    "layer": 9,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_9_4": {
+    "layer": 9,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_9_5": {
+    "layer": 9,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_9_6": {
+    "layer": 9,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_9_7": {
+    "layer": 9,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_10_0": {
+    "layer": 10,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_10_1": {
+    "layer": 10,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_10_2": {
+    "layer": 10,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_10_3": {
+    "layer": 10,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_10_4": {
+    "layer": 10,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_10_5": {
+    "layer": 10,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_10_6": {
+    "layer": 10,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_10_7": {
+    "layer": 10,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_11_0": {
+    "layer": 11,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_11_1": {
+    "layer": 11,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_11_2": {
+    "layer": 11,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_11_3": {
+    "layer": 11,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_11_4": {
+    "layer": 11,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_11_5": {
+    "layer": 11,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_11_6": {
+    "layer": 11,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_11_7": {
+    "layer": 11,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_12_0": {
+    "layer": 12,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_12_1": {
+    "layer": 12,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_12_2": {
+    "layer": 12,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_12_3": {
+    "layer": 12,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_12_4": {
+    "layer": 12,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_12_5": {
+    "layer": 12,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_12_6": {
+    "layer": 12,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_12_7": {
+    "layer": 12,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_13_0": {
+    "layer": 13,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_13_1": {
+    "layer": 13,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_13_2": {
+    "layer": 13,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_13_3": {
+    "layer": 13,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_13_4": {
+    "layer": 13,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_13_5": {
+    "layer": 13,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_13_6": {
+    "layer": 13,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_13_7": {
+    "layer": 13,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_14_0": {
+    "layer": 14,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_14_1": {
+    "layer": 14,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_14_2": {
+    "layer": 14,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_14_3": {
+    "layer": 14,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_14_4": {
+    "layer": 14,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_14_5": {
+    "layer": 14,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_14_6": {
+    "layer": 14,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_14_7": {
+    "layer": 14,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_15_0": {
+    "layer": 15,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_15_1": {
+    "layer": 15,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_15_2": {
+    "layer": 15,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_15_3": {
+    "layer": 15,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_15_4": {
+    "layer": 15,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_15_5": {
+    "layer": 15,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_15_6": {
+    "layer": 15,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_15_7": {
+    "layer": 15,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_16_0": {
+    "layer": 16,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_16_1": {
+    "layer": 16,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_16_2": {
+    "layer": 16,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_16_3": {
+    "layer": 16,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_16_4": {
+    "layer": 16,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_16_5": {
+    "layer": 16,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_16_6": {
+    "layer": 16,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_16_7": {
+    "layer": 16,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_17_0": {
+    "layer": 17,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_17_1": {
+    "layer": 17,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_17_2": {
+    "layer": 17,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_17_3": {
+    "layer": 17,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_17_4": {
+    "layer": 17,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_17_5": {
+    "layer": 17,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_17_6": {
+    "layer": 17,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_17_7": {
+    "layer": 17,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_18_0": {
+    "layer": 18,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_18_1": {
+    "layer": 18,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_18_2": {
+    "layer": 18,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_18_3": {
+    "layer": 18,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_18_4": {
+    "layer": 18,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_18_5": {
+    "layer": 18,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_18_6": {
+    "layer": 18,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_18_7": {
+    "layer": 18,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_19_0": {
+    "layer": 19,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_19_1": {
+    "layer": 19,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_19_2": {
+    "layer": 19,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_19_3": {
+    "layer": 19,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_19_4": {
+    "layer": 19,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_19_5": {
+    "layer": 19,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_19_6": {
+    "layer": 19,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_19_7": {
+    "layer": 19,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_20_0": {
+    "layer": 20,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_20_1": {
+    "layer": 20,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_20_2": {
+    "layer": 20,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_20_3": {
+    "layer": 20,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_20_4": {
+    "layer": 20,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_20_5": {
+    "layer": 20,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_20_6": {
+    "layer": 20,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_20_7": {
+    "layer": 20,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_21_0": {
+    "layer": 21,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_21_1": {
+    "layer": 21,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_21_2": {
+    "layer": 21,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_21_3": {
+    "layer": 21,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_21_4": {
+    "layer": 21,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_21_5": {
+    "layer": 21,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_21_6": {
+    "layer": 21,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_21_7": {
+    "layer": 21,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_22_0": {
+    "layer": 22,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_22_1": {
+    "layer": 22,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_22_2": {
+    "layer": 22,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_22_3": {
+    "layer": 22,
+    "head": 3,
+    "good_clusters": [
+      {
+        "cluster_id": "threshold__overlap_true__thr_0.50_cluster_patterns/5",
+        "cluster_description": "Single Character and Special Tokens",
+        "score": 0.22,
+        "rank": 1,
+        "total_heads_in_cluster": 208,
+        "percentile": 100.0
+      }
+    ]
+  },
+  "head_22_4": {
+    "layer": 22,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_22_5": {
+    "layer": 22,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_22_6": {
+    "layer": 22,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_22_7": {
+    "layer": 22,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_23_0": {
+    "layer": 23,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_23_1": {
+    "layer": 23,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_23_2": {
+    "layer": 23,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_23_3": {
+    "layer": 23,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_23_4": {
+    "layer": 23,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_23_5": {
+    "layer": 23,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_23_6": {
+    "layer": 23,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_23_7": {
+    "layer": 23,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_24_0": {
+    "layer": 24,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_24_1": {
+    "layer": 24,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_24_2": {
+    "layer": 24,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_24_3": {
+    "layer": 24,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_24_4": {
+    "layer": 24,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_24_5": {
+    "layer": 24,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_24_6": {
+    "layer": 24,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_24_7": {
+    "layer": 24,
+    "head": 7,
+    "good_clusters": []
+  },
+  "head_25_0": {
+    "layer": 25,
+    "head": 0,
+    "good_clusters": []
+  },
+  "head_25_1": {
+    "layer": 25,
+    "head": 1,
+    "good_clusters": []
+  },
+  "head_25_2": {
+    "layer": 25,
+    "head": 2,
+    "good_clusters": []
+  },
+  "head_25_3": {
+    "layer": 25,
+    "head": 3,
+    "good_clusters": []
+  },
+  "head_25_4": {
+    "layer": 25,
+    "head": 4,
+    "good_clusters": []
+  },
+  "head_25_5": {
+    "layer": 25,
+    "head": 5,
+    "good_clusters": []
+  },
+  "head_25_6": {
+    "layer": 25,
+    "head": 6,
+    "good_clusters": []
+  },
+  "head_25_7": {
+    "layer": 25,
+    "head": 7,
+    "good_clusters": []
+  }
+}

@@ -1,0 +1,23 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mix of English verbs (past tense, present tense, participles), nouns, adjectives, and one question word ('Why'). Many inputs relate to clothing or personal appearance ('tattoos', 'attire', 'facial', 'wearing', 'shirt', 'wore', 'wears', 'mourning').
+
+The outputs are lists of five short English words or fragments, demonstrating strong semantic coherence for many inputs, often including the input word itself or its variants.
+
+Several very clear patterns emerge:
+
+1.  **Self-Reference and Semantic Variants**: For inputs related to clothing or appearance, the output consistently includes the input word itself, or a direct morphological variant (e.g., past tense, present participle, base form):
+    *   'tattoos': 'tattoos', 'Tatt', 'wore', 'Wear', 'tattoo'
+    *   'attire': 'attire', 'worn', 'dress', 'wore', 'Clothing'
+    *   'facial': 'facial', 'Face', 'cheeks', 'hair', 'Caucasian'
+    *   'wearing': 'wearing', 'Clothing', 'underwear', 'wear', 'breast'
+    *   'shirt': 'worn', 'wore', 'Clothing', 'wearer', 'wearing'
+    *   'wore': 'underwear', 'wore', 'breast', 'Clothing', 'worn'
+    *   'wears': 'wore', 'breast', 'underwear', 'Clothing', 'wearing'
+    *   'mourning': 'mourning', 'condol', 'funeral', 'mourn', 'vigil'
+    This is the strongest and most consistent pattern, indicating that the function is retrieving related lexical forms and semantically close terms, often from a specific domain (e.g., clothing).
+2.  **Verbs of Communication/Belief**: 
+    *   'said' and 'says' both include 'laud', 'dismiss' (or its variants), 'disagreed' (or its variants), and 'polled' ('says'). This suggests an association with verbs of speech, opinion, or dispute.
+    *   'believes' maps to 'polled', 'distrust', 'mistrust', 'disagreed', 'Dres', which are semantically coherent with belief and skepticism.
+3.  **'Why' Input and Non-English**: The input 'Why' maps to 'investigates', 'renches', 'Judith', 'beck', '天' (Japanese character for 'heaven'). This is a distinct pattern, with a mix of verbs, proper nouns, and a non-English character, suggesting a broader, possibly multilingual, search for this query word.
+
+In summary, the function primarily performs a highly coherent semantic mapping, frequently including the input word itself or its morphological variants, especially for terms related to clothing/appearance and communication. For the 'Why' input, it draws from a more diverse set, including foreign language terms.","The input strings are a mix of English verbs (various tenses/forms), nouns, adjectives, and one question word, with many related to clothing or personal appearance.","The most clear pattern observed is the strong semantic coherence in the mappings, where outputs frequently include the input word itself or its morphological variants (e.g., 'wore' for 'wears', 'tattoos' for 'tattoos'), especially for terms related to clothing and personal appearance."

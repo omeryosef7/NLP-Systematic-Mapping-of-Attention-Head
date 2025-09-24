@@ -1,0 +1,20 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of abbreviations/initialisms (often two letters), single letters, proper nouns (surnames, a country), numerical strings, and common calendar abbreviations. There are numerous instances of capitalization variations and duplicates.
+
+Analyzing the mappings reveals two dominant and highly consistent patterns:
+
+1.  **Textual/Casing Variations (Dominant Pattern)**: For inputs that are abbreviations, single letters, or short fragments, the five output strings are overwhelmingly direct textual variations, alternative spellings, or very similar character sequences. This includes:
+    *   **Self-reference**: The input itself, often in different casings, is frequently present (e.g., 'FF', 'EST', 'xd', 'Ax', 'AD', 'AX', 'x', 'Bas').
+    *   **Case Variations**: Outputs frequently include capitalized and lowercase versions of the input fragment (e.g., 'FF' -> 'ff'; 'Ax' -> 'ax').
+    *   **Similar Combinations**: Outputs often include other two-letter combinations or single letters that share characters or phonetic similarity (e.g., 'xd' -> 'x, X, xx'; 'AD' -> 'ADS, ADC').
+
+2.  **Calendar/Numerical to Related Forms (Dominant Pattern)**: Inputs that are calendar abbreviations or numerical strings map to their related forms:
+    *   **Days of Week**: 'Fri' maps to 'Sat, Fri, Thu' (other days of the week).
+    *   **Months**: 'Jul' maps to 'Aug, Sep, Mar' (other months).
+    *   **Numbers**: '16' (both instances) maps to '16', 'sixteen', '1600' (numerical representation/larger multiple).
+
+3.  **Proper Nouns to Arbitrary/Fragmented Outputs (Unclear Pattern)**: For inputs that are proper nouns (surnames like 'Weston', 'Flynn', or the country 'Burma'), the outputs appear largely arbitrary, containing fragments, acronyms, or seemingly unrelated terms. For example, 'Burma' maps to 'batt, Batt, Craw, exp, Ent'. 'Weston' maps to 'X, x, X, x, xx' (which is the same output as 'xd' and 'x'). 'Flynn' maps to 'FF, Sep, Alt, Lat, Isa'. There's no clear pattern for these.
+
+4.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by casing (e.g., '16' vs '16', 'Ax' vs 'AX') map to highly consistent or identical sets of outputs. This strongly indicates a robust lookup, even if the content of the outputs is semantically opaque for some categories.
+
+In essence, the function categorizes inputs into abbreviations/single letters, calendar/numerical terms, and proper nouns, applying distinct mapping rules, with the proper noun mappings being largely arbitrary.","The input strings are a mixed list of abbreviations/initialisms, single letters, proper nouns (surnames, a country), numerical strings, and common calendar abbreviations, with capitalization variations and duplicates.","The function consistently maps abbreviations/single letters to their textual/casing variants, calendar abbreviations/numerical inputs to related calendar terms/numerical forms, but proper nouns map to arbitrary sets of fragments or other terms, often reusing general character-based outputs."

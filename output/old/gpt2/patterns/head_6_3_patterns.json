@@ -1,0 +1,14 @@
+{
+  "negation_or_doubt_to_correction_or_alternative": {
+    "Reasoning": "Inputs express uncertainty, negation, or error (e.g., 'unclear', 'nothing', 'mismatch', 'supposedly'). The outputs consistently include terms that introduce alternatives, corrections, or negations themselves, such as 'Instead', 'Nope', 'actually', 'substituted', or 'others'. This suggests a mapping from a state of incorrectness/absence to options for rectification or different possibilities.",
+    "Input strings": "Adjectives or adverbs expressing uncertainty, negation, or error.",
+    "Observed pattern": "Outputs frequently include words that offer alternatives, corrections, or further negations/substitutions.",
+    "example": "unclear -> Instead"
+  },
+  "degree_or_limitation_to_substitution": {
+    "Reasoning": "Inputs express excess or limitation (e.g., 'only', 'too', 'merely'). The outputs predominantly feature terms that imply replacement, substitution, or a second option, indicating a transformation from an absolute or singular state to a flexible or alternative one.",
+    "Input strings": "Adverbs of degree or limitation.",
+    "Observed pattern": "Outputs consist of words that suggest replacement, substitution, or a secondary nature.",
+    "example": "too -> substitute"
+  }
+}

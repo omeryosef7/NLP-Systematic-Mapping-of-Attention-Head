@@ -1,0 +1,23 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mix of common English adverbs of frequency (e.g., 'regularly', 'frequent', 'occasionally', 'periodically', 'routinely', 'Suddenly'), nouns (e.g., 'occasions', 'grandchildren', 'intersections', 'patrols', 'casualties'), and adjectives ('occasional', 'random'). There is also a word fragment ('ategor'). A key textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Occasionally' vs 'occasionally', 'Suddenly' vs 'Suddenly' (no case diff but often appears)) or related forms (e.g., 'frequent' vs 'frequently'), which consistently leads to distinct output lists, highlighting the function's sensitivity to exact input form.
+
+Analyzing the mappings reveals some general patterns:
+
+1.  **Frequency Adverbs to Abstract Concepts/States:** Inputs indicating frequency or regularity (e.g., 'regularly', 'frequent', 'occasionally', 'periodically', 'routinely', 'occasional') frequently map to abstract concepts or states like `edom` (freedom/kingdom), `lux` (light/luxury), `paranoia`, `isolation`, `restrictive`, `Compliance`, `Creep`, `yrinth` (labyrinth), `labyrinth`.
+    *   `edom` and `lux` are highly recurring for these inputs.
+
+2.  **Suddenness/Randomness to Maze/Confusion/Architectural Terms:**
+    *   `Suddenly`: `Participant`, `Passage`, `cla`, `Maze`, `maze` (strong link to mazes/confusing paths).
+    *   `random`: `cla`, `Labyrinth`, `ventilation`, `minimalist`, `immersive` (links to labyrinths, architectural styles, or experiences).
+
+3.  **Social/Familial Nouns to Demographic/Spatial Terms:**
+    *   `occasions`: `lifestyle`, `Living`, `chores`, `occupational`, `behavioral` (related to daily life/behavior).
+    *   `grandchildren`: `marital`, `couples`, `households`, `lifestyle`, `residence` (demographic/family structure terms).
+    *   `intersections`: `crowds`, `layout`, `densely`, `urban`, `Crowd` (urban planning/density terms).
+    *   `patrols`: `architect`, `privat`, `Architect`, `condo`, `Built` (architectural/real estate terms, unexpected for 'patrols').
+
+4.  **Specific Categories:**
+    *   `casualties`: `Operations`, `repeat`, `Wars`, `Flying`, `paced` (terms related to military/conflict).
+    *   `ategor`: `Everyday`, `Memories`, `priv`, `pervasive`, `scanner` (abstract terms).
+
+While many outputs are obscure or fragmented, the consistent mapping of adverbs of frequency to abstract concepts, and spatial/social nouns to related demographic/urban terms, points to a structured semantic categorization. The function also maintains strict sensitivity to the exact casing of input strings.","The input strings are short, comprising common English adverbs of frequency, nouns, and adjectives, along with a word fragment, with variations in casing.","The function primarily maps adverbs of frequency to abstract concepts or states (e.g., 'edom', 'lux'), and social/spatial nouns to demographic or urban planning terms; it also maps inputs related to suddenness/randomness to concepts of mazes or architectural design, demonstrating sensitivity to the input's casing."

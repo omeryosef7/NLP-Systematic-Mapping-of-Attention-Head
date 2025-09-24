@@ -1,0 +1,14 @@
+{
+  "life_cycle_event_variations": {
+    "Reasoning": "Inputs are nouns or verbs related to life stages, particularly end-of-life events or related concepts (e.g., 'dying', 'retirement', 'funeral'). The observed pattern is that the outputs include various morphological forms (e.g., noun, verb, gerund, singular/plural, capitalization) of the input word itself, signifying different linguistic presentations of the same core concept.",
+    "Input strings": "Nouns and verbs describing end-of-life events or life stage transitions.",
+    "Observed pattern": "Outputs are grammatical variations (different parts of speech, singular/plural, or capitalization) of the input word.",
+    "example": "retirement -> retirees"
+  },
+  "life_cycle_semantic_associations": {
+    "Reasoning": "Inputs are nouns or verbs related to critical life events or associated states (e.g., 'dementia', 'coroner', 'prison', 'disaster'). The outputs consistently include other distinct terms that are semantically related within that domain, such as medical conditions, legal proceedings, or catastrophic events, indicating a mapping to broader conceptual categories.",
+    "Input strings": "Nouns or verbs describing medical conditions, legal/social states, or catastrophic events.",
+    "Observed pattern": "Outputs are other nouns or verbs that are semantically related to the input within its specific conceptual domain (e.g., medical, legal, disaster).",
+    "example": "dementia -> Alzheimer"
+  }
+}

@@ -1,0 +1,98 @@
+Dataset Pattern Analysis Summary: Both Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 4
+- Cross-cluster source tokens: 233
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 0 (3 heads):
+  Heads: layer_2_head_1, layer_8_head_2, layer_6_head_10
+  Total source tokens: 483
+  Common sources: 97
+  Common pairs: 192
+  Top common sources: [('didnt', 3), ('google', 3), ('doesnt', 3), ('alot', 3), ('!!', 3)]
+  Top common pairs: [('alot->alot', 3), ('isation->realise', 2), ('Wales->recognise', 2)]
+
+Cluster 1 (2 heads):
+  Heads: layer_2_head_2, layer_1_head_0
+  Total source tokens: 289
+  Common sources: 68
+  Common pairs: 159
+  Top common sources: [('St', 2), ('Th', 2), ('cl', 2), ('B', 2), ('C', 2)]
+  Top common pairs: [('F->ruary', 2), ('H->inki', 2), ('K->Lumpur', 2)]
+
+Cluster 2 (2 heads):
+  Heads: layer_9_head_8, layer_11_head_2
+  Total source tokens: 360
+  Common sources: 35
+  Common pairs: 174
+  Top common sources: [('Louisiana', 2), ('Dutch', 2), ('Cubs', 2), ('Montreal', 2), ('Poland', 2)]
+  Top common pairs: [('Israel->Israel', 2), ('China->Chinese', 2), ('London->London', 2)]
+
+Cluster 3 (2 heads):
+  Heads: layer_10_head_9, layer_9_head_7
+  Total source tokens: 356
+  Common sources: 33
+  Common pairs: 160
+  Top common sources: [('He', 2), ('heroine', 2), ('girl', 2), ('opausal', 2), ('Actress', 2)]
+  Top common pairs: [('he->His', 2), ('we->ourselves', 2), ('his->His', 2)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  'emphas' appears in clusters: [0]
+  'lol' appears in clusters: [0]
+  'Tories' appears in clusters: [0]
+  'Labour' appears in clusters: [0]
+  'Fuck' appears in clusters: [0]
+  'British' appears in clusters: [0]
+  'organis' appears in clusters: [0]
+  'didnt' appears in clusters: [0]
+  'behaviours' appears in clusters: [0]
+  'google' appears in clusters: [0]
+  'MPs' appears in clusters: [0]
+  'doesnt' appears in clusters: [0]
+  '£' appears in clusters: [0]
+  'BBC' appears in clusters: [0]
+  '…..' appears in clusters: [0]
+  'maths' appears in clusters: [0]
+  'Australian' appears in clusters: [0]
+  'alot' appears in clusters: [0]
+  '!!' appears in clusters: [0]
+  'fucking' appears in clusters: [0]
+  'fake' appears in clusters: [0]
+  'licence' appears in clusters: [0]
+  'Whilst' appears in clusters: [0]
+  'realised' appears in clusters: [0]
+  'learnt' appears in clusters: [0]
+  '……' appears in clusters: [0]
+  'paed' appears in clusters: [0]
+  'Britain' appears in clusters: [0]
+  'dont' appears in clusters: [0]
+  'NHS' appears in clusters: [0]
+  'haha' appears in clusters: [0]
+  'dudes' appears in clusters: [0]
+  'FUCK' appears in clusters: [0]
+  'Corbyn' appears in clusters: [0]
+  'shitty' appears in clusters: [0]
+  'Quran' appears in clusters: [0]
+  'stupid' appears in clusters: [0]
+  'english' appears in clusters: [0]
+  'shit' appears in clusters: [0]
+  'petrol' appears in clusters: [0]
+  'gonna' appears in clusters: [0]
+  'Shit' appears in clusters: [0]
+  'NSW' appears in clusters: [0]
+  'UK' appears in clusters: [0]
+  'licences' appears in clusters: [0]
+  'Stupid' appears in clusters: [0]
+  'Yorkshire' appears in clusters: [0]
+  'kinda' appears in clusters: [0]
+  'reddit' appears in clusters: [0]
+  '!!!' appears in clusters: [0]

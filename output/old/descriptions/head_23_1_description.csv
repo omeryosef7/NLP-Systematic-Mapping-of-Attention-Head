@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a cohesive list of English verbs, predominantly in their past participle or present participle forms, or infinitive forms, describing actions, states, or outcomes (e.g., 'placed', 'inserting', 'found', 'left', 'persuade'). One input, 'cluded', appears to be a verb fragment.
+
+Analyzing the mappings reveals a strong and consistent pattern:
+
+1.  **Semantic/Grammatical Complements**: For many verbs of action, placement, or state change, the output strings are highly semantically and grammatically related, often acting as common complements or modifiers for that verb. This includes:
+    *   **Prepositions**: Verbs like 'inserting', 'combine', 'wrapped', 'convince', 'persuade', 'placed', 'placing', and 'cluded' frequently map to prepositions that typically follow them (e.g., 'into', 'onto', 'with', 'aside').
+    *   **Adjectives of State**: Verbs like 'left' and 'leaving' map to adjectives describing the resulting state (e.g., 'untouched', 'unanswered', 'intact', 'unchanged', 'behind').
+    *   **Related Concepts/Verbs**: 'cited' maps to terms related to citation ('citing', 'Reasons', 'Saying', 'Bib'), and 'prevented' maps to 'Prevent' (self-reference), adverbs of extent ('indefinitely', 'altogether'), and consequences ('exemption'). 'allowed' maps to 'exemptions', 'access'.
+    *   **Antonyms/Contrasting States**: 'found' and 'finds' include 'missing' in their outputs, indicating an association with the opposite state.
+2.  **Self-Reference and Variants**: Many outputs include the input verb itself or a morphological variant (e.g., 'prevented' -> 'Prevent', 'cited' -> 'citing').
+3.  **Shared Outputs**: Specific outputs like 'into' and 'aside' are reused across multiple related input verbs, suggesting a common set of grammatical complements.
+4.  **Mixed Output Types**: While many outputs are clearly semantic, some are short, less obvious fragments ('ullivan', 'ordon', 'Bra', 'etti', 'emouth', 'elly', 'raq', 'umes', 'uce', 'bil', 'lish', 'ieth', 'unatt', 'itable', 'warts') or symbols. However, these are often interspersed with the clearer patterns.
+
+Overall, the most clear pattern is the function's ability to provide common semantic or grammatical complements for the input verbs, particularly prepositions or descriptive adjectives that complete the verb's meaning.","The input strings are a cohesive list of English verbs, mostly in their past participle or present participle forms, describing actions, states, or outcomes, with one verb fragment.","The function primarily maps each input verb to a list of five strings that are common grammatical or semantic complements, such as prepositions (e.g., 'into', 'aside') or descriptive adjectives (e.g., 'untouched', 'intact'), that typically follow or describe the outcome of the verb's action."

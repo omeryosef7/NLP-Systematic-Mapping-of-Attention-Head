@@ -1,0 +1,14 @@
+{
+  "cognitive_modality_mapping": {
+    "Reasoning": "Inputs are verbs related to thinking or cognitive processes. Outputs frequently include modal verbs ('should', 'shouldn') or forms of 'to be' ('was') that relate to a state of mind or judgment, reflecting a connection to how thoughts are expressed or perceived.",
+    "Input strings": "Verbs indicating mental activities or states of thought.",
+    "Observed pattern": "Outputs include modal verbs expressing judgment or obligation, or past tense forms of 'to be' reflecting a prior state of being or thought.",
+    "example": "think -> should"
+  },
+  "information_channels_mapping": {
+    "Reasoning": "Inputs are verbs related to conveying or receiving information. Outputs are proper nouns or common terms referring to media organizations, official bodies, or digital platforms involved in disseminating information.",
+    "Input strings": "Verbs associated with communication or conveying news.",
+    "Observed pattern": "Outputs include names of news outlets, government agencies, or digital platforms where information is shared.",
+    "example": "tell -> BBC"
+  }
+}

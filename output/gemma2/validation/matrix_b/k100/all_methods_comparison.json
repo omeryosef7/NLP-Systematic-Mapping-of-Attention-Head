@@ -1,0 +1,79 @@
+{
+  "total_methods": 6,
+  "methods": {
+    "threshold__overlap_false__thr_0.25": {
+      "successful_validations": 4,
+      "skipped_validations": 0,
+      "avg_difference": -0.0003589505139555357,
+      "std_difference": 0.00047834707263897096,
+      "avg_within_cluster_score": 0.00019157088122605365,
+      "avg_outside_cluster_score": 0.0005505213951815894,
+      "avg_ratio": 0.6847290640394088,
+      "median_ratio": 0.8694581280788177,
+      "avg_percentage_improvement": -31.52709359605911,
+      "median_percentage_improvement": -13.054187192118224,
+      "avg_absolute_improvement": -0.0003589505139555357,
+      "positive_differences": 0,
+      "negative_differences": 2,
+      "clusters_with_improvement": 0
+    },
+    "threshold__overlap_false__thr_0.35": {
+      "successful_validations": 3,
+      "skipped_validations": 0,
+      "avg_difference": 0.0,
+      "std_difference": 0.0,
+      "avg_within_cluster_score": 0.0,
+      "avg_outside_cluster_score": 0.0,
+      "avg_ratio": 1.0,
+      "median_ratio": 1.0,
+      "avg_percentage_improvement": 0.0,
+      "median_percentage_improvement": 0.0,
+      "avg_absolute_improvement": 0.0,
+      "positive_differences": 0,
+      "negative_differences": 0,
+      "clusters_with_improvement": 0
+    },
+    "threshold__overlap_false__thr_0.50": {
+      "successful_validations": 0,
+      "skipped_validations": 0,
+      "status": "no clusters validated"
+    },
+    "threshold__overlap_true__thr_0.25": {
+      "successful_validations": 12,
+      "skipped_validations": 0,
+      "avg_difference": 0.002662879334530984,
+      "std_difference": 0.0062599348722035715,
+      "avg_within_cluster_score": 0.003787878787878788,
+      "avg_outside_cluster_score": 0.0011249994533478037,
+      "avg_ratio": 1.049462788259958,
+      "median_ratio": 1.0,
+      "avg_percentage_improvement": 4.946278825995809,
+      "median_percentage_improvement": 0.0,
+      "avg_absolute_improvement": 0.002662879334530984,
+      "positive_differences": 2,
+      "negative_differences": 5,
+      "clusters_with_improvement": 2
+    },
+    "threshold__overlap_true__thr_0.35": {
+      "successful_validations": 5,
+      "skipped_validations": 0,
+      "avg_difference": -0.00015743463396752428,
+      "std_difference": 0.0001988515257555671,
+      "avg_within_cluster_score": 0.0,
+      "avg_outside_cluster_score": 0.00015743463396752428,
+      "avg_ratio": 0.4,
+      "median_ratio": 0.0,
+      "avg_percentage_improvement": -60.0,
+      "median_percentage_improvement": -100.0,
+      "avg_absolute_improvement": -0.00015743463396752428,
+      "positive_differences": 0,
+      "negative_differences": 3,
+      "clusters_with_improvement": 0
+    },
+    "threshold__overlap_true__thr_0.50": {
+      "successful_validations": 0,
+      "skipped_validations": 0,
+      "status": "no clusters validated"
+    }
+  }
+}

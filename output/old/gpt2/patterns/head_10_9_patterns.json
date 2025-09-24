@@ -1,0 +1,8 @@
+{
+  "pronoun_family_variation": {
+    "Reasoning": "The inputs are various forms of English personal pronouns (subjective, objective) and possessive determiners. The observed pattern is that each input maps to a set of outputs consisting of other grammatical forms (e.g., subjective, objective, possessive, reflexive) belonging to the same person and number pronoun family, often including different capitalizations of the input or its related forms.",
+    "Input strings": "Various English personal pronouns and possessive determiners.",
+    "Observed pattern": "Outputs are other grammatical cases (subjective, objective, possessive) or reflexive forms of the same pronoun family as the input, along with case variations.",
+    "example": "him -> He"
+  }
+}

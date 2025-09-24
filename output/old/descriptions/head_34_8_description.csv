@@ -1,0 +1,10 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are predominantly common English words related to sound, hearing, and media/film (e.g., 'listeners', 'louder', 'listened', 'speakers', 'audio', 'cinema', 'vocals', 'sounded', 'filmmaking'). Many inputs appear in different casings or morphological forms.
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Self-Inclusion and Morphological/Case Variants:** The output list almost always includes the input string itself in various casings (lowercase, title case) and its common morphological variations (e.g., singular/plural forms like 'listener' to 'listeners'; verb tenses/forms like 'listen' to 'listening', 'listened'; 'film' to 'filmmakers', 'filmmaking'). This is a dominant feature.
+2.  **Strong Domain-Specific Semantic Association:** Beyond simple variations, the outputs consistently comprise other terms that are highly and directly related to the input's specific domain:
+    *   **Sound/Hearing:** 'listeners', 'louder', 'listened', 'speakers', 'listen', 'audio', 'listener', 'listening', 'heard', 'speaker', 'vocals', 'sounded' all map to various forms of 'listen', 'speaker', 'audio', 'sound', 'audi', 'audible', 'singing', 'sung', 'loudspe'.
+    *   **Cinema/Film:** 'cinema', 'filmmaking', 'cinem' all map to 'films', 'film', 'movies', 'filmmakers'.
+
+This pattern indicates a function that retrieves a highly specific lexical and semantic 'cluster' for each input, encompassing its varied forms and closely associated terms within its defined domain of sound/hearing or media/film.","The input strings are common English words related to sound, hearing, and media/film, often appearing in different casings or morphological forms.","The function maps each input string to a list of five other strings that are either direct morphological or case variations of the input or highly specific and closely semantically associated terms from the same domain (e.g., related to sound production/reception or filmmaking)."

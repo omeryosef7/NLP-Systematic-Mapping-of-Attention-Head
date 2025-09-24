@@ -1,0 +1,14 @@
+{
+  "word_form_and_semantic_relation": {
+    "Reasoning": "This mapping consistently takes lexical words (nouns, gerunds, or fragments) as input. The outputs are either morphological variations of the input word (e.g., singular/plural, different capitalizations, or derived forms) or other distinct lexical items that are strongly related semantically or contextually (e.g., associated actions, types, or components).",
+    "Input strings": "These inputs are common English nouns, gerunds, or identifiable word fragments corresponding to concrete entities, processes, or roles.",
+    "Observed pattern": "The outputs are consistently direct morphological variants of the input word or semantically related words/fragments that belong to the same thematic domain or describe associated concepts.",
+    "example": "vendors -> Companies"
+  },
+  "functional_word_to_abstract_or_domain_term": {
+    "Reasoning": "This mapping consistently takes common English functional words (articles, prepositions, pronouns, or general verbs acting as functional pivots) as input. The outputs are abstract concepts, general nouns, or domain-specific terms that do not bear a direct morphological relationship to the input, but are conceptually associated with the context in which the functional word might appear.",
+    "Input strings": "These inputs are common English functional words such as articles, prepositions, or pronouns, or verbs that serve a linking/grammatical purpose.",
+    "Observed pattern": "The outputs are consistently abstract nouns, general terms, or specific entities/concepts from a particular domain, which are broadly associated with the input's grammatical function.",
+    "example": "the -> blame"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "method_name": "threshold__overlap_false__thr_0.35",
+  "total_clusters": 10,
+  "clusters": {},
+  "method_summary": {
+    "successful_validations": 0,
+    "skipped_validations": 4,
+    "status": "no clusters validated"
+  }
+}

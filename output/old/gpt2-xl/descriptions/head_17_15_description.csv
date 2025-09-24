@@ -1,0 +1,24 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are primarily verbs in past participle or present participle form (often implying a state or change), adjectives describing states, or nouns related to these concepts (e.g., 'restored', 'relaxed', 'improved', 'reversal', 'forgiveness', 'mediocre', 'relaxation'). There's also one pronoun, 'our', and an adjective 'longer'.
+
+Analyzing the mappings reveals a dominant, clear pattern:
+
+1.  **Semantic Opposition/Contrast/Negative Connotation:** For a significant majority of the input strings that describe positive or neutral states/actions (e.g., 'restored', 'relaxed', 'improved', 'forgiveness', 'reversal', 'reinstated', 'resumed', 'restoring'), the associated output strings are consistently words with **negative connotations**, or terms implying **deterioration, failure, opposition, or problems**.
+    *   `restored` -> `annoy`, `antagonists`
+    *   `relaxed` -> `detract`
+    *   `improved` -> `Block`, `blocker`, `detract`
+    *   `forgiveness` -> `corrupted`, `bloated`, `messing`, `lurking`, `oppressive` (strongest example of this pattern)
+    *   `reversal`/`reversed`/`reversing` -> `misc`, `stale`, `dies`, `poisons`, `antagonists`
+    *   `abolished` -> `Phillips`, `detract`, `RAW` (less clear but still negative/problematic)
+    *   `reinstated` -> `�`, `antagonists`, `stale`, `dies`
+    *   `resumed` -> `outdated`, `previous`, `dies`, `dich`
+    *   `restoring` -> `annoy`
+    *   `mediocre` -> `alternatives`, `competitor`, `opposite`, `counterpart` (describing things that are better or different from mediocre)
+
+2.  **Shared Lexical Pool/Recurrence:** Several output words recur across different inputs, reinforcing the negative/oppositional theme: `rences` (recurrences/references, often negative context implied), `misc`, `stale`, `dies`, `detract`, `antagonists`.
+
+3.  **Outliers/Less Clear:**
+    *   `longer`: The outputs `doc`, `ETH`, `DW`, `Sil`, `die` do not clearly fit the negative theme.
+    *   `our`: `Pattern`, `orate`, `tek`, `alian`, `argon` also do not fit the main pattern.
+
+Despite these few exceptions, the pervasive pattern of mapping positive/neutral inputs to negative/oppositional outputs is highly consistent and clear.","The input strings are primarily verbs in past/present participle forms, adjectives, or nouns describing states, changes, or qualities, along with one pronoun.","The function consistently maps input strings that describe positive or neutral states or actions to a list of words with negative connotations, or terms implying deterioration, opposition, or problems, effectively providing 'anti-words' or counter-concepts for the input."

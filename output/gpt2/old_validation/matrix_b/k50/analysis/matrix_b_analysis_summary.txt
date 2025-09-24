@@ -1,0 +1,34 @@
+============================================================
+MATRIX_B VALIDATION ANALYSIS SUMMARY
+============================================================
+
+BASIC STATISTICS:
+  Matrix type: MATRIX_B (pair coverage)
+  Score threshold: 0.05
+  Total attention heads: 47
+  Heads with good clusters: 33
+  Heads with no good clusters: 14
+  Max clusters per head: 13
+
+TOP 10 PERFORMING HEADS:
+   1. L 8H11 - 13 clusters, avg score: 0.1021
+   2. L 7H10 - 12 clusters, avg score: 0.1088
+   3. L 9H 9 - 11 clusters, avg score: 0.1189
+   4. L 9H 6 - 10 clusters, avg score: 0.0890
+   5. L 8H 8 -  8 clusters, avg score: 0.0881
+   6. L10H 0 -  8 clusters, avg score: 0.0847
+   7. L11H 2 -  8 clusters, avg score: 0.0843
+   8. L 6H 9 -  7 clusters, avg score: 0.1289
+   9. L10H 2 -  7 clusters, avg score: 0.1289
+  10. L 9H 2 -  7 clusters, avg score: 0.0797
+
+METHOD PERFORMANCE:
+  threshold__overlap_false__thr_0.50: 4 clusters, avg score: 0.0947
+  threshold__overlap_true__thr_0.50: 13 clusters, avg score: 0.0690
+  threshold__overlap_true__thr_0.25: 25 clusters, avg score: 0.0471
+  threshold__overlap_true__thr_0.35: 18 clusters, avg score: 0.0437
+  threshold__overlap_false__thr_0.25: 4 clusters, avg score: 0.0357
+  threshold__overlap_false__thr_0.35: 4 clusters, avg score: 0.0265
+
+SPECIALIZATION BY CATEGORY:
+  Punctuation: 33 specialized heads

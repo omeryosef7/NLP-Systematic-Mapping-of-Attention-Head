@@ -1,0 +1,11 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are common nouns covering various domains, including religion, technology, urban areas, and finance, plus an abbreviation. The mappings consistently provide a list of five strings that are semantically and/or morphologically related to the input. Specifically:
+
+1.  **Religion**: 'scriptures' and 'scripture' map to terms like 'Bible', 'Biblical', 'Christianity', 'theological'. 'bapt' maps to 'Baptist' (implied), 'Catholic', 'church', 'Lutheran'.
+2.  **Technology**: 'software', 'robotics', 'linux', 'firmware', 'tech' map to other tech terms, including synonyms, broader categories, or specific products (e.g., 'Linux' for 'software', 'technology' for 'robotics').
+3.  **Urban/Geography**: 'city' and 'cities' map to singular/plural forms, synonyms ('downtown', 'municipal'), and related concepts.
+4.  **Professions/Science**: 'scientist' and 'Scientists' map to morphological/case variations and the field ('science', 'scientific').
+5.  **Finance**: 'dollar' maps to 'currency', 'finance', 'financial'.
+6.  **Abbreviations/Brands**: 'bnb' maps to 'Airbnb', and other related services like 'Craigslist', 'Yelp', 'Lyft'.
+
+In all cases, the input string itself (or a direct variation) is almost always present in the output list. The function operates by identifying the domain of the input and providing a cluster of relevant terms, including morphological and case variations.","The input strings are common English nouns and an abbreviation, representing concepts across domains such as religion, technology, urban environments, science, and finance.","The function consistently maps each input string to a list of five semantically or morphologically related terms, including synonyms, case variations, singular/plural forms, and other specific words or brands belonging to the input's domain."

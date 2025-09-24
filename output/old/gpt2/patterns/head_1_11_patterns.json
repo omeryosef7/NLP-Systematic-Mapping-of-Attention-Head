@@ -1,0 +1,14 @@
+{
+  "grammatical_term_to_abstract_concept": {
+    "Reasoning": "This mapping consistently takes common English grammatical terms (prepositions, articles, conjunctions) as input. The outputs are a recurring set of abstract or fragmented English terms and common names that appear across multiple inputs, suggesting a pool of generic or abstract concepts associated with these functional words.",
+    "Input strings": "These inputs are common English grammatical terms such as prepositions, articles, or conjunctions.",
+    "Observed pattern": "The outputs are consistently a limited set of abstract or fragmented English terms and proper names, repeatedly appearing as generic associations.",
+    "example": "in -> advoc"
+  },
+  "content_fragment_to_specific_entity": {
+    "Reasoning": "This mapping takes English word fragments or specific content-bearing words as input. The outputs are notably diverse, including distinct proper nouns (people, brands), technical terms, or non-standard/foreign characters, indicating a more concrete or specialized association compared to abstract concepts.",
+    "Input strings": "These inputs are English word fragments, or nouns/gerunds functioning as specific content indicators.",
+    "Observed pattern": "The outputs frequently consist of proper nouns (names of people, brands), technical identifiers, or unique non-English/non-standard characters.",
+    "example": "bree -> Kardash"
+  }
+}

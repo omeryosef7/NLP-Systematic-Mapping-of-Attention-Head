@@ -1,0 +1,5 @@
+cluster_id,input_tokens,concept,confidence
+cluster_patterns/0,Which | ) | As | the | your | and | In | Of | if | This | At | Their | on | what | these | To | of | any | a | While | in | That | after | When | our | an | to | : | its | which,Function Words,98
+cluster_patterns/1,""" | ."", | ""), | : | *, | "", | )). | )"", | ]). | !, | ; | ."" | ? | ・ | '). | ): | ?"", | )] | '] | . | '."" | ., | , | '), | - | ,"" | ) | %), | ] | -)",Special characters,100
+cluster_patterns/2,Y | d | D | C | Th | S | W | V | E | B | O | M | R | St | L | As | F | K | H | f | cl | G | l | un | T | g | b | Un | c | P,Single letters,95
+cluster_patterns/3,Collider | evolving | Additional | ournaments | cellaneous | intrinsically | Technical | ] | ournament | asonable | Compar | creatively | combat | terrorist | assorted | <|endoftext|> | advanced | llular | inadvertently | Various | constants | multiplayer | evolves | Produ | supplemental | civilizations | progressively | magically | mysteriously | gameplay,Evolving Game Concepts,90

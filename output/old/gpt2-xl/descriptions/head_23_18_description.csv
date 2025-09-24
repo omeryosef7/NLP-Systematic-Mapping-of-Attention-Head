@@ -1,0 +1,14 @@
+Reasoning,Input strings,Observed pattern
+"The input strings consist of a mix of proper nouns (names), common nouns, short word fragments, and numerical strings, with some instances exhibiting leading spaces or being duplicates. Analyzing the mappings reveals distinct patterns based on the input type:
+
+1.  **Proper Names (e.g., 'Ellen', 'Ali')**: These map to variations of the input name itself, other names with similar initial sounds or spellings, or terms semantically associated with the name (e.g., 'alias' for 'Ali').
+2.  **Common Nouns (e.g., 'twins')**: These map to morphological variants of the word and semantically related terms (e.g., 'twin', 'brother').
+3.  **Word Fragments (e.g., 'ede', 'ti')**: These map to the fragment itself in various casings or slightly extended textual variants.
+4.  **Numerical Strings (Dominant Pattern)**: This category shows the most complex and unique mapping behavior. For numerical inputs, the outputs consistently include:
+    *   The input number itself, often in various formats, or numerically adjacent integers.
+    *   **Human Names**: A striking pattern is the frequent inclusion of human names in the output lists for numbers. Notably, some numbers like '342' and '234' consistently yield *female names* ('Carrie', 'erella', 'Rita', 'Rarity', 'Emily'), while '233' and '229' yield *male names* ('Edmund').
+    *   Years (e.g., '1948', '1942').
+    *   Various seemingly unrelated word fragments or short words.
+    *   The mapping for numerical inputs also exhibits partial insensitivity to leading spaces (e.g., '342' and ' 342' share many outputs, as do '228' and ' 228'), suggesting a fuzzy lookup or normalization for numerical keys.
+
+Overall, the function categorizes inputs by type (name, common word, fragment, number) and then applies distinct, often self-referential or semantically/textually associative mapping rules, with numerical inputs having a particularly unique association with human names and years.","The input strings are a mixed list of proper nouns, common nouns, short word fragments, and numerical strings, occasionally appearing with leading spaces or as duplicates.","The function maps proper names and common nouns to their variants or semantically related terms, word fragments to their textual variations, and most notably, maps numerical strings to a combination of numbers (themselves or close values), years, and frequently, human names (often gender-specific)."

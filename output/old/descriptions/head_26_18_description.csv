@@ -1,0 +1,12 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively composed of various punctuation marks and their combinations, including hyphens/dashes, commas, colons, parentheses, and question marks. Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Punctuation-to-Punctuation Mapping (Dominant Pattern)**: For every input string, the function consistently maps it to a list of five other punctuation marks or punctuation combinations. The outputs are overwhelmingly variants, close textual approximations, or common stylistic alternatives of the input punctuation.
+2.  **Variations and Typographic Alternatives**: The output lists frequently contain variations of the input punctuation, such as:
+    *   Different types of dashes/hyphens (`-`, `–`, `—`, `--`, `−`).
+    *   Different ways to combine the input character with others (e.g., `?:` -> `%:`, `!:`; `),` -> `),,` `(),`).
+    *   Common combinations (e.g., `).` -> `().`, `?).`; `.:` -> `.):`).
+    *   The input string itself is almost always present in the output list.
+3.  **No Semantic Content**: The mapping is purely textual and character-based; there is no semantic meaning attributed to the punctuation beyond its form.
+
+In essence, the function consistently provides a set of highly similar or related textual forms for various punctuation characters and their common combinations, acting as a generator for typographic alternatives.","The input strings are exclusively various combinations of punctuation marks, including hyphens/dashes, commas, colons, parentheses, and question marks.","The function consistently maps each input punctuation string to a list of five other closely related punctuation marks or combinations, primarily generating typographical variants and common stylistic alternatives of the input."

@@ -1,0 +1,214 @@
+{
+  "cluster_id": "cluster_patterns/27",
+  "cluster_size": 42,
+  "pair_count": 25,
+  "cluster_heads": [
+    [
+      15,
+      11
+    ],
+    [
+      36,
+      12
+    ],
+    [
+      41,
+      17
+    ],
+    [
+      31,
+      14
+    ],
+    [
+      21,
+      16
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      27,
+      1
+    ],
+    [
+      32,
+      9
+    ],
+    [
+      6,
+      20
+    ],
+    [
+      27,
+      8
+    ],
+    [
+      37,
+      12
+    ],
+    [
+      1,
+      22
+    ],
+    [
+      27,
+      14
+    ],
+    [
+      22,
+      13
+    ],
+    [
+      38,
+      4
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      28,
+      2
+    ],
+    [
+      33,
+      5
+    ],
+    [
+      7,
+      21
+    ],
+    [
+      2,
+      20
+    ],
+    [
+      38,
+      20
+    ],
+    [
+      23,
+      14
+    ],
+    [
+      33,
+      23
+    ],
+    [
+      39,
+      6
+    ],
+    [
+      8,
+      14
+    ],
+    [
+      24,
+      2
+    ],
+    [
+      34,
+      8
+    ],
+    [
+      29,
+      7
+    ],
+    [
+      19,
+      5
+    ],
+    [
+      24,
+      12
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      14,
+      17
+    ],
+    [
+      35,
+      12
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      40,
+      10
+    ],
+    [
+      25,
+      4
+    ],
+    [
+      4,
+      19
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      30,
+      14
+    ],
+    [
+      40,
+      21
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "sample_pairs": [
+    [
+      "watch",
+      "watching"
+    ],
+    [
+      "run",
+      "running"
+    ],
+    [
+      "play",
+      "playing"
+    ],
+    [
+      "drive",
+      "driving"
+    ],
+    [
+      "write",
+      "writing"
+    ]
+  ],
+  "metrics": {
+    "within_cluster_avg": 0.0,
+    "outside_cluster_avg": 0.0,
+    "difference": 0.0,
+    "ratio": 1.0,
+    "percentage_improvement": 0.0,
+    "times_better": 1.0,
+    "absolute_improvement": 0.0,
+    "within_cluster_std": 0.0,
+    "outside_cluster_std": 0.0,
+    "within_cluster_min": 0.0,
+    "within_cluster_max": 0.0,
+    "outside_cluster_max": 0.0,
+    "outside_cluster_min": 0.0
+  },
+  "all_head_scores": {},
+  "early_terminated": true
+}

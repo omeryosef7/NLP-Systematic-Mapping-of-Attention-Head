@@ -1,0 +1,24 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English function words (interrogative pronouns/adverbs, conjunctions, quantifiers, prepositions, negative particles), along with a verb ('putting') and a punctuation mark (','). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'what' vs 'What', 'how' vs 'How') which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals two very strong and clear patterns:
+
+1.  **Interrogative Words to Related Verbs/Adverbs of Inquiry/Manner:** For inputs that are interrogative pronouns or adverbs (e.g., 'what', 'What', 'how', 'How', 'who', 'where'), the output lists consistently feature verbs or adverbs that would typically answer or describe the question posed by the input word.
+    *   `what`/`What`: `transpired`, `deems`, `meant`, `ACT`, `entail`, `Trop`, `specialize`, `Scandinav`, `evolve`, `ares` (verbs related to what happened/what something means).
+    *   `how`/`How`: `interacts`, `behaves`, `differs`, `manifests`, `fits`, `fared`, `interacted`, `edits`, `fares` (verbs describing manner or interaction).
+    *   `who`: `belonged`, `excel`, `exce`, `lied`, `icts` (verbs related to people's actions/states).
+    *   `where`: `laund`, `stalls`, `resides`, `stands`, `resided` (verbs related to location/residence).
+
+2.  **Negation/Quantity/Comparison to Related Terms:**
+    *   `not`/`no`: `anymore`, `nor`, `whatsoever`, `necessarily`, `slightest`, `anywhere` (all terms of negation/absence).
+    *   `more`: `than`, `than`, `disse`, `goodness`, `Than` (terms of comparison).
+
+3.  **Conjunctions/Preposition/Verb to Associated Terms:**
+    *   `and`: `alike`, `accordingly`, `respectively`, `thereafter`, `thereto` (terms of similarity/sequence).
+    *   `this`: `sucker`, `odes`, `mma`, `anchester`, `.` `?` (obscure fragments/punctuation).
+    *   `putting`: `tamp`, `sinks`, `aths`, `kowski`, `anol` (fragments, less clear).
+
+4.  **Punctuation:** `,` maps to `++`, `Ori`, `)`, `Rue`, `Livingston` (mix of symbols and proper nouns).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to specialize in providing semantically appropriate continuations or descriptors for interrogative words, and logical/negative terms for negation/comparison, demonstrating extreme sensitivity to exact input string form (including casing).
+","The input strings are short, comprising common English function words (interrogative pronouns/adverbs, conjunctions, quantifiers, negative particles), a verb, and a punctuation mark, with variations in casing.","The function consistently maps interrogative words to verbs or adverbs that describe the corresponding answer or manner, and maps negation/quantity/comparison terms to related concepts, demonstrating high sensitivity to the exact casing of the input string."

@@ -1,0 +1,24 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively proper nouns or adjectives related to political figures, countries, cities, or political roles (e.g., 'Trump', 'Putin', 'Hitler', 'Moscow', 'Obama', 'Russians', 'Kremlin', 'Russia', 'presidential', 'predecessor', 'arrogant'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Trump' vs 'Trump', 'Putin' vs 'Putin') which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness, often including associated proper nouns, titles, or concepts from politics/history**:
+
+1.  **Political Figures/Names to Related Proper Nouns/Titles:** For inputs that are names of political figures (e.g., 'Trump', 'Putin', 'Hitler', 'Obama'), the output lists consistently contain their full names, other related political figures, or titles/terms directly associated with them.
+    *   `Trump`/`Trump`: `DonaldTrump`, `Donald`, `realDonaldTrump`, `TRUMP` (all direct variants/titles), plus `Rocket`, `EV` (for the second 'Trump', less clear).
+    *   `Putin`/`Putin`: `Putin`, `Vladimir`, `Kremlin`, `Sergey`, `Vlad` (full name, associated place/people).
+    *   `Hitler`: `Hitler`, `Friedrich`, `Adolf`, `Vladimir`, `Nazi` (full name, other figures, ideology).
+    *   `Obama`: `Kissinger`, `Presidential`, `Hillary`, `HUD`, `FEMA` (other political figures/agencies).
+
+2.  **Countries/Cities/Nationalities to Related Proper Nouns/Terms:** For inputs that are countries, cities, or nationalities (`Moscow`, `Russians`, `Kremlin`, `Russia`), the outputs are consistently related to these geographical/political entities, often including the names of leaders or associated places/peoples.
+    *   `Moscow`/`Russians`/`Kremlin`/`Russia`: All feature `Vladimir`, `Putin`, `Kremlin`, `Sergey`, `Nik` (names), `�` (replacement character, possibly indicating non-Latin names), `Moscow`.
+
+3.  **Political Roles/Concepts to Related Terms:**
+    *   `predecessor`/`predecessors`: `legacy`, `Ferdinand`, `discontinued`, `obsolete`, `archaic` (terms related to historical succession/oldness).
+    *   `presidential`: `MacArthur`, `Presidential`, `JFK`, `Kissinger`, `Kavanaugh` (names of presidents or figures associated with the presidency).
+
+4.  **Adjectives/Verbs:**
+    *   `arrogant`: `Mitt`, `hypocrisy`, `arrog` (arrogance), `Polit` (politics), `bastard` (related to political critique/personality).
+    *   `announced`: `Warner`, `Comey`, `Dominion`, `Wasteland`, `reneg` (names or terms related to specific news events/figures).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized knowledge base for political figures, entities, and concepts, providing strong biographical, geographical, or thematic associations, and demonstrating extreme sensitivity to exact input string form (including casing).
+","The input strings are short, comprising proper nouns or adjectives related to political figures, countries, cities, or political roles, with variations in casing.","The function consistently maps input political figures, countries, cities, or roles to a list of other proper nouns (names of related figures, places) or terms directly associated with their political or historical context, demonstrating high sensitivity to the exact casing of the input."

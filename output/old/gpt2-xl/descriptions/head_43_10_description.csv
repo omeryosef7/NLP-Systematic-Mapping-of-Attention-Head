@@ -1,0 +1,9 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common nouns related to food, drinks, and primary agricultural products or raw materials. The mappings consistently provide a list of five strings that are semantically related to the input. These relationships include: 
+1.  **Ingredients/Components**: For prepared foods, the ingredients are listed (e.g., 'bread' maps to 'wheat', 'loaf'; 'wine' maps to 'grape', 'grapes', 'vine').
+2.  **Related Products/Variants**: For raw materials, associated products are listed (e.g., 'cocoa' maps to 'chocolate', 'vanilla'; 'caffeine' maps to 'coffee', 'espresso').
+3.  **Categories/Synonyms**: Broader categories or close synonyms are provided (e.g., 'fruit' maps to 'apple'; 'rice' maps to 'grain').
+4.  **Morphological/Case Variations**: The input word itself (or its singular/plural and different casing forms) is frequently present in the output (e.g., 'wine', 'wines', 'Wine'; 'wheat', 'Wheat').
+5.  **Elemental/Material Relations**: For 'copper', other metals are listed ('zinc', 'tin', 'bronze').
+
+The function clearly operates by identifying the culinary or material domain of the input and then generating a family of related terms, including all common textual and grammatical variations.","The input strings are common English nouns exclusively related to food, drinks, agricultural products, or raw materials.","The function consistently maps each input string to a list of five related terms, which are primarily ingredients, related products, broader categories, morphological/case variations, or other materials within the same culinary or material domain."

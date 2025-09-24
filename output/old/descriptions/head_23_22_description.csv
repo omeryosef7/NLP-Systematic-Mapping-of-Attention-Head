@@ -1,0 +1,12 @@
+Reasoning,Input strings,Observed pattern
+"The input strings consist of a mix of common English proper names (primarily first names), and numerical strings. There are instances of leading spaces and duplicate inputs (`Emily`, `42`, `82`, `122`).
+
+Analyzing the mappings reveals the following patterns:
+
+1.  **Unconventional Semantic Associations for Names**: For inputs that are female proper names (`Hermione`, `Jessica`), a noticeable and counter-intuitive pattern is the inclusion of male-related terms in their output lists (e.g., `Hermione` maps to `boys, Males`; `Jessica` maps to `dad, fathers`). For `Emily`, the outputs are a mix of places and vague terms.
+2.  **Specific Numerical-to-Word Mappings**: For numerical inputs, there are highly specific and unusual semantic associations:
+    *   `42` (both instances) maps consistently to `third` (and its capitalized variants), suggesting a relationship like '42nd' or some other numerical sequence where 'third' is relevant. `Cheong` and `Pants` are also consistent.
+    *   `122` (both instances) maps to `Females`, among other terms, indicating a direct, non-numerical association.
+    *   `378` maps to `1861` (a year) and military/strength terms (`Commando`, `Strength`).
+3.  **Varied Output Types**: The output strings are a diverse mix of English words (full words, fragments), proper nouns, acronyms, and numbers (years). Many outputs seem arbitrary in a general context (e.g., `Joey` to `Chern, Sovere`), but the specific, counter-intuitive connections mentioned above stand out.
+4.  **Inconsistent Case/Space Sensitivity**: Duplicates like `Emily` (with/without space) show overlapping but not identical mappings. `42` (with/without space) maps identically, while `82` and `122` (with/without space) show partial overlaps, suggesting that sensitivity to leading spaces and exact casing varies depending on the specific input string or its type.","The input strings are a mixed list of common English proper names and numerical strings, with some instances of leading spaces and duplicates.","The mapping function makes peculiar, often counter-intuitive, semantic associations: numerical inputs map to specific English words (e.g., '42' to 'third', '122' to 'Females') or years, and female proper names sometimes map to male-related terms (e.g., 'Hermione' to 'boys, Males')."

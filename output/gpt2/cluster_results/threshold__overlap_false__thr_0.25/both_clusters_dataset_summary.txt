@@ -1,0 +1,106 @@
+Dataset Pattern Analysis Summary: Both Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 5
+- Cross-cluster source tokens: 534
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 12 (2 heads):
+  Heads: layer_2_head_2, layer_1_head_0
+  Total source tokens: 289
+  Common sources: 68
+  Common pairs: 159
+  Top common sources: [('St', 2), ('Th', 2), ('cl', 2), ('B', 2), ('C', 2)]
+  Top common pairs: [('F->ruary', 2), ('H->inki', 2), ('K->Lumpur', 2)]
+
+Cluster 16 (2 heads):
+  Heads: layer_1_head_4, layer_2_head_10
+  Total source tokens: 314
+  Common sources: 70
+  Common pairs: 157
+  Top common sources: [('(', 2), (')', 2), ('(&', 2), (',', 2), ('-', 2)]
+  Top common pairs: [('(\'->),"', 2), ('official->uthor', 2), ('("->),"', 2)]
+
+Cluster 19 (11 heads):
+  Heads: layer_8_head_2, layer_11_head_2, layer_9_head_6, layer_1_head_7, layer_9_head_8, layer_6_head_10, layer_9_head_11, layer_10_head_0, layer_2_head_1, layer_7_head_6, layer_10_head_3
+  Total source tokens: 1707
+  Common sources: 187
+  Common pairs: 195
+  Top common sources: [('didnt', 5), ('Sydney', 5), ('doesnt', 5), ('£', 2), ('!!', 3)]
+  Top common pairs: [('getting->alot', 3), ('cheap->doesnt', 3), ('somebody->somebody', 3)]
+
+Cluster 94 (3 heads):
+  Heads: layer_8_head_11, layer_9_head_9, layer_7_head_10
+  Total source tokens: 540
+  Common sources: 52
+  Common pairs: 171
+  Top common sources: [('rab', 3), ('R', 3), ('Arn', 3), ('ih', 3), ('Az', 3)]
+  Top common pairs: [('gu->gu', 3), ('aj->aj', 3), ('Pr->Pr', 3)]
+
+Cluster 115 (2 heads):
+  Heads: layer_10_head_9, layer_9_head_7
+  Total source tokens: 356
+  Common sources: 33
+  Common pairs: 160
+  Top common sources: [('He', 2), ('heroine', 2), ('girl', 2), ('opausal', 2), ('Actress', 2)]
+  Top common pairs: [('he->His', 2), ('we->ourselves', 2), ('his->His', 2)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  'St' appears in clusters: [12]
+  'Th' appears in clusters: [12]
+  'cl' appears in clusters: [12]
+  'B' appears in clusters: [12]
+  'C' appears in clusters: [12]
+  'D' appears in clusters: [12]
+  'E' appears in clusters: [12]
+  'F' appears in clusters: [12]
+  'G' appears in clusters: [12]
+  'H' appears in clusters: [12]
+  'K' appears in clusters: [12]
+  'un' appears in clusters: [12]
+  'L' appears in clusters: [12]
+  'M' appears in clusters: [12]
+  'Un' appears in clusters: [12]
+  'P' appears in clusters: [12]
+  'R' appears in clusters: [12]
+  'S' appears in clusters: [12]
+  'T' appears in clusters: [12]
+  'O' appears in clusters: [12]
+  'V' appears in clusters: [12]
+  'W' appears in clusters: [12]
+  'As' appears in clusters: [12]
+  'Y' appears in clusters: [12]
+  'b' appears in clusters: [12]
+  'c' appears in clusters: [12]
+  'd' appears in clusters: [12]
+  'f' appears in clusters: [12]
+  'g' appears in clusters: [12]
+  'l' appears in clusters: [12, 94]
+  'm' appears in clusters: [12]
+  'n' appears in clusters: [12]
+  'p' appears in clusters: [12]
+  'r' appears in clusters: [12, 94]
+  't' appears in clusters: [12]
+  'dis' appears in clusters: [12]
+  'w' appears in clusters: [12]
+  'sp' appears in clusters: [12]
+  'At' appears in clusters: [12]
+  'Ch' appears in clusters: [12]
+  'Gl' appears in clusters: [12]
+  'sc' appears in clusters: [12]
+  'N' appears in clusters: [12]
+  'Co' appears in clusters: [12]
+  're' appears in clusters: [12]
+  's' appears in clusters: [12]
+  'o' appears in clusters: [12]
+  'com' appears in clusters: [12]
+  'make' appears in clusters: [12]
+  'h' appears in clusters: [12]

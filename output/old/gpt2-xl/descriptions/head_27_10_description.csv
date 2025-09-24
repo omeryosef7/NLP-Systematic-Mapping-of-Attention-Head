@@ -1,0 +1,18 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a cohesive list of common English auxiliary/linking verbs ('had', 'were', 'was', 'did', 'remained'), and various punctuation marks or their combinations. There are instances of duplicates and capitalization variations.
+
+Analyzing the mappings reveals two dominant and highly consistent patterns:
+
+1.  **Auxiliary Verb Mapping to Related Verbs/Forms (Dominant Pattern)**: For all inputs that are auxiliary or linking verbs, the output lists consistently contain other verbs (often past tense or past participle forms) that are semantically related, often implying a past state, dependence, or persistence. Crucially, 'hadn' (a negative contraction of 'had') appears very frequently across these verb outputs. Examples:
+    *   'had' -> 'hadn', 'seemed', 'mattered', 'depended'.
+    *   'were' -> 'hadn', 'depended', 'mattered'.
+    *   'was' -> 'hadn', 'mattered', 'depended', 'seemed'.
+    *   'did' -> 'mattered', 'depended', 'hadn'.
+    *   'remained' -> 'awaited', 'asserted', 'mattered', 'hadn'.
+
+2.  **Punctuation-to-Punctuation Mapping (Dominant Pattern)**: For all inputs that are punctuation marks or their combinations, the output lists consistently contain other punctuation marks or their combinations. These outputs are overwhelmingly variants or common stylistic alternatives of the input punctuation. There is a strong reuse of a limited set of punctuation symbols (e.g., `),`, `),`, `),`, `],`, `;`, `:`, `.`).
+    *   `:` and `;` and `.` map to each other and variants (`):`, `],`).
+    *   Parentheses-related inputs (`),`, `)`, `).`, `)` also map to other parentheses/bracket combinations.
+    *   The identical outputs for `),` indicate a direct lookup for that specific string. The duplicate `;` input also maps to a very similar set, confirming consistency.
+
+In essence, the function clearly distinguishes between auxiliary verbs and punctuation. For verbs, it provides a set of semantically related past-tense/state verbs. For punctuation, it provides a set of typographically related punctuation marks.","The input strings are a cohesive list of common English auxiliary/linking verbs and various punctuation marks or their combinations, with duplicates and capitalization variations.","The function consistently maps auxiliary/linking verbs to other semantically related verbs (often implying past states), while inputs that are punctuation marks consistently map to lists of other typographically related punctuation marks or their common combinations."

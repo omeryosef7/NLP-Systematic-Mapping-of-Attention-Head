@@ -1,0 +1,12 @@
+Reasoning,Input strings,Observed pattern
+"The input strings consist of a mix of proper nouns (e.g., 'Batman', 'Tolkien', 'Ruby', 'Hull', 'Rails', 'Spider', 'Hobbit', 'Goblin', 'Ember'), programming languages/frameworks (e.g., 'perl', 'Ruby', 'Rails', 'Ember'), and special characters/symbols (e.g., '‐', '\xad', '_'). There are duplicates and variations in casing and leading spaces.
+
+Analyzing the mappings reveals a very strong and consistent pattern across all inputs:
+1.  **Self-Inclusion and Morphological/Case Variants:** For almost every input, the output list includes the input string itself, often in different cases (e.g., 'Ruby', 'ruby') or morphological variations (e.g., 'Mage', 'Mages'; 'Goblin', 'goblins').
+2.  **Strong Semantic or Domain Association:** The outputs consistently include terms highly and directly related to the input's specific domain:
+    *   **Fictional/Literary:** 'Batman' maps to 'Arkham', 'Gotham'. 'Tolkien' maps to 'Saur', 'Gand', 'Hobbit', 'Bagg'. 'Hobbit' maps to 'Gand', 'Tolkien'. 'Spider' maps to 'Venom'. 'Goblin' maps to variations of itself.
+    *   **Programming/Frameworks:** 'perl' maps to '$_', '::' (common Perl syntax). 'Ruby' maps to 'Gem' (RubyGems). 'Rails' maps to 'Ruby', 'gems'. 'Ember' maps to 'Rails', 'Dart', 'Angular' (other web frameworks).
+    *   **Special Characters:** '‐', '\xad', '_' map to other similar punctuation marks, hyphens, or underscores, often including themselves.
+    *   **Place/Concept:** 'Hull' maps to 'Hub', 'Hammer', suggesting specific local associations.
+
+This pattern indicates a function that retrieves a lexical and semantic 'cluster' for each input, including its own variants and closely associated terms from its respective domain.","The input strings are a mix of proper nouns (often fictional or technological), programming languages/frameworks, and various punctuation marks or special characters.","The function maps each input string to a list of five other strings that are either direct morphological/case variations of the input or highly specific and closely semantically associated terms from the same domain (e.g., related characters, programming concepts, or similar punctuation marks)."

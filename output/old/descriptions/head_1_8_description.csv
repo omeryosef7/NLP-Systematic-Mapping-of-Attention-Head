@@ -1,0 +1,19 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mix of common English adverbs, verbs (various forms), nouns, single letters, and proper nouns (a franchise name). A key textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Pokémon' vs 'Pokémon' vs 'Pokemon', 'Additionally' vs 'Additionally'), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals some general patterns:
+
+1.  **'Pokémon' Variations to Abstract/General Concepts:** The various spellings/casings of 'Pokémon' (a proper noun for a media franchise) consistently map to a set of abstract or general concepts like `CASE`, `united`, `reconc` (reconciliation), `CONTIN` (continuation), `unanimous`, `understatement`, `contribut`, `consequ`. This is an interesting conceptual leap from a specific franchise to broader societal or legal terms.
+
+2.  **Adverbs of Addition/Sequence to Recurring Terms:** Inputs like 'utilizing', 'utilized', 'subsequently', 'Additionally', 'Additionally', 'nevertheless', 'notwithstanding' (adverbs indicating addition, sequence, or contrast) frequently map to a recurring set of terms like `maths`, `Textures`, `monop`, `Muse`, `holidays`.
+    *   `utilizing`/`utilized`/`Additionally`/`Additionally`: All feature `maths`, `Textures`, `monop`.
+
+3.  **Single Letters to Obscure Fragments:** The single letter inputs `e` and `r` map to highly diverse and obscure fragments or words that do not seem to share a clear semantic link.
+
+4.  **Specific Noun to Specific Terms:**
+    *   `offence`: Maps to `Cluster`, `Irwin`, `Alm` (names?), `ティ` (Japanese character for 'ti'), `ANN`.
+    *   `it`: Maps to `Episode`, `ideshow`, `Johann`, `swer`, `gie`. These could be related to media (episodes, sideshow).
+    *   `doubtless`: Maps to `avement`, `Dia`, `heid`, `idad`, `pection`, which are fragments or obscure terms.
+
+While some specific outputs remain obscure (e.g., `mummy` for 'utilizing', `akis` for 'utilized'), the patterns for 'Pokémon' variations and the adverbs of addition are quite clear, demonstrating a function that maps inputs to specific conceptual clusters based on exact string matching.
+","The input strings are short, comprising common English adverbs, verbs (various forms), nouns, single letters, and a proper noun (franchise name), with variations in casing.","The function primarily maps variations of the 'Pokémon' input to abstract or general societal/legal concepts, and adverbs of addition or sequence to a recurring set of specific, often fragmented, terms; it demonstrates high sensitivity to the exact casing of the input string."

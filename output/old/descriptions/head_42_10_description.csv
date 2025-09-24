@@ -1,0 +1,6 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English prepositions and auxiliary verbs, often with varying capitalization. The mappings consistently provide a list of five strings for each input. A very clear pattern emerges: 
+1.  **For all prepositions** ('From', 'Of', 'By', 'Within', 'To'), the outputs are almost exclusively permutations of 'To' and 'to' (with varying capitalization and spacing). This suggests a strong mapping to a single, very common preposition. 
+2.  **For all forms of the auxiliary verb 'will'** ('will', 'Will', 'WILL'), the outputs are consistently permutations of 'Will', 'will', and 'WILL' (i.e., different case variations of 'will').
+
+The function appears to categorize the input into either 'preposition' or 'will-verb' and then return a fixed set of highly common related terms (or just 'to' for prepositions) in various casings.","The input strings consist solely of common English prepositions and the auxiliary verb 'will', often with varying capitalization.","The function consistently maps all input prepositions to variations of 'To'/'to', and all forms of 'will' to various case permutations of 'will', indicating a fixed set of outputs based on the input's word type."

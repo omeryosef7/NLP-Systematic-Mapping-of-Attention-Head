@@ -1,0 +1,18 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively short numerical values (two-digit and three-digit numbers). A critical textual observation is the frequent presence of inputs that are identical except for a leading space (e.g., '136' vs '136', '146' vs '146', '137' vs '137', '82' vs '82'). These subtle differences consistently lead to distinct sets of output strings, highlighting the function's extreme sensitivity to exact input form, including whitespace.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **mapping numbers to their last digit, often in numerical or ordinal form, along with some specific terms**:
+
+1.  **Last Digit Mapping with Numerical/Ordinal Forms:** For almost all numerical inputs, the output lists overwhelmingly consist of:
+    *   The last digit of the input number, in both numerical form (e.g., '6', '7', '8', '5') and its English word/ordinal form (e.g., 'Six', 'Seventh', 'Eight', 'Five').
+    *   The input number itself is also often present in the output, or a nearby variant.
+    *   Examples:
+        *   `136`/`136`/`006`/` 106`/`146`/`146`/` 86`: All map heavily to `6`, `Six`, `six`, `Sixth`.
+        *   `137`/`137`: Map to `7`, `Seven`, `Seventh`, `seven`.
+        *   `82`/`82`: Map to `Eight`, `8`, `eight`, `Eighth`.
+        *   `55`/`145`: Map to `5`, `Five`, `Fif`.
+        *   `125`: `五` (Japanese 'go' for five), `12`, `twelve`, `Franc`.
+
+2.  **Sensitivity to Leading Space:** The explicit distinction in outputs for numbers with and without leading spaces is a fundamental aspect of the function. For instance, `136` vs ` 136` or `146` vs `146` produce different lists, even though both sets derive from the same last-digit pattern. The `006` input, despite the leading zeroes, also follows the '6' pattern.
+
+While some outputs like `Third` for `82` or `Franc` for `125` are minor outliers, the dominant pattern of mapping numbers to their last digit (numerically and ordinally) is exceptionally clear and consistent across all inputs. The function operates like a specialized lookup table that extracts and presents information based on the terminal digit of the input number, combined with its exact string representation.","The input strings are short, comprising exclusively two-digit and three-digit numerical values, with variations in the presence or absence of a leading space and leading zeros.","The function consistently maps each numerical input string to its last digit, presented in both numerical and English word/ordinal forms (e.g., '6', 'Six', 'Sixth'), demonstrating high sensitivity to the exact textual form, including leading spaces."

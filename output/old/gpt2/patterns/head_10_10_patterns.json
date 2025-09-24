@@ -1,0 +1,8 @@
+{
+  "grammatical_token_fragment_mapping": {
+    "Reasoning": "The inputs consist of common English grammatical function words (articles, prepositions, conjunctions, adverbs) and punctuation marks. The observed pattern is that each of these inputs maps to a list of short, distinct character sequences. These outputs are typically 2-4 characters long, often capitalized, and resemble abbreviations, initialisms, or phonetic fragments rather than semantically related words. This suggests they function as arbitrary codes or unique identifiers associated with these high-frequency linguistic elements.",
+    "Input strings": "Common English grammatical function words and punctuation marks.",
+    "Observed pattern": "Each input is associated with a set of short, often capitalized, character sequences that function as unique identifiers or phonetic fragments.",
+    "example": "when -> Wil"
+  }
+}

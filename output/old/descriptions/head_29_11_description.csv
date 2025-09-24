@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of English adjectives, adverbs, nouns, and verbs, primarily describing concepts of strong negative emotion (anger, rage, fury), destructive actions, or related behaviors. There are two exceptions: 'relaxation' (positive/neutral) and 'miraculous' (positive). There are instances of capitalization variations and morphological variants.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Semantic and Morphological Relatedness (Dominant Pattern)**: For every single input string, the five output strings are consistently direct synonyms, morphological variants (different parts of speech, singular/plural, different tenses), or very closely related concepts within the same emotional/action domain. This is the overwhelming and clear pattern.
+    *   **Self-Reference**: The input word itself (or a slight casing/spacing variant) is almost always present in the output list (e.g., 'angry', 'angrily', 'furious', 'destructive', 'ruthless', 'relaxation', 'enraged', 'fury', 'raging', 'miraculous', 'outrageous', 'raged', 'antics', 'confrontation', 'prevents').
+    *   **Morphological Variants**: Outputs frequently include different forms of the input word (e.g., 'angry' -> 'anger'; 'destructive' -> 'destruction, destroying'; 'miraculous' -> 'miracle, miracles'; 'confrontation' -> 'confront, clashes, clashed'; 'prevents' -> 'preventing, Prevent').
+    *   **Synonyms/Closely Related Concepts**: For example, 'furious' maps to 'vengeance'; 'ruthless' maps to 'merciless, brutal, Killing'; 'relaxation' maps to 'relaxing, relax, easing'; 'outrageous' maps to 'outlandish, obscene, incendiary'; 'antics' maps to 'prank, spoof, stunts, shenanigans'.
+
+2.  **Consistency Across Inputs**: This pattern holds true for all inputs, demonstrating a very clear and systematic function.
+
+3.  **Limited Fragmentation**: While some outputs are fragments (e.g., 'retali', 'Demolition', 'mirac', 'incendiary', 'shenan'), the majority are full, recognizable words or common abbreviations.
+
+In essence, the function consistently provides a comprehensive set of terms directly and strongly related to the input word's meaning and form, emphasizing semantic expansion and morphological derivation.","The input strings are a highly cohesive list of English adjectives, adverbs, nouns, and verbs, primarily describing strong negative emotions or destructive actions, with two exceptions for positive concepts.","The function consistently maps each input word to a list of five highly semantically and/or morphologically related terms, typically including the input word itself, its synonyms, morphological variants, or closely associated concepts within the same emotional or action domain."

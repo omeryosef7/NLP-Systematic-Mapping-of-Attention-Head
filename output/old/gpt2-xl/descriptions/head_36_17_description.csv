@@ -1,0 +1,12 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are predominantly proper nouns, falling into distinct categories: geographical locations (states, cities), technology companies/platforms/languages, sports teams, fictional characters, and influential individuals. Many inputs appear as duplicates or with slight casing variations.
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Self-Inclusion and Morphological/Case Variants:** The output list almost always includes the input string itself in various casings (lowercase, title case, uppercase) or slight morphological variations (e.g., abbreviations like 'Nev' for 'Nevada', or 'rupal' for 'Drupal').
+2.  **Strong Domain-Specific Semantic Association:** Beyond simple variations, the outputs consistently comprise other terms that are highly and directly related to the input's specific domain or context:
+    *   **Geographical Entities:** Map to other major cities, abbreviations, states, or associated cultural/sports entities within that region (e.g., 'Denver' maps to 'Broncos', 'Nuggets', 'Colorado'; 'Helsinki' maps to 'Finnish', 'Finland').
+    *   **Technology Entities:** Map to related technologies, companies, or products (e.g., 'PHP' maps to 'Drupal', 'MySQL'; 'Oracle' maps to 'Java', 'SAP', 'Palo').
+    *   **Fictional Characters:** Map to other characters or key elements from their universe (e.g., 'Superman' maps to 'Krypt', 'Luthor', 'Lois', 'Clark').
+    *   **Specific Individuals:** Map to their most notable creations or associations (e.g., 'Satoshi' maps to 'Bitcoin').
+
+This pattern indicates a function that retrieves a highly specific lexical and semantic 'cluster' for each input, encompassing its varied forms and closely associated terms from its defined real-world context.","The input strings are primarily proper nouns, categorizing as geographical locations, technology-related terms, sports teams, fictional characters, and specific individuals, often with varying capitalization.","The function maps each input proper noun to a list of five other strings that are either direct morphological or case variations of the input, or highly specific and closely semantically associated terms from the same real-world domain (e.g., related places, associated products/people, or elements from their universe)."

@@ -1,0 +1,6 @@
+cluster_id,input_tokens,concept,confidence
+cluster_patterns/0,Which | of | your | our | That | if | Of | any | In | on | which | This | ) | these | after | and | a | When | : | At | an | what | To | the | While | Their | to | in | its | As,Function words,98
+cluster_patterns/1,"of | ?), | %) | ) | .) | !). | '] | , | . | / | ""), | ""). | ), | )— | ⏎ | !), | ., | ?). | ,"" | !) | ."" | - | )/ | "") | ): | )) | ]) | ') | in | (",Special Characters,100
+cluster_patterns/2,c | un | d | St | Y | H | L | M | T | V | F | S | As | l | Th | D | B | Un | O | C | cl | f | K | g | b | P | E | G | R | W,Alphabet letters,98
+cluster_patterns/3,holding | addition | brings | create | put | removing | placed | stop | leave | looks | brought | added | provide | lost | obtain | give | turn | send | putting | leaving | tell | bring | taken | turning | making | received | gives | Putting | asking | created,Manipulation,95
+cluster_patterns/4,advanced | ournament | Technical | ournaments | creatively | gameplay | intrinsically | ] | Additional | multiplayer | evolves | evolving | magically | <|endoftext|> | Compar | constants | civilizations | Various | assorted | inadvertently | mysteriously | progressively | Produ | asonable | cellaneous | terrorist | Collider | llular | combat | supplemental,Video Game Evolution,90

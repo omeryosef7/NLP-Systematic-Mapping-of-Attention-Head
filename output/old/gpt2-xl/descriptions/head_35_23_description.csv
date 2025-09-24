@@ -1,0 +1,11 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English pronouns (possessive and objective cases, e.g., 'me', 'my', 'your', 'you', 'myself', 'I'), and common English adverbs (e.g., 'even', 'only', 'just'). Many inputs are repeated with varying capitalization (e.g., 'My', 'Your', 'Even').
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Pronoun Family:** For all pronoun inputs (e.g., 'me', 'my', 'your', 'you', 'myself', 'I'), the outputs are consistently other pronouns from the same 'person' and/or 'reflexive' family. For instance:
+    *   'me', 'my', 'myself', 'I' all map to various forms of 'my' and 'myself' in different casings.
+    *   'your', 'you', 'yourself' all map to various forms of 'your' and 'yourself' in different casings.
+2.  **Adverb Family:** For all adverb inputs (e.g., 'even', 'only', 'just'), the outputs are consistently the input adverb itself in various casing forms (lowercase, title case, uppercase). This indicates a focus on orthographic variants.
+3.  **Self-Inclusion and Case Variants:** The input string itself (or a direct morphological/case variant) is always included multiple times within its output list.
+
+This pattern clearly indicates a function that retrieves a tightly-knit lexical and morphological 'cluster' for each input, focusing on pronoun families or casing variations of adverbs.","The input strings are common English pronouns (personal, possessive, reflexive) and common adverbs, often repeated with varying capitalization.","The function maps input pronouns to other pronouns within the same personal or reflexive family, and maps input adverbs to their orthographic (casing) variations, with all mappings consistently including the input word itself in different forms."

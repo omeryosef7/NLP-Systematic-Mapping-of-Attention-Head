@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of English prepositions and a related adverb ('throughout'), with many duplicates or variations in capitalization. These words primarily describe spatial relationships or movement.
+
+Analyzing the mappings reveals two very strong and consistent patterns:
+
+1.  **Self-Reference and Case/Form Variants (Dominant Pattern)**: For almost every input word, the five output strings are overwhelmingly the input word itself, its morphological variants (e.g., 'thru' for 'through'), and different casing variations (e.g., 'into', 'INTO', 'Into'). This is the most consistent pattern across the dataset.
+
+2.  **Semantic Synonyms/Near-Synonyms**: When the output is not a direct variant, it is a close semantic synonym. For example, 'among' maps to 'between' and 'amongst'.
+
+3.  **Consistency Across Duplicates**: For inputs that are identical (e.g., 'into' appears twice with identical outputs), this confirms a direct lookup. For duplicates with only casing differences (e.g., 'between' vs 'between'), the outputs are also identical, indicating case-insensitivity or normalization for these prepositions. The same applies to 'through' vs 'through'.
+
+4.  **Limited Output Vocabulary**: The set of output strings is extremely constrained, largely consisting only of the input words themselves and their direct, common variants.
+
+5.  **Outlier**: The only potential outlier is 'throughout', which includes 'Found', 'regul', 'Redd', 'vibr', 'flex' alongside itself, breaking the pattern of purely direct variants. However, 'throughout' itself is more about extent than just a static spatial relationship.
+
+In essence, the function takes a preposition and provides a list of its most common textual and casing variations, effectively acting as a highly precise self-referential generator with minimal semantic expansion beyond very close synonyms.","The input strings are a highly cohesive list of English prepositions and a related adverb, with many duplicates and variations in capitalization.","The function consistently maps each input preposition to a list of five textual and casing variants of the input word itself, along with very close semantic synonyms, demonstrating a highly precise self-referential or near-synonymous generation."

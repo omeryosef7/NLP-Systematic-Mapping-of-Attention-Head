@@ -1,0 +1,102 @@
+{
+  "cluster_id": "cluster_patterns/48",
+  "cluster_size": 14,
+  "pair_count": 20,
+  "cluster_heads": [
+    [
+      15,
+      11
+    ],
+    [
+      29,
+      14
+    ],
+    [
+      24,
+      12
+    ],
+    [
+      2,
+      22
+    ],
+    [
+      27,
+      8
+    ],
+    [
+      28,
+      2
+    ],
+    [
+      46,
+      14
+    ],
+    [
+      1,
+      22
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      31,
+      14
+    ],
+    [
+      4,
+      19
+    ],
+    [
+      35,
+      14
+    ],
+    [
+      30,
+      13
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "sample_pairs": [
+    [
+      "user",
+      "player"
+    ],
+    [
+      "bad",
+      "poor"
+    ],
+    [
+      "Dr",
+      "doctor"
+    ],
+    [
+      "USA",
+      "America"
+    ],
+    [
+      "fruit",
+      "apple"
+    ]
+  ],
+  "metrics": {
+    "within_cluster_avg": 0.0,
+    "outside_cluster_avg": 0.0,
+    "difference": 0.0,
+    "ratio": 1.0,
+    "percentage_improvement": 0.0,
+    "times_better": 1.0,
+    "absolute_improvement": 0.0,
+    "within_cluster_std": 0.0,
+    "outside_cluster_std": 0.0,
+    "within_cluster_min": 0.0,
+    "within_cluster_max": 0.0,
+    "outside_cluster_max": 0.0,
+    "outside_cluster_min": 0.0
+  },
+  "all_head_scores": {},
+  "early_terminated": true
+}

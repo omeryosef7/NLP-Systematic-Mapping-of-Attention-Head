@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively numerical, specifically multiples of 10 (or occasionally 5) within a three-digit range, with some instances having a leading space (e.g., ' 90' vs '90') and duplicates. They represent quantities.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Numerical Transformations (Dominant Pattern)**: For every single numerical input, the five output strings are overwhelmingly other numerical values. These outputs consistently include:
+    *   **Self-reference**: The input number itself (often duplicated within the list).
+    *   **Numerical proximity**: Numbers that are numerically adjacent (e.g., '90' -> '95'), or often, *multiples* or *halves/doubles* of the input number or other numbers in the same range (e.g., '20' -> '40, 60, 80, 70, 30'; '100' -> '200, 1000'; '200' -> '400, 300, 500').
+    *   **Reused Set**: There's a clear reuse of certain number ranges across multiple inputs, suggesting a pre-defined set of relevant numbers.
+
+2.  **Leading Space Sensitivity (Partial)**: For duplicate numerical inputs that differ only by a leading space (e.g., ' 90' vs '90', ' 100' vs '100', ' 180' vs '180'), the outputs are highly consistent, often identical or sharing most elements. This indicates a very high degree of normalization or consistent lookup for the numerical value, largely ignoring leading spaces.
+
+3.  **No Textual Elements**: Unlike some previous examples, the outputs here are exclusively numerical, reinforcing the pattern of numerical transformation.
+
+In essence, the function takes numerical inputs and maps them to a combination of the number itself and other related numerical values, often multiples or numbers within a specific range, demonstrating a clear numerical association logic.","The input strings are exclusively numerical, representing multiples of 10 (or 5) within a three-digit range, with some instances including leading spaces and duplicates.","The function consistently maps each numerical input string to a list of five other numerical values, typically including the input number itself (often duplicated) and numerically related values such as multiples or numbers within the same range, showing a clear numerical transformation pattern."

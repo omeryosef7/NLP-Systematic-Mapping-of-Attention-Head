@@ -1,0 +1,20 @@
+# General project configuration
+
+huggingface_models:
+  # Use canonical HuggingFace model names as in model_name_to_printing_name (see paper_utils.py)
+  gemma2: google/gemma-2-2b-it           # Gemma2
+  gpt2-xl: gpt2-xl                       # GPT-2 xl
+  gpt2: gpt2                             # GPT-2
+
+# API keys 
+gpt_api_key: ''
+gemini_api_key: ''
+
+root_dir: './'
+maps_legacy_dir: './MAPS_legacy'
+
+
+# Experiment settings
+use_gpu: true
+num_workers: 4
+random_seed: 42

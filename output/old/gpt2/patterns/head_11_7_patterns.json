@@ -1,0 +1,14 @@
+{
+  "word_form_variations": {
+    "Reasoning": "This mapping consistently provides different morphological forms (capitalization, singular/plural, derived adverbs/adjectives) or direct antonyms of the input word itself.",
+    "Input strings": "These inputs are common English nouns and adjectives, often referring to a type of entity or a characteristic.",
+    "Observed pattern": "The outputs are consistently morphological variations of the input word (e.g., changing case, pluralization, adverbial forms) or its direct semantic opposite.",
+    "example": "Private -> privately"
+  },
+  "thematic_category_association": {
+    "Reasoning": "This mapping consistently associates input words with other distinct words that belong to the same broader semantic or thematic category, rather than being direct forms or antonyms of the input.",
+    "Input strings": "These inputs are nouns or adjectives referring to origins, technologies, or places of production.",
+    "Observed pattern": "The outputs are consistently other nouns or adjectives that share a common thematic category or represent related concepts within a specific domain.",
+    "example": "Arabic -> Indian"
+  }
+}

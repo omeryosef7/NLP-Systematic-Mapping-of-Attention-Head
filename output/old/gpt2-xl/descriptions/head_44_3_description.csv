@@ -1,0 +1,11 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English words, divided into two clear categories: numbers spelled out (e.g., 'nine', 'Six', 'eight', 'two', 'forty', 'Ten', 'Four', 'twelve', 'three', 'five', 'Write', 'write', 'six') and forms of the verb 'write' (e.g., 'writes', 'wrote', 'Write', 'write'). They appear in various morphological forms (singular/plural, verb tenses) and casings.
+
+Upon examining the mappings, a very strong and consistent pattern emerges across both categories:
+
+1.  **Number Words:** For all inputs that are numbers spelled out, the outputs are consistently other single-digit or two-digit numbers spelled out, often numerically close to the input or drawn from a small pool of high-frequency numbers (e.g., 'nine' maps to 'seven', 'eight', 'six', 'eleven'; 'forty' maps to 'eighty', 'seventy', 'sixteen', 'eight'; 'five' maps to 'four', 'six', 'seven'). This indicates a mapping to a set of related numerical words.
+2.  **'write' Verb Forms:** For all inputs that are forms of the verb 'write' (e.g., 'writes', 'wrote', 'Write', 'write'), the outputs are consistently other morphological and casing variations of the verb 'write' (e.g., 'write', 'writes', 'writing', 'wrote').
+
+3.  **Self-Inclusion and Case/Morphological Variants:** The input string itself (or a direct morphological/case variant) is almost always included multiple times within its output list.
+
+This pattern clearly indicates a function that retrieves a tightly-knit lexical and morphological 'family' or 'cluster' for each input, encompassing its varied forms and closely associated terms within its immediate word domain.","The input strings are common English words, exclusively numbers spelled out or different forms of the verb 'write', often appearing in various morphological forms and casings.","The function maps input number words to a list of other numerically related number words, and maps input verb forms of 'write' to a list of its other morphological and orthographic variants, consistently providing very close variants within the same lexical family."

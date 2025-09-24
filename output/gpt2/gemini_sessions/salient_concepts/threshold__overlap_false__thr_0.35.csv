@@ -1,0 +1,6 @@
+cluster_id,input_tokens,concept,confidence
+cluster_patterns/6,<|endoftext|> | evolving | combat | progressively | constants | Additional | Produ | inadvertently | gameplay | cellaneous | civilizations | Technical | magically | llular | advanced | asonable | multiplayer | creatively | ournament | evolves | mysteriously | supplemental | terrorist | intrinsically | ] | ournaments | assorted | Collider | Various | Compar,Evolving Game Systems,90
+cluster_patterns/12,l | c | g | B | O | S | Y | V | F | cl | Th | E | K | f | W | St | un | C | b | G | As | Un | H | d | T | L | P | R | M | D,Scientific Symbols,95
+cluster_patterns/13,on | Their | a | any | our | if | your | At | This | Of | As | Which | what | in | these | its | after | which | and | the | to | of | When | ) | In | While | To | That | an | :,Function Words,95
+cluster_patterns/16,"]) | )/ | ""). | !) | in | )— | ): | ), | !). | - | ""), | ,"" | , | / | ."" | )) | ?). | %) | "") | of | '] | ?), | !), | . | ') | ., | ( | ) | .) | ⏎",Punctuation,95
+cluster_patterns/32,put | turning | leave | Putting | send | added | gives | holding | placed | turn | bring | addition | putting | created | looks | removing | brought | taken | tell | asking | give | stop | create | making | lost | obtain | brings | provide | received | leaving,Interacting with objects/entities,95

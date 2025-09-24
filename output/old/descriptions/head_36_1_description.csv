@@ -1,0 +1,20 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mix of common English verbs (past participle, present participle, base form), nouns, and prepositions. Many relate to communication, knowledge, or discovery (e.g., 'stated', 'noted', 'Noticed', 'noting', 'known', 'concluded', 'discovered', 'wondering', 'wonder', 'observed', 'believed'). There's also the very common preposition 'of', and one proper noun-like input 'Note'. A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Note' vs 'noted') or are related forms, which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern:
+
+1.  **Overwhelming Dominance of 'of' and 'nobody' Variants:** For *most* input strings, especially verbs related to communication, knowledge, or discovery, the output lists overwhelmingly feature a very limited set of terms, primarily different casings of `of` (`of`, `Of`, `OF`) and `nobody`. The specific distribution and order of these terms vary by input.
+    *   `stated`, `noted`, `Noticed`, `noting`, `known`, `igated` (investigated), `discovered`, `observed`: All heavily feature `of`, `Of`, `nobody`, `they` (related to 'nobody').
+
+2.  **Self-Reference and Related Prepositions for 'of':**
+    *   `of`: `of`, `of`, `Of`, `thereof`, `OF` (all direct variants of 'of' and its compound adverb).
+
+3.  **Specific Semantic Links (with `of`/`nobody` mixed in):**
+    *   `Note`: `of`, `of`, `Of`, `oft`, `Dim` (less clear but 'oft' could be abbreviation for 'often', 'Dim' for 'diminished' - maybe relating to a 'note' of something).
+    *   `concluded`: `rig`, `aqu`, `they`, `Brent`, `nobody`.
+    *   `wondering`/`wonder`: `ゴ` (Japanese character), `haul`, `Marketable`, `rig`, `Robbins`, `there`, `Barbar` (mix of seemingly unrelated words and a specific character).
+    *   `believed`: `ゴ`, `aqu`, `nobody`, `kos`, `�`.
+    *   `emergence`: `Train`, `Rating`, `Hundred`, `nery`, `qqa` (abstract terms, some numerical).
+
+This is a very clear and consistently applied pattern, especially for the high frequency of `of` and `nobody` in the outputs. The function appears to specialize in generating lexical associations where the outputs are either direct variants of a common preposition, or very generic placeholder terms, demonstrating extreme sensitivity to exact input string form.
+","The input strings are short, comprising common English verbs (various forms) related to communication, knowledge, or discovery, along with one common preposition and a proper noun-like input, with variations in casing and morphology.","The function consistently maps most input verbs (related to communication or knowledge) to a recurring set of very common words, predominantly different casings of 'of' and 'nobody', while the preposition 'of' maps to its own direct variants, demonstrating high sensitivity to the exact form of the input."

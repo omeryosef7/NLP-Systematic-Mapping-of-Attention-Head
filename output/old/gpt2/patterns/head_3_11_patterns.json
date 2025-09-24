@@ -1,0 +1,14 @@
+{
+  "superlative_intensifier": {
+    "Reasoning": "This mapping consistently takes English superlative adjectives or adverbs as input. The outputs are terms that emphasize or complete the extreme nature implied by the superlative, often using words like 'ever', 'imaginable', or 'conceivable'.",
+    "Input strings": "These inputs are English superlative adjectives or adverbs (e.g., 'biggest', 'most', 'highest').",
+    "Observed pattern": "The outputs are consistently intensifiers or quantifiers that express an extreme degree or possibility related to the superlative quality.",
+    "example": "highest -> conceivable"
+  },
+  "functional_word_to_associated_concept": {
+    "Reasoning": "This mapping consistently takes common English functional words (articles, determiners, adverbs, conjunctions) as input. The outputs are diverse, ranging from specific roles, abstract concepts, or other functional/fragmented terms, which are semantically or contextually associated with the general use of the input word.",
+    "Input strings": "These inputs are common English functional words (e.g., 'a', 'the', 'never', 'same').",
+    "Observed pattern": "The outputs are consistently abstract nouns, roles, or other fragmented/functional terms that are conceptually associated with the input's usage.",
+    "example": "the -> community"
+  }
+}

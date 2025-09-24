@@ -1,0 +1,162 @@
+{
+  "cluster_id": "cluster_patterns/147",
+  "cluster_size": 29,
+  "pair_count": 28,
+  "cluster_heads": [
+    [
+      15,
+      11
+    ],
+    [
+      7,
+      21
+    ],
+    [
+      2,
+      20
+    ],
+    [
+      46,
+      14
+    ],
+    [
+      23,
+      14
+    ],
+    [
+      36,
+      12
+    ],
+    [
+      33,
+      5
+    ],
+    [
+      41,
+      17
+    ],
+    [
+      31,
+      14
+    ],
+    [
+      24,
+      2
+    ],
+    [
+      21,
+      16
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      19,
+      5
+    ],
+    [
+      29,
+      14
+    ],
+    [
+      27,
+      1
+    ],
+    [
+      24,
+      12
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      37,
+      12
+    ],
+    [
+      27,
+      8
+    ],
+    [
+      27,
+      10
+    ],
+    [
+      14,
+      17
+    ],
+    [
+      27,
+      14
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      40,
+      10
+    ],
+    [
+      35,
+      14
+    ],
+    [
+      38,
+      4
+    ],
+    [
+      30,
+      13
+    ],
+    [
+      30,
+      14
+    ],
+    [
+      28,
+      2
+    ]
+  ],
+  "sample_pairs": [
+    [
+      "eat",
+      "eating"
+    ],
+    [
+      "good",
+      "better"
+    ],
+    [
+      "box",
+      "boxes"
+    ],
+    [
+      "sing",
+      "sung"
+    ],
+    [
+      "go",
+      "went"
+    ]
+  ],
+  "metrics": {
+    "within_cluster_avg": 0.0,
+    "outside_cluster_avg": 0.0,
+    "difference": 0.0,
+    "ratio": 1.0,
+    "percentage_improvement": 0.0,
+    "times_better": 1.0,
+    "absolute_improvement": 0.0,
+    "within_cluster_std": 0.0,
+    "outside_cluster_std": 0.0,
+    "within_cluster_min": 0.0,
+    "within_cluster_max": 0.0,
+    "outside_cluster_max": 0.0,
+    "outside_cluster_min": 0.0
+  },
+  "all_head_scores": {},
+  "early_terminated": true
+}

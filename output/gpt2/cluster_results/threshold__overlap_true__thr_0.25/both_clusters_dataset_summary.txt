@@ -1,0 +1,154 @@
+Dataset Pattern Analysis Summary: Both Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 11
+- Cross-cluster source tokens: 503
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 0 (5 heads):
+  Heads: layer_8_head_2, layer_6_head_10, layer_9_head_11, layer_2_head_1, layer_7_head_6
+  Total source tokens: 784
+  Common sources: 139
+  Common pairs: 196
+  Top common sources: [('didnt', 5), ('doesnt', 5), ('!!', 3), ('dont', 5), ('google', 4)]
+  Top common pairs: [('Everybody->everybody', 2), ('Whilst->Whilst', 5), ('isations->realise', 4)]
+
+Cluster 1 (3 heads):
+  Heads: layer_2_head_1, layer_8_head_2, layer_1_head_7
+  Total source tokens: 516
+  Common sources: 74
+  Common pairs: 194
+  Top common sources: [('British', 3), ('£', 2), ('Britain', 3), ('UK', 3), ('emphas', 2)]
+  Top common pairs: [('programme->programme', 3), ('organis->organis', 3), ('realised->realise', 3)]
+
+Cluster 2 (3 heads):
+  Heads: layer_8_head_2, layer_10_head_3, layer_9_head_11
+  Total source tokens: 515
+  Common sources: 62
+  Common pairs: 195
+  Top common sources: [('emphas', 3), ('\xad', 3), ('organis', 3), ('",', 3), ('Sydney', 3)]
+  Top common pairs: [('foc->realise', 3), ('emphas->realise', 3), ('centre->realise', 3)]
+
+Cluster 3 (2 heads):
+  Heads: layer_2_head_2, layer_1_head_0
+  Total source tokens: 289
+  Common sources: 68
+  Common pairs: 159
+  Top common sources: [('St', 2), ('Th', 2), ('cl', 2), ('B', 2), ('C', 2)]
+  Top common pairs: [('F->ruary', 2), ('H->inki', 2), ('K->Lumpur', 2)]
+
+Cluster 4 (2 heads):
+  Heads: layer_1_head_4, layer_2_head_10
+  Total source tokens: 314
+  Common sources: 70
+  Common pairs: 157
+  Top common sources: [('(', 2), (')', 2), ('(&', 2), (',', 2), ('-', 2)]
+  Top common pairs: [('(\'->),"', 2), ('official->uthor', 2), ('("->),"', 2)]
+
+Cluster 5 (3 heads):
+  Heads: layer_10_head_3, layer_9_head_8, layer_9_head_11
+  Total source tokens: 530
+  Common sources: 59
+  Common pairs: 171
+  Top common sources: [('Sydney', 3), ('Auckland', 3), ('Melbourne', 3), ('\xad', 2), ('emphas', 2)]
+  Top common pairs: [('--->--', 2), ('–->–', 2), ('—->—', 2)]
+
+Cluster 6 (3 heads):
+  Heads: layer_10_head_0, layer_9_head_8, layer_11_head_2
+  Total source tokens: 528
+  Common sources: 60
+  Common pairs: 173
+  Top common sources: [('Israel', 3), ('Ukrainian', 3), ('Ukraine', 3), ('Palestinian', 2), ('Colorado', 2)]
+  Top common pairs: [('Israel->Israel', 3), ('coal->coal', 3), ('Magic->Magic', 3)]
+
+Cluster 7 (3 heads):
+  Heads: layer_10_head_3, layer_9_head_8, layer_11_head_2
+  Total source tokens: 524
+  Common sources: 61
+  Common pairs: 164
+  Top common sources: [('Sydney', 3), ('Canberra', 3), ('Ukrainian', 3), ('Bombay', 3), ('Ireland', 2)]
+  Top common pairs: [('BC->BC', 3), ('Arkansas->Arkansas', 3), ('Richmond->Richmond', 3)]
+
+Cluster 8 (3 heads):
+  Heads: layer_8_head_11, layer_9_head_9, layer_7_head_10
+  Total source tokens: 540
+  Common sources: 52
+  Common pairs: 171
+  Top common sources: [('rab', 3), ('R', 3), ('Arn', 3), ('ih', 3), ('Az', 3)]
+  Top common pairs: [('gu->gu', 3), ('aj->aj', 3), ('Pr->Pr', 3)]
+
+Cluster 9 (2 heads):
+  Heads: layer_10_head_9, layer_9_head_7
+  Total source tokens: 356
+  Common sources: 33
+  Common pairs: 160
+  Top common sources: [('He', 2), ('heroine', 2), ('girl', 2), ('opausal', 2), ('Actress', 2)]
+  Top common pairs: [('he->His', 2), ('we->ourselves', 2), ('his->His', 2)]
+
+Cluster 10 (3 heads):
+  Heads: layer_10_head_0, layer_9_head_6, layer_11_head_2
+  Total source tokens: 545
+  Common sources: 53
+  Common pairs: 182
+  Top common sources: [('meat', 2), ('Sev', 2), ('forest', 2), ('rides', 2), ('Durant', 2)]
+  Top common pairs: [('av->av', 3), ('gun->Gun', 3), ('Apple->Apple', 3)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  'bunch' appears in clusters: [0]
+  'emphas' appears in clusters: [0, 1, 2, 5]
+  'lol' appears in clusters: [0, 1]
+  '­' appears in clusters: [0, 2, 5]
+  '!!!!!' appears in clusters: [0]
+  'Tories' appears in clusters: [0, 1]
+  'Labour' appears in clusters: [0, 1]
+  'Fuck' appears in clusters: [0, 1]
+  'British' appears in clusters: [0, 1, 2]
+  'nice' appears in clusters: [0]
+  'Everybody' appears in clusters: [0]
+  'thru' appears in clusters: [0]
+  'organis' appears in clusters: [0, 1, 2, 5]
+  'bitch' appears in clusters: [0]
+  'didnt' appears in clusters: [0, 1, 2]
+  'REALLY' appears in clusters: [0]
+  'behaviours' appears in clusters: [0, 1]
+  '",' appears in clusters: [0, 2, 5]
+  'basically' appears in clusters: [0, 1]
+  '!!!!' appears in clusters: [0]
+  'bullshit' appears in clusters: [0]
+  'Sydney' appears in clusters: [0, 2, 5, 6, 7]
+  'anyways' appears in clusters: [0, 1]
+  'mum' appears in clusters: [0, 2]
+  'really' appears in clusters: [0]
+  'somebody' appears in clusters: [0]
+  'google' appears in clusters: [0, 1]
+  'MPs' appears in clusters: [0, 1]
+  'doesnt' appears in clusters: [0, 1, 2]
+  'everybody' appears in clusters: [0]
+  'manoeuv' appears in clusters: [0, 2]
+  'ises' appears in clusters: [0, 2]
+  '£' appears in clusters: [0, 1, 2, 5]
+  'BBC' appears in clusters: [0, 1]
+  '…..' appears in clusters: [0, 1, 2]
+  'maths' appears in clusters: [0, 1, 2, 5]
+  'guys' appears in clusters: [0, 1]
+  'Australian' appears in clusters: [2, 5, 7]
+  'yeah' appears in clusters: [0]
+  'alot' appears in clusters: [0, 1]
+  'people' appears in clusters: [0]
+  'fucking' appears in clusters: [0, 1]
+  '!!' appears in clusters: [0, 2]
+  'wont' appears in clusters: [0]
+  'Brexit' appears in clusters: [0, 2, 5]
+  'ising' appears in clusters: [0, 2]
+  'licence' appears in clusters: [0, 1]
+  'centre' appears in clusters: [0, 2, 5]
+  'Yeah' appears in clusters: [0, 1]
+  'Whilst' appears in clusters: [0, 1]

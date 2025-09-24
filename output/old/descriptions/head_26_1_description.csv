@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of common English nouns and verbs, primarily geographical terms (countries, regions, sub-regions) and terms related to communication (saying, reports), along with concepts of time, discovery, and death/life. There are instances of capitalization.
+
+Analyzing the mappings reveals two clear and distinct patterns:
+
+1.  **Geographical Inputs to Geographical/National Terms (Clear Pattern)**: Inputs that are geographical locations ('Norway', 'Zealand', 'Midwest', 'counties', 'Michigan', 'Maine', 'county') consistently map to terms related to geography, nationality, or political divisions. This includes:
+    *   'global', 'worldwide', 'countries', 'States', 'US', 'USA', 'Europe'.
+    *   This is a very strong and direct semantic pattern.
+
+2.  **Speech/Communication Inputs to Punctuation/Symbols (Clear Pattern)**: Inputs related to speech ('says', 'said') consistently map to lists composed of various quotation marks and symbols commonly used in written communication to denote speech or attribution (e.g., `\`, `""`, `-`, `''`, `'$`).
+
+3.  **Temporal Inputs to Temporal Antonyms (Clear Pattern)**: The input 'past' maps directly to 'present' and 'future' and their variants, showing a clear antonym/temporal progression pattern.
+
+4.  **Mixed/Unclear for Other Inputs**: For the remaining inputs ('cemetery', 'resurrection', 'grandmother', 'unearthed', 'discoveries'), the outputs appear to be largely arbitrary, containing fragmented words, acronyms, or seemingly unrelated terms. The mapping for 'grandmother' to 'Vote, Votes' is particularly odd.
+
+Overall, the function categorizes inputs into distinct groups (geographical, communication, temporal) and applies consistent, interpretable mapping rules for these, while other inputs receive less coherent mappings.","The input strings are a mixed list of common English nouns and verbs, primarily geographical terms and communication-related terms, along with concepts of time, discovery, and death/life.","The function consistently maps geographical inputs to other geographical or national terms, speech-related inputs to various quotation marks and symbols, and temporal inputs to their antonyms or temporal progression, while other inputs show no clear pattern."

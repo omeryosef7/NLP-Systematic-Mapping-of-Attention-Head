@@ -1,0 +1,14 @@
+{
+  "word_form_variations": {
+    "Reasoning": "Input strings are nouns related to family. Outputs consistently include the singular, plural, or different capitalization forms of the input word itself. This mapping focuses on grammatical transformations of the original word.",
+    "Input strings": "Nouns referring to family members or general terms for young people.",
+    "Observed pattern": "Outputs are the singular or plural forms of the input noun, and/or the exact input noun with different capitalization.",
+    "example": "parents -> parent"
+  },
+  "family_relationship_expansion": {
+    "Reasoning": "Inputs are nouns referring to family members. Outputs include other distinct, specific family relationship terms that are semantically related to the input, such as parental figures, siblings, or offspring.",
+    "Input strings": "Nouns referring to specific family roles or categories.",
+    "Observed pattern": "Outputs are other distinct nouns representing different but related family roles or members.",
+    "example": "mom -> dad"
+  }
+}

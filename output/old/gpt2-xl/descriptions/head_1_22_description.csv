@@ -1,0 +1,20 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mix of country/nationality names and their abbreviations, a specific Japanese character (`版`), monetary symbols, and common English fragments. A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Australian' vs ' Australian' - note the space, 'Canadian' vs ' Canadian') or very similar, which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals some strong and clear patterns:
+
+1.  **Country/Nationality/Currency to Specific Keywords:** Inputs related to countries or nationalities (`NZ`, `Australian`, `Australia`, `NSW`, `Australians`, `Canadian`, `Britain`) and the `£` (pound) symbol consistently map to a very specific set of keywords: `maths`, `£`, `realised`, `realise`, `practise`, `Whilst`, `coloured`, `centre`, `favour`. This suggests a thematic link to British/Commonwealth English spelling/terms, education, or currency.
+    *   Example: Almost all 'Australian', 'NZ', 'Britain', 'Canadian' inputs contain `maths`, `£`, `realised`, `realise`.
+    *   `£` maps almost exclusively to itself.
+
+2.  **Japanese Character to Specific Terms:** The input `版` (Japanese for 'version' or 'edition') consistently maps to terms like `NEO`, `Warhammer`, `Minotaur`, `IUM`, which are often found in gaming or fantasy contexts, implying 'version' in a gaming sense.
+
+3.  **Special Characters to Self/Related Symbols:** The input `«` (left guillemet) maps to `Rost`, `Ukrain`, `»`, `«`, `»`, clearly including its mirrored counterpart (`»`) and itself.
+
+4.  **Specific Proper Noun:** `Ottawa` maps to `centre`, `coloured`, `avour`, `Honour`, `favour`, which are terms (often with British English spelling) that could be related to government or official functions, fitting for a capital city.
+
+5.  **`Simulator` to Related Terms:** `Simulator` maps to itself, `ゴン` (Japanese 'gon', sound or word part), `Minotaur`, `disag`, `Mahjong`. This mix includes specific games or game-related elements.
+
+6.  **Outlier:** `tha` maps to `NEY`, `fuckin`, `icket`, `appellant`, `utenant`, which is a very different and explicit set of terms.
+
+Overall, the function categorizes inputs by type (country, currency, specific characters, words) and maps them to very specific, often culturally or domain-related, lexicons. The sensitivity to exact string form is paramount.","The input strings are short, comprising country/nationality names (full and abbreviated), a specific Japanese character, monetary symbols, and common English fragments, with variations in casing and the presence of leading spaces.","The function primarily maps inputs related to countries and currency symbols to a recurring set of British/Commonwealth English terms (e.g., 'maths', 'realised', '£'); a specific Japanese character to gaming/fantasy terms; and a specific left guillemet to its mirrored counterpart, demonstrating high sensitivity to the exact form of each input string."

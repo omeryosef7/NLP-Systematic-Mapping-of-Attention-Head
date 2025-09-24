@@ -1,0 +1,8 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively punctuation marks or combinations of punctuation marks (e.g., periods, parentheses, brackets, quotes), including variations with leading spaces or mixed symbols. One input is a special non-breaking space character (`\xa0`).
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **High-Frequency Function Words:** The output lists for every single input are overwhelmingly composed of very common English function words (e.g., 'was', 'and', 'is', 'to', 'for', 'from', 'would', 'has', 'will').
+2.  **Common Punctuation:** Some output lists also include other basic punctuation marks like ',' and '.'.
+
+This pattern strongly suggests that the function predicts or associates these punctuation inputs with the most frequently occurring grammatical words in a language, implying a context where these punctuation marks are typically followed by such words in a text.","The input strings are exclusively punctuation marks or combinations of punctuation marks, including a special character.","The function maps each input punctuation mark or sequence to a list of five common English function words, often including other basic punctuation, indicating high textual co-occurrence."

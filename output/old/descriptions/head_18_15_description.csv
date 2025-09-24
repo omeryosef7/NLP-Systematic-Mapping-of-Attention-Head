@@ -1,0 +1,18 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are primarily English verbs (past tense, present participle, base form) and one proper noun ('Deborah'), mostly related to actions of separation, understanding, or communication. There are variations for root words like 'trace', 'reconcil', 'warn', 'oppose', 'predict', 'confess', 'boast', 'comply'.
+
+The outputs are lists of five short English words or fragments, demonstrating strong semantic coherence for many inputs, often including the input word itself or its variants.
+
+There are exceptionally clear and consistent patterns:
+
+1.  **'trace' / 'tracing' and 'footprints' / 'origin'**: Both inputs consistently map to 'footprints', 'dots', 'origin', 'originate', 'origins', 'accurately'. This is a highly coherent semantic grouping for the act of tracing.
+2.  **'reconcil' / 'reconcile' and 'contradictions' / 'inequalities'**: These inputs consistently map to terms related to discrepancies or conflicts ('contradictions', 'inequalities', 'discrep', 'paradox', 'worldview'). This is a strong semantic association with the act of reconciling.
+3.  **'predicted' and Negative Outcomes**: 'predicted' maps to 'demise', 'downfall', 'tsun', 'annihilation', 'extinction', indicating an association with negative future events.
+4.  **'confessed' and 'deficiencies' / 'secrets'**: 'confessed' maps to 'deficiencies', 'defic', 'missing', 'secrets', 'crimes', which are semantically coherent with the act of confessing.
+5.  **'boasting' and 'prowess'**: 'boasting' maps to 'prowess', 'effic', 'achie', 'fidelity', 'versatility', which are qualities one would boast about.
+6.  **'warned' and 'dangers'**: 'warned' maps to 'dangers', 'unle', 'misconduct', 'viol', 'ageddon', indicating a strong association with risks.
+7.  **'separated' and 'between' / 'apart'**: 'separated' maps to 'sexes', 'between', 'between', 'foreground', 'apart', directly reflecting the act of separation.
+8.  **'leaning' and '��'**: 'leaning' maps to 'INTO', '��', 'Brow', 'orea', 'ovych'. The '��' is a notable, non-semantic character.
+9.  **'opposed' and 'GBT' / 'aeda'**: 'opposed' maps to 'GBT', 'aeda', 'ocracy', 'eka', 'TT', which includes acronyms and fragments that are less clearly semantically tied.
+
+In conclusion, the function primarily performs a highly coherent semantic mapping for a wide range of verbs, frequently providing direct conceptual associations, synonyms, or outcomes. While some specific inputs might include non-standard characters ('��'), the overall pattern is driven by meaningful lexical relationships.","The input strings are primarily English verbs (various tenses/forms) related to actions of separation, understanding, or communication, along with one proper noun.","The most clear pattern observed is the strong semantic coherence between input verbs and their mapped outputs, where the outputs provide direct conceptual associations, outcomes, or synonyms (e.g., 'traced' to 'footprints'/'origin', 'reconcile' to 'contradictions'/'inequalities', 'predicted' to 'demise'/'downfall')."

@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of English adjectives and adverbs, overwhelmingly related to concepts of **magnitude, intensity, or size** (e.g., 'insanely', 'incredible', 'goddamn', 'unbelievably', 'utterly', 'great', 'big', 'ridiculously', 'greatest', 'incredibly', 'freaking', 'colossal', 'greater'). There is one punctuation mark ('-'). There are instances of capitalization variations and morphological variants.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Magnitude/Intensity to Intensifiers/Size Descriptors (Dominant Pattern)**: For almost every input string (except the hyphen), the five output strings are consistently other terms describing *large size or high intensity*. This is the overwhelming and clear pattern.
+    *   **Self-reference/Variants**: The input word itself (or a slight casing/morphological variant) is often present (e.g., 'incredible', 'great', 'big', 'greatest', 'colossal', 'greater').
+    *   **Shared Vocabulary of Intensifiers**: A core set of terms is heavily reused: 'HUGE', 'huge', 'gigantic', 'enormous', 'massive(ly)', 'tremendous', 'incredible', 'fantastic', 'terrific', 'immense', 'BIG', 'big'. This consistently reinforces the theme of large scale or high degree.
+    *   **Informal Intensifiers**: Inputs like 'goddamn' and 'freaking' also map to these same strong intensifiers.
+
+2.  **Hyphen Mapping (Outlier/Unclear)**: The input '-' maps to 'Small, whose, =================================, often, whether'. This is a highly arbitrary and inconsistent output that does not follow the magnitude pattern, and seems more like a placeholder or a rule for punctuation marks generally that we've seen in other examples, but the specific output mix is unclear.
+
+3.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'big' vs 'Big'; 'great' vs 'Great') map to identical outputs, suggesting a normalization or consistent lookup regardless of case.
+
+In essence, the function consistently provides a comprehensive set of terms directly and strongly related to the input word's meaning, emphasizing overwhelming magnitude or intensity, while ignoring the input meaning for the single punctuation mark.","The input strings are a highly cohesive list of English adjectives and adverbs, overwhelmingly describing concepts of magnitude, intensity, or size, along with one punctuation mark, and variations in capitalization and morphology.","The function consistently maps almost all input adjectives and adverbs of magnitude/intensity to a list of five other terms describing large size or high intensity (often including 'HUGE', 'gigantic', 'enormous'), but maps the hyphen to an unrelated, arbitrary set of words and symbols."

@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English nouns and verbs (various forms: base, 3rd person singular, past participle), all related to the concepts of **death, dying, disappearance, or ending** (e.g., 'died', 'disappears', 'disappeared', 'perished', 'Death', 'disappearance', 'demise', 'perish', 'death', 'dies', 'vanished', 'disappear', 'extinction', 'deceased'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Death' vs 'death' vs 'death') or morphological variations (e.g., 'disappears' vs 'disappeared' vs 'disappear'), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **mapping concepts of death/ending to concepts of rebirth/revival**:
+
+1.  **Dominant Recurrence of 'Resurrect' and 'Revive' Variants:** For *every single input string*, the output lists overwhelmingly feature variations of `resurrect` (`resurrect`, `resurrected`, `resurrection`) and `revive` (`revived`, `revival`). Other related terms like `reincarn` (reincarnated), `reintrodu` (reintroduced), `reinstated` also appear frequently.
+
+2.  **Antonymic/Oppositional Semantic Mapping:** The function consistently provides antonyms or terms representing the direct opposite outcome of the input concept. For inputs meaning 'to die' or 'to disappear', the outputs mean 'to come back to life' or 'to reappear'.
+
+3.  **Specific Related Terms:** For some inputs, terms like `afterlife`, `funeral`, `burial` are also included, reinforcing the theme of death and its aftermath/contrast.
+
+4.  **Self-Reference (Implicit):** While the input word itself rarely appears (except for variants like 'resurrect' for 'resurrection' in an output set), the strong antonymic relationship is consistently maintained.
+
+This is one of the clearest and most consistently applied patterns observed in these tasks. The function appears to specialize in generating conceptual opposites or post-event states, particularly focusing on the theme of life, death, and rebirth, demonstrating extreme sensitivity to exact input string form.
+","The input strings are short, comprising common English nouns and verbs (various forms) exclusively related to the concepts of death, dying, disappearance, or ending, with variations in casing and morphology.","The function consistently maps each input string (related to death, dying, or disappearance) to a list of terms signifying rebirth, revival, or reintroduction (e.g., 'resurrect', 'revived'), acting as a generator of antonymous concepts, and demonstrating high sensitivity to the exact form of the input."

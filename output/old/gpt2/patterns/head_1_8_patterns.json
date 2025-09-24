@@ -1,0 +1,14 @@
+{
+  "japanese_katakana_and_technical_id_mapping": {
+    "Reasoning": "This mapping takes English verbs (past participle or gerund) or verb fragments as input. The outputs are consistently a mix of Japanese Katakana characters, technical-looking camelCase/PascalCase identifiers, or very specific English word fragments that do not form complete, semantically related words. This suggests a non-linguistic, perhaps system-defined, association.",
+    "Input strings": "These inputs are primarily English verbs, often in past participle or gerund form, or verb fragments.",
+    "Observed pattern": "The outputs consistently include Japanese Katakana characters, technical-looking camelCase/PascalCase identifiers, or very specific, often truncated, English word fragments.",
+    "example": "called -> ウス"
+  },
+  "abstract_or_random_association": {
+    "Reasoning": "This mapping takes English verbs (past participle or infinitive) or verb fragments as input. The outputs are a mix of abstract nouns, generic locations, or seemingly random word fragments, none of which show a clear or consistent semantic or structural relationship to the input verb, implying an arbitrary or highly abstract connection.",
+    "Input strings": "These inputs are English verbs, in various forms, or verb fragments.",
+    "Observed pattern": "The outputs are a diverse collection of abstract nouns, generic locations, or unrelated English word fragments, indicating a broad and often arbitrary association.",
+    "example": "mentioned -> cry"
+  }
+}

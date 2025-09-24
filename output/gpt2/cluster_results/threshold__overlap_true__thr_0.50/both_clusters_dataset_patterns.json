@@ -1,0 +1,10 @@
+{
+  "cluster_patterns": {},
+  "cross_cluster_patterns": {
+    "sources": {}
+  },
+  "summary": {
+    "clusters_with_patterns": 0,
+    "cross_cluster_source_tokens": 0
+  }
+}

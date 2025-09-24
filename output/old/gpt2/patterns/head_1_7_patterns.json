@@ -1,0 +1,14 @@
+{
+  "word_form_variations": {
+    "Reasoning": "This mapping consistently takes common lexical words (nouns) as input and provides variations of their morphological form (e.g., singular vs. plural, different capitalizations) as output. The core meaning of the word remains the same, only its presentation or number changes.",
+    "Input strings": "These inputs are common English nouns, referring to people or roles.",
+    "Observed pattern": "The outputs are consistently different capitalizations or singular/plural forms of the input word.",
+    "example": "player -> players"
+  },
+  "functional_token_to_arbitrary_association": {
+    "Reasoning": "This mapping consistently takes non-lexical or highly functional English words (prepositions, conjunctions, pronouns) and punctuation marks as input. The outputs are diverse and often seemingly arbitrary, including other punctuation, emoticons, technical terms, foreign characters, or abstract/fragmented English words, indicating a system-defined or non-semantic association.",
+    "Input strings": "These inputs are common English functional words (conjunctions, prepositions, pronouns) or punctuation marks.",
+    "Observed pattern": "The outputs are a heterogeneous mix of other symbols, emoticons, fragmented English words, specific proper nouns, or technical/foreign terms, which do not bear a direct semantic or linguistic relationship to the input but act as predefined identifiers or arbitrary associations.",
+    "example": "I -> :)"
+  }
+}

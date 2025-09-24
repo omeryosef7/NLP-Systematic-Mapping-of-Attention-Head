@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of English adjectives, nouns, and verbs (mostly past participles or gerunds) related to states of being (e.g., 'defunct', 'validity'), functionality (e.g., 'faulty', 'malfunction'), permissions (e.g., 'forbidden', 'prohibited', 'underage'), or processes of fixing/changing (e.g., 'correcting', 'restored', 'enlarged', 'rejected').
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Semantic and Morphological Relatedness (Dominant Pattern)**: For every single input word, the five output strings are consistently direct synonyms, morphological variants (different parts of speech, singular/plural, different tenses), or very closely related concepts. This is the overwhelming pattern.
+    *   **Self-Reference**: The input word itself (or a slight casing/spacing variant) is almost always present in the output list.
+    *   **Morphological Variants**: Outputs frequently include different forms of the input word (e.g., 'correcting' -> 'corrected', 'correction', 'corrections'; 'prohibited' -> 'prohibitions'; 'validity' -> 'valid'; 'restored' -> 'restoration', 'restore', 'restoring').
+    *   **Synonyms/Antonyms/Closely Related Concepts**: For example, 'defunct' maps to 'revival', 'revived', 'reborn', 'restored' (antonyms/process of becoming non-defunct). 'forbidden' maps to 'prohibited'. 'underage' maps to 'adult', 'minors', 'licensed'. 'faulty' maps to 'defective', 'glitches', 'defect'. 'rejected' maps to 'rejection' and also 'Accept', 'acceptance' (antonyms/opposite outcomes).
+
+2.  **Consistency Across Inputs**: This pattern holds true for every single input string, demonstrating a very clear and systematic function.
+
+3.  **Fragmented Outputs**: While most outputs are full words or standard variants, some are clearly fragments (e.g., 'bidden', 'unlaw', 'malf', 'discrep', 'mism', 'enlarg'). This suggests a system that might truncate or derive forms.
+
+In essence, the function consistently provides a comprehensive set of terms directly and strongly related to the input word's meaning and form, often including its opposites or the process involved.","The input strings are a highly cohesive list of English adjectives, nouns, and verbs related to states of being, functionality, permissions, or processes of change/correction.","The function consistently maps each input word to a list of five highly semantically and/or morphologically related terms, typically including the input word itself, its synonyms, antonyms, morphological variants, or closely associated concepts."

@@ -1,0 +1,13 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are all common English nouns, primarily referring to structures, components, distinct entities, or groups (e.g., 'pillars', 'module', 'facility', 'organizations', 'entity', 'squads', 'Zone', 'Groups', 'adapter', 'database', 'Models', 'component'). They include both singular and plural forms, and varying capitalization.
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Self-Inclusion and Morphological/Case Variants:** The output list almost always includes the input noun itself in various casings (lowercase, title case, uppercase) and its common morphological variations (e.g., singular/plural forms like 'pillar' to 'pillars', 'module' to 'modules').
+2.  **Strong Semantic Field Association:** Beyond simple variations, the outputs consistently comprise other nouns that are direct synonyms, related parts, or other types of entities within the same narrow semantic domain as the input. For instance:
+    *   **Structures/Components:** 'pillars' maps to 'levers', 'portals'; 'module' maps to 'components', 'plugins', 'units'; 'adapter' maps to 'controllers', 'launchers'; 'component' maps to 'elements', 'parts'.
+    *   **Facilities/Places:** 'facility' maps to 'establishments', 'venues', 'factories'.
+    *   **Groups/Organizations:** 'squads' maps to 'teams', 'gangs'; 'organizations' maps to 'societies', 'agencies'; 'entity' maps to 'agencies', 'institutions'; 'Groups' maps to 'Teams', 'tribes'.
+    *   **Conceptual/Abstract:** 'database' maps to 'networks', 'libraries'; 'Models' maps to 'Systems', 'Machines'.
+    *   Even for 'dolls', the outputs 'bikes', 'iPads', 'bicycles' can be broadly categorized as manufactured items or possessions.
+
+This pattern clearly indicates a function that retrieves a highly specific lexical and semantic 'cluster' for each input noun, encompassing its varied forms and closely associated terms within its defined conceptual category.","The input strings are common English nouns, primarily referring to structures, components, distinct entities, or groups, including both singular and plural forms and varying capitalization.",The function maps each input noun to a list of five other nouns that are either direct morphological or case variations of the input or highly specific and closely semantically associated terms from the same conceptual category or domain.

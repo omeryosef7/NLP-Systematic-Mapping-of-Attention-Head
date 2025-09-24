@@ -1,0 +1,14 @@
+{
+  "word_to_diverse_identifiers": {
+    "Reasoning": "The input 'name' consistently maps to various forms of identifiers or symbolic representations. These include special characters (¶, �), proper nouns (Diesel, Deus - often brand or specific entity names), and technical protocol names (Http). This suggests a function that associates a concept of naming with different types of labels.",
+    "Input strings": "The input is a common noun related to identity or labeling.",
+    "Observed pattern": "The outputs are distinct types of identifiers or symbols, including special characters, proper nouns, and technical protocol names.",
+    "example": "name -> Diesel"
+  },
+  "word_to_specific_acronyms_and_names": {
+    "Reasoning": "The input 'Review' maps to terms that are predominantly capitalized acronyms representing specific organizations (NSA, CASE), specific places or entities (HOU), or distinct proper names (Deus, GREEN, likely a code name or project). This indicates a pattern of associating a general word with concrete, often abbreviated, proper nouns or entities.",
+    "Input strings": "The input is a common verb or noun.",
+    "Observed pattern": "The outputs are primarily specific capitalized acronyms referring to organizations or projects, or singular proper nouns.",
+    "example": "Review -> NSA"
+  }
+}

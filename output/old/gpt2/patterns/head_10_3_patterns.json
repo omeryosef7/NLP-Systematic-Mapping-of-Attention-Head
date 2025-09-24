@@ -1,0 +1,14 @@
+{
+  "geographical_or_temporal_peers": {
+    "Reasoning": "Inputs represent specific geographical locations (cities, countries, regions) or years. The observed pattern is that they map to other entities of the same type that are geographically related (e.g., cities in the same country, neighboring countries/regions) or temporally proximate (other years).",
+    "Input strings": "Specific geographical entities (cities, countries, regions) or distinct years.",
+    "Observed pattern": "Outputs are other entities of the same category that are geographically or temporally related, including the input itself.",
+    "example": "Melbourne -> Brisbane"
+  },
+  "special_character_placeholders": {
+    "Reasoning": "Inputs are words or specific punctuation. The outputs consistently consist of special characters, sequences of punctuation, or unprintable Unicode characters, suggesting a role as placeholders or generic non-alphanumeric symbols.",
+    "Input strings": "Words or common punctuation marks.",
+    "Observed pattern": "Outputs are primarily non-alphanumeric characters, sequences of punctuation marks, or specific Unicode symbols.",
+    "example": "Vog -> ---"
+  }
+}

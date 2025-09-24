@@ -1,0 +1,8 @@
+{
+  "word_to_disparate_named_entities": {
+    "Reasoning": "The input 'Forced' is a common word. The outputs are a collection of distinct, specific named entities or identifiers that span various domains (a bacterium, a famous person, a sports league, an alphanumeric code, an ambiguous acronym). The pattern identifies outputs as specific, identifiable entities rather than general concepts or related terms.",
+    "Input strings": "The input is a common verb participle or adjective.",
+    "Observed pattern": "The outputs are distinct, specific named entities, acronyms, or well-defined category identifiers (e.g., biological organisms, famous individuals, organizations, numerical codes).",
+    "example": "Forced -> Elvis"
+  }
+}

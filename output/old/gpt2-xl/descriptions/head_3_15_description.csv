@@ -1,0 +1,18 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of common English determiners/quantifiers ('not', 'no', 'every', 'one', 'each'), auxiliary/modal verbs ('would', 'can', 'will'), and pronouns ('your'). There are also punctuation marks ('.', ':') and capitalization variations and duplicates.
+
+Analyzing the mappings reveals two dominant and highly consistent patterns:
+
+1.  **Negation/Quantifier Words to Related Negative/Quantitative Adverbs (Dominant Pattern)**: Inputs that are words of negation or quantification ('not', 'no', 'every', 'each') consistently map to lists of other adverbs or terms that convey negation, universality, or distribution. This often includes:
+    *   **Self-reference/Variants**: The input word itself or its variants (e.g., 'not' -> 'anymore, nor, whatsoever, necessarily, slightest').
+    *   **Synonyms/Related Concepts**: 'not', 'no' map to 'anymore, nor, whatsoever, except'. 'every' maps to 'whatsoever, imaginable, regardless'. 'each' maps to 'individually, separately, vying'.
+    *   **Consistency across casing**: 'not' and 'Not' map to identical outputs, and 'NOT' maps to the same set, indicating case-insensitivity.
+
+2.  **Modal Verbs to Temporal/Possibility Adverbs (Dominant Pattern)**: Inputs that are modal verbs ('would', 'can', 'will') consistently map to adverbs of time or possibility. This includes:
+    *   'would' maps to 'urate, ivably, someday'.
+    *   'can' maps to 'safely, easily, confidently, feas, anywhere'.
+    *   'will' maps to 'someday, forever, hereafter, anytime, tomorrow'.
+
+3.  **Unclear/Arbitrary for Others**: For inputs like `.` (period), `:` (colon), 'one' (number), 'your' (pronoun), the outputs appear largely arbitrary. They might include fragments, seemingly unrelated proper nouns or terms, or numeric sequences without clear semantic links (e.g., '.' maps to 'ADVERTISEMENT, acknowled, Background'; 'one' maps to 'esson, 1024, 466, oz'; 'your' maps to 'avatar, foray, imagination, partner, counterpart').
+
+In essence, the function clearly distinguishes between negation/quantifier words and modal verbs, applying consistent and interpretable semantic mapping rules for these, while other inputs receive largely arbitrary outputs.","The input strings are a mixed list of common English determiners/quantifiers, auxiliary/modal verbs, and pronouns, along with punctuation marks, with capitalization variations and duplicates.","The function consistently maps negation/quantifier words to other related negative or quantitative adverbs, and maps modal verbs to adverbs of time or possibility, but other inputs like punctuation or certain pronouns map to seemingly arbitrary terms."

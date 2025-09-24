@@ -1,0 +1,10 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are common nouns and verbs related to two distinct semantic domains: political/economic ideologies (e.g., 'Marx', 'proletarian', 'bourgeois', 'capitalist') and general actions/concepts related to 'strike', 'cut', and 'layer'.
+
+For inputs related to **political/economic ideologies**, the mappings consistently provide a list of five terms from the same domain. This includes specific names ('Engels' for 'Marx'), related ideologies ('Marxist', 'Marxism', 'capitalism'), and opposing concepts ('bourgeois' for 'capitalist', and vice versa). Case variations are also prevalent.
+
+For inputs related to **'strike'**, **'cut'**, and **'layer'**, the mappings consistently provide morphological variations (different tenses, gerunds, singular/plural forms) and case variations (different capitalization) of the input word. The input string itself (or its direct case variation) is always present multiple times within the output list.
+
+For 'Angular' and 'angular', the outputs include abbreviations ('ng', 'Ang') and case variations.
+
+In all cases, the function categorizes the input and provides a set of highly relevant semantic, morphological, or textual associations.","The input strings are a mix of common English verbs and nouns, explicitly related to either political/economic ideologies or general actions/concepts.","The function consistently maps political/economic terms to related ideological concepts and figures, while mapping verbs/nouns like 'strike', 'cut', and 'layer' to their various morphological and case forms."

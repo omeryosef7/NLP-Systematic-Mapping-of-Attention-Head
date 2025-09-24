@@ -1,0 +1,11 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English pronouns: possessive pronouns (e.g., 'our', 'their', 'your'), object pronouns ('us'), and subject pronouns ('we'). They are frequently repeated with varying capitalization (e.g., 'Our', 'Their', 'Your').
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Grammatical Person and Number Grouping:** The function maps each input pronoun to a list of other pronouns that belong to the *same grammatical person and number*. For instance:
+    *   First person plural inputs ('our', 'us', 'we', and their capitalized forms) consistently map to various casings of 'our' and the reflexive 'ourselves'.
+    *   Second person inputs ('your', 'Your') consistently map to various casings of 'your' and the reflexive 'yourself'/'yourselves'.
+    *   Third person plural input ('their', 'Their') consistently maps to various casings of 'their'.
+2.  **Self-Inclusion and Orthographic (Casing) Variants:** The output list almost always includes the input pronoun itself in various casing forms (lowercase, title case, uppercase) and often the corresponding reflexive pronoun (e.g., 'our' to 'ourselves', 'your' to 'yourself'/'yourselves').
+
+This pattern clearly indicates a function that retrieves a tightly-knit lexical and morphological 'cluster' for each input, based on its grammatical person, number, and orthographic variations.","The input strings are common English pronouns (subject, object, and possessive), often repeated with varying capitalization.","The function maps each input pronoun to a list of five other pronouns from the same grammatical person and number, consistently including orthographic (casing) variations of the input and often its corresponding reflexive form."

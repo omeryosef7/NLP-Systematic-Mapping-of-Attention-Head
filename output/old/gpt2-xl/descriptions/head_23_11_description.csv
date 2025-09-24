@@ -1,0 +1,18 @@
+Reasoning,Input strings,Observed pattern
+"The input strings consist primarily of English adjectives, adverbs, and verbs related to states, evaluations, or actions, alongside two numerical string inputs ('2500', 'hundreds'). There are also instances of case variation ('Unable' vs 'unable', 'Hopefully' multiple times) and leading spaces (' Unable').
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Semantic Relatedness/Synonymy (Dominant Pattern)**: For most word-based inputs, the five output strings are direct synonyms, close semantic associates, or morphological variants of the input word. Examples include:
+    *   'Unable': 'helpless', 'powerless', 'crippled', 'losing', 'ineffective'.
+    *   'successfully': 'successful', 'winning'.
+    *   'dissatisfied': 'unhappy', 'irritated', 'depressed', 'distressed'.
+    *   'useless': 'worthless', 'ineffective', 'unworthy'.
+    *   'frustrating': 'disappointing', 'ruining'.
+    *   'should': 'ought'.
+2.  **Self-Reference and Variants**: A common feature is the inclusion of the input word itself (often in various casings) within its output list (e.g., 'Unable', 'successfully', 'dissatisfied', 'Hopefully', 'should', 'ignores', 'convinced', 'useless', 'frustrating', 'becomes').
+3.  **Numerical Mapping**: Numerical inputs ('2500', 'hundreds') map to other numbers or quantities. '2500' maps to other specific hundreds values, while 'hundreds' maps to specific multiples of hundreds.
+4.  **Fragmented Outputs**: Some outputs are clearly word fragments or abbreviations (e.g., 'contem' for 'contemplates', 'disreg' for 'disregards', 'unus' for 'unusable', 'dissatisf' for 'dissatisfied', 'inconven' for 'inconvenience' or 'inconvenient').
+5.  **Consistency in Case/Space Handling**: The two 'Hopefully' inputs, despite varying in case and presence of leading spaces, map to identical outputs. 'Unable' and 'unable' map to highly similar but not identical sets, suggesting a degree of case-insensitivity or a fuzzy lookup that still differentiates slightly based on exact input string.
+
+In essence, the function primarily provides semantic neighbors and direct textual/numerical associations.","The input strings are a mix of common English adjectives, adverbs, and verbs, along with two numerical strings, displaying variations in capitalization and leading spaces.","The function maps most word-based inputs to a list of five semantically related terms, often including the input word itself or its variations, while numerical inputs are mapped to other numbers or quantities, with some outputs being word fragments."

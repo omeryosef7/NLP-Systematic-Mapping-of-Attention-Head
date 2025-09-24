@@ -1,0 +1,3697 @@
+{
+  "method_name": "threshold__overlap_true__thr_0.50",
+  "total_clusters": 4,
+  "clusters": {
+    "0": {
+      "cluster_id": "cluster_patterns/0",
+      "cluster_size": 3,
+      "token_count": 50,
+      "cluster_heads": [
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sample_tokens": [
+        "every",
+        "on",
+        "both",
+        "before",
+        "just",
+        "from",
+        "you",
+        "she",
+        "can",
+        "am",
+        "not",
+        "with",
+        "though",
+        "who",
+        "to",
+        "some",
+        "that",
+        "in",
+        "all",
+        "one"
+      ],
+      "metrics": {
+        "within_cluster_avg": 0.09999999999999999,
+        "outside_cluster_avg": 0.020709219858156026,
+        "difference": 0.07929078014184396,
+        "ratio": 4.828767123287672,
+        "percentage_improvement": 382.8767123287671,
+        "times_better": 4.828767123287672,
+        "absolute_improvement": 0.07929078014184396,
+        "within_cluster_std": 0.0565685424949238,
+        "outside_cluster_std": 0.04176335544776817,
+        "within_cluster_min": 0.06,
+        "within_cluster_max": 0.18,
+        "outside_cluster_max": 0.26,
+        "outside_cluster_min": 0.0
+      },
+      "all_head_scores": {
+        "0": {
+          "layer": 0,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "1": {
+          "layer": 0,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "2": {
+          "layer": 0,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "3": {
+          "layer": 0,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "4": {
+          "layer": 0,
+          "head": 4,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "5": {
+          "layer": 0,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "6": {
+          "layer": 0,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "7": {
+          "layer": 0,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "8": {
+          "layer": 0,
+          "head": 8,
+          "score": 0.04,
+          "in_cluster": false
+        },
+        "9": {
+          "layer": 0,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "10": {
+          "layer": 0,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "11": {
+          "layer": 0,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "12": {
+          "layer": 1,
+          "head": 0,
+          "score": 0.04,
+          "in_cluster": false
+        },
+        "13": {
+          "layer": 1,
+          "head": 1,
+          "score": 0.18,
+          "in_cluster": true
+        },
+        "14": {
+          "layer": 1,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "15": {
+          "layer": 1,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "16": {
+          "layer": 1,
+          "head": 4,
+          "score": 0.04,
+          "in_cluster": false
+        },
+        "17": {
+          "layer": 1,
+          "head": 5,
+          "score": 0.06,
+          "in_cluster": false
+        },
+        "18": {
+          "layer": 1,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "19": {
+          "layer": 1,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "20": {
+          "layer": 1,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "21": {
+          "layer": 1,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "22": {
+          "layer": 1,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "23": {
+          "layer": 1,
+          "head": 11,
+          "score": 0.06,
+          "in_cluster": false
+        },
+        "24": {
+          "layer": 2,
+          "head": 0,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "25": {
+          "layer": 2,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "26": {
+          "layer": 2,
+          "head": 2,
+          "score": 0.06,
+          "in_cluster": false
+        },
+        "27": {
+          "layer": 2,
+          "head": 3,
+          "score": 0.16,
+          "in_cluster": false
+        },
+        "28": {
+          "layer": 2,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "29": {
+          "layer": 2,
+          "head": 5,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "30": {
+          "layer": 2,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "31": {
+          "layer": 2,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "32": {
+          "layer": 2,
+          "head": 8,
+          "score": 0.08,
+          "in_cluster": false
+        },
+        "33": {
+          "layer": 2,
+          "head": 9,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "34": {
+          "layer": 2,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "35": {
+          "layer": 2,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "36": {
+          "layer": 3,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "37": {
+          "layer": 3,
+          "head": 1,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "38": {
+          "layer": 3,
+          "head": 2,
+          "score": 0.2,
+          "in_cluster": false
+        },
+        "39": {
+          "layer": 3,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "40": {
+          "layer": 3,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "41": {
+          "layer": 3,
+          "head": 5,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "42": {
+          "layer": 3,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "43": {
+          "layer": 3,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "44": {
+          "layer": 3,
+          "head": 8,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "45": {
+          "layer": 3,
+          "head": 9,
+          "score": 0.04,
+          "in_cluster": false
+        },
+        "46": {
+          "layer": 3,
+          "head": 10,
+          "score": 0.06,
+          "in_cluster": false
+        },
+        "47": {
+          "layer": 3,
+          "head": 11,
+          "score": 0.06,
+          "in_cluster": false
+        },
+        "48": {
+          "layer": 4,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "49": {
+          "layer": 4,
+          "head": 1,
+          "score": 0.06,
+          "in_cluster": false
+        },
+        "50": {
+          "layer": 4,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "51": {
+          "layer": 4,
+          "head": 3,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "52": {
+          "layer": 4,
+          "head": 4,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "53": {
+          "layer": 4,
+          "head": 5,
+          "score": 0.1,
+          "in_cluster": false
+        },
+        "54": {
+          "layer": 4,
+          "head": 6,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "55": {
+          "layer": 4,
+          "head": 7,
+          "score": 0.08,
+          "in_cluster": false
+        },
+        "56": {
+          "layer": 4,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "57": {
+          "layer": 4,
+          "head": 9,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "58": {
+          "layer": 4,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "59": {
+          "layer": 4,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "60": {
+          "layer": 5,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "61": {
+          "layer": 5,
+          "head": 1,
+          "score": 0.1,
+          "in_cluster": false
+        },
+        "62": {
+          "layer": 5,
+          "head": 2,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "63": {
+          "layer": 5,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "64": {
+          "layer": 5,
+          "head": 4,
+          "score": 0.04,
+          "in_cluster": false
+        },
+        "65": {
+          "layer": 5,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "66": {
+          "layer": 5,
+          "head": 6,
+          "score": 0.06,
+          "in_cluster": false
+        },
+        "67": {
+          "layer": 5,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "68": {
+          "layer": 5,
+          "head": 8,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "69": {
+          "layer": 5,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "70": {
+          "layer": 5,
+          "head": 10,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "71": {
+          "layer": 5,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "72": {
+          "layer": 6,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "73": {
+          "layer": 6,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "74": {
+          "layer": 6,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "75": {
+          "layer": 6,
+          "head": 3,
+          "score": 0.04,
+          "in_cluster": false
+        },
+        "76": {
+          "layer": 6,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "77": {
+          "layer": 6,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "78": {
+          "layer": 6,
+          "head": 6,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "79": {
+          "layer": 6,
+          "head": 7,
+          "score": 0.04,
+          "in_cluster": false
+        },
+        "80": {
+          "layer": 6,
+          "head": 8,
+          "score": 0.04,
+          "in_cluster": false
+        },
+        "81": {
+          "layer": 6,
+          "head": 9,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "82": {
+          "layer": 6,
+          "head": 10,
+          "score": 0.04,
+          "in_cluster": false
+        },
+        "83": {
+          "layer": 6,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "84": {
+          "layer": 7,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "85": {
+          "layer": 7,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "86": {
+          "layer": 7,
+          "head": 2,
+          "score": 0.04,
+          "in_cluster": false
+        },
+        "87": {
+          "layer": 7,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "88": {
+          "layer": 7,
+          "head": 4,
+          "score": 0.06,
+          "in_cluster": false
+        },
+        "89": {
+          "layer": 7,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "90": {
+          "layer": 7,
+          "head": 6,
+          "score": 0.04,
+          "in_cluster": false
+        },
+        "91": {
+          "layer": 7,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "92": {
+          "layer": 7,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "93": {
+          "layer": 7,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "94": {
+          "layer": 7,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "95": {
+          "layer": 7,
+          "head": 11,
+          "score": 0.26,
+          "in_cluster": false
+        },
+        "96": {
+          "layer": 8,
+          "head": 0,
+          "score": 0.14,
+          "in_cluster": false
+        },
+        "97": {
+          "layer": 8,
+          "head": 1,
+          "score": 0.18,
+          "in_cluster": false
+        },
+        "98": {
+          "layer": 8,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "99": {
+          "layer": 8,
+          "head": 3,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "100": {
+          "layer": 8,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "101": {
+          "layer": 8,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "102": {
+          "layer": 8,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "103": {
+          "layer": 8,
+          "head": 7,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "104": {
+          "layer": 8,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "105": {
+          "layer": 8,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "106": {
+          "layer": 8,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "107": {
+          "layer": 8,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "108": {
+          "layer": 9,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "109": {
+          "layer": 9,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "110": {
+          "layer": 9,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "111": {
+          "layer": 9,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "112": {
+          "layer": 9,
+          "head": 4,
+          "score": 0.04,
+          "in_cluster": false
+        },
+        "113": {
+          "layer": 9,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "114": {
+          "layer": 9,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "115": {
+          "layer": 9,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "116": {
+          "layer": 9,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "117": {
+          "layer": 9,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "118": {
+          "layer": 9,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "119": {
+          "layer": 9,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "120": {
+          "layer": 10,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "121": {
+          "layer": 10,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "122": {
+          "layer": 10,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "123": {
+          "layer": 10,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "124": {
+          "layer": 10,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "125": {
+          "layer": 10,
+          "head": 5,
+          "score": 0.06,
+          "in_cluster": false
+        },
+        "126": {
+          "layer": 10,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "127": {
+          "layer": 10,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "128": {
+          "layer": 10,
+          "head": 8,
+          "score": 0.14,
+          "in_cluster": false
+        },
+        "129": {
+          "layer": 10,
+          "head": 9,
+          "score": 0.1,
+          "in_cluster": false
+        },
+        "130": {
+          "layer": 10,
+          "head": 10,
+          "score": 0.06,
+          "in_cluster": true
+        },
+        "131": {
+          "layer": 10,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "132": {
+          "layer": 11,
+          "head": 0,
+          "score": 0.06,
+          "in_cluster": true
+        },
+        "133": {
+          "layer": 11,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "134": {
+          "layer": 11,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "135": {
+          "layer": 11,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "136": {
+          "layer": 11,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "137": {
+          "layer": 11,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "138": {
+          "layer": 11,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "139": {
+          "layer": 11,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "140": {
+          "layer": 11,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "141": {
+          "layer": 11,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "142": {
+          "layer": 11,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "143": {
+          "layer": 11,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        }
+      }
+    },
+    "1": {
+      "cluster_id": "cluster_patterns/1",
+      "cluster_size": 2,
+      "token_count": 51,
+      "cluster_heads": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "sample_tokens": [
+        "",
+        "~",
+        "®",
+        "/",
+        ",",
+        "(",
+        "<",
+        "\\",
+        "'",
+        "^",
+        "¥",
+        "}",
+        "°",
+        "»",
+        "-",
+        "¶",
+        "«",
+        "!",
+        "∞",
+        "+"
+      ],
+      "metrics": {
+        "within_cluster_avg": 0.21568627450980393,
+        "outside_cluster_avg": 0.032035349351008005,
+        "difference": 0.18365092515879594,
+        "ratio": 6.732758620689657,
+        "percentage_improvement": 573.2758620689657,
+        "times_better": 6.732758620689657,
+        "absolute_improvement": 0.18365092515879594,
+        "within_cluster_std": 0.0196078431372549,
+        "outside_cluster_std": 0.06550802349517587,
+        "within_cluster_min": 0.19607843137254902,
+        "within_cluster_max": 0.23529411764705882,
+        "outside_cluster_max": 0.39215686274509803,
+        "outside_cluster_min": 0.0
+      },
+      "all_head_scores": {
+        "0": {
+          "layer": 0,
+          "head": 0,
+          "score": 0.0196078431372549,
+          "in_cluster": false
+        },
+        "1": {
+          "layer": 0,
+          "head": 1,
+          "score": 0.0392156862745098,
+          "in_cluster": false
+        },
+        "2": {
+          "layer": 0,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "3": {
+          "layer": 0,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "4": {
+          "layer": 0,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "5": {
+          "layer": 0,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "6": {
+          "layer": 0,
+          "head": 6,
+          "score": 0.0196078431372549,
+          "in_cluster": false
+        },
+        "7": {
+          "layer": 0,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "8": {
+          "layer": 0,
+          "head": 8,
+          "score": 0.0196078431372549,
+          "in_cluster": false
+        },
+        "9": {
+          "layer": 0,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "10": {
+          "layer": 0,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "11": {
+          "layer": 0,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "12": {
+          "layer": 1,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "13": {
+          "layer": 1,
+          "head": 1,
+          "score": 0.13725490196078433,
+          "in_cluster": false
+        },
+        "14": {
+          "layer": 1,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "15": {
+          "layer": 1,
+          "head": 3,
+          "score": 0.0196078431372549,
+          "in_cluster": false
+        },
+        "16": {
+          "layer": 1,
+          "head": 4,
+          "score": 0.1568627450980392,
+          "in_cluster": false
+        },
+        "17": {
+          "layer": 1,
+          "head": 5,
+          "score": 0.058823529411764705,
+          "in_cluster": false
+        },
+        "18": {
+          "layer": 1,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "19": {
+          "layer": 1,
+          "head": 7,
+          "score": 0.09803921568627451,
+          "in_cluster": false
+        },
+        "20": {
+          "layer": 1,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "21": {
+          "layer": 1,
+          "head": 9,
+          "score": 0.0392156862745098,
+          "in_cluster": false
+        },
+        "22": {
+          "layer": 1,
+          "head": 10,
+          "score": 0.0392156862745098,
+          "in_cluster": false
+        },
+        "23": {
+          "layer": 1,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "24": {
+          "layer": 2,
+          "head": 0,
+          "score": 0.19607843137254902,
+          "in_cluster": true
+        },
+        "25": {
+          "layer": 2,
+          "head": 1,
+          "score": 0.0196078431372549,
+          "in_cluster": false
+        },
+        "26": {
+          "layer": 2,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "27": {
+          "layer": 2,
+          "head": 3,
+          "score": 0.17647058823529413,
+          "in_cluster": false
+        },
+        "28": {
+          "layer": 2,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "29": {
+          "layer": 2,
+          "head": 5,
+          "score": 0.0196078431372549,
+          "in_cluster": false
+        },
+        "30": {
+          "layer": 2,
+          "head": 6,
+          "score": 0.0196078431372549,
+          "in_cluster": false
+        },
+        "31": {
+          "layer": 2,
+          "head": 7,
+          "score": 0.09803921568627451,
+          "in_cluster": false
+        },
+        "32": {
+          "layer": 2,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "33": {
+          "layer": 2,
+          "head": 9,
+          "score": 0.27450980392156865,
+          "in_cluster": false
+        },
+        "34": {
+          "layer": 2,
+          "head": 10,
+          "score": 0.27450980392156865,
+          "in_cluster": false
+        },
+        "35": {
+          "layer": 2,
+          "head": 11,
+          "score": 0.0196078431372549,
+          "in_cluster": false
+        },
+        "36": {
+          "layer": 3,
+          "head": 0,
+          "score": 0.2549019607843137,
+          "in_cluster": false
+        },
+        "37": {
+          "layer": 3,
+          "head": 1,
+          "score": 0.0784313725490196,
+          "in_cluster": false
+        },
+        "38": {
+          "layer": 3,
+          "head": 2,
+          "score": 0.11764705882352941,
+          "in_cluster": false
+        },
+        "39": {
+          "layer": 3,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "40": {
+          "layer": 3,
+          "head": 4,
+          "score": 0.058823529411764705,
+          "in_cluster": false
+        },
+        "41": {
+          "layer": 3,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "42": {
+          "layer": 3,
+          "head": 6,
+          "score": 0.23529411764705882,
+          "in_cluster": true
+        },
+        "43": {
+          "layer": 3,
+          "head": 7,
+          "score": 0.09803921568627451,
+          "in_cluster": false
+        },
+        "44": {
+          "layer": 3,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "45": {
+          "layer": 3,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "46": {
+          "layer": 3,
+          "head": 10,
+          "score": 0.0196078431372549,
+          "in_cluster": false
+        },
+        "47": {
+          "layer": 3,
+          "head": 11,
+          "score": 0.0392156862745098,
+          "in_cluster": false
+        },
+        "48": {
+          "layer": 4,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "49": {
+          "layer": 4,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "50": {
+          "layer": 4,
+          "head": 2,
+          "score": 0.0392156862745098,
+          "in_cluster": false
+        },
+        "51": {
+          "layer": 4,
+          "head": 3,
+          "score": 0.058823529411764705,
+          "in_cluster": false
+        },
+        "52": {
+          "layer": 4,
+          "head": 4,
+          "score": 0.0392156862745098,
+          "in_cluster": false
+        },
+        "53": {
+          "layer": 4,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "54": {
+          "layer": 4,
+          "head": 6,
+          "score": 0.11764705882352941,
+          "in_cluster": false
+        },
+        "55": {
+          "layer": 4,
+          "head": 7,
+          "score": 0.1568627450980392,
+          "in_cluster": false
+        },
+        "56": {
+          "layer": 4,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "57": {
+          "layer": 4,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "58": {
+          "layer": 4,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "59": {
+          "layer": 4,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "60": {
+          "layer": 5,
+          "head": 0,
+          "score": 0.11764705882352941,
+          "in_cluster": false
+        },
+        "61": {
+          "layer": 5,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "62": {
+          "layer": 5,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "63": {
+          "layer": 5,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "64": {
+          "layer": 5,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "65": {
+          "layer": 5,
+          "head": 5,
+          "score": 0.0196078431372549,
+          "in_cluster": false
+        },
+        "66": {
+          "layer": 5,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "67": {
+          "layer": 5,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "68": {
+          "layer": 5,
+          "head": 8,
+          "score": 0.21568627450980393,
+          "in_cluster": false
+        },
+        "69": {
+          "layer": 5,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "70": {
+          "layer": 5,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "71": {
+          "layer": 5,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "72": {
+          "layer": 6,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "73": {
+          "layer": 6,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "74": {
+          "layer": 6,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "75": {
+          "layer": 6,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "76": {
+          "layer": 6,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "77": {
+          "layer": 6,
+          "head": 5,
+          "score": 0.0392156862745098,
+          "in_cluster": false
+        },
+        "78": {
+          "layer": 6,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "79": {
+          "layer": 6,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "80": {
+          "layer": 6,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "81": {
+          "layer": 6,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "82": {
+          "layer": 6,
+          "head": 10,
+          "score": 0.0196078431372549,
+          "in_cluster": false
+        },
+        "83": {
+          "layer": 6,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "84": {
+          "layer": 7,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "85": {
+          "layer": 7,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "86": {
+          "layer": 7,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "87": {
+          "layer": 7,
+          "head": 3,
+          "score": 0.0196078431372549,
+          "in_cluster": false
+        },
+        "88": {
+          "layer": 7,
+          "head": 4,
+          "score": 0.0392156862745098,
+          "in_cluster": false
+        },
+        "89": {
+          "layer": 7,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "90": {
+          "layer": 7,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "91": {
+          "layer": 7,
+          "head": 7,
+          "score": 0.058823529411764705,
+          "in_cluster": false
+        },
+        "92": {
+          "layer": 7,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "93": {
+          "layer": 7,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "94": {
+          "layer": 7,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "95": {
+          "layer": 7,
+          "head": 11,
+          "score": 0.11764705882352941,
+          "in_cluster": false
+        },
+        "96": {
+          "layer": 8,
+          "head": 0,
+          "score": 0.0392156862745098,
+          "in_cluster": false
+        },
+        "97": {
+          "layer": 8,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "98": {
+          "layer": 8,
+          "head": 2,
+          "score": 0.0196078431372549,
+          "in_cluster": false
+        },
+        "99": {
+          "layer": 8,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "100": {
+          "layer": 8,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "101": {
+          "layer": 8,
+          "head": 5,
+          "score": 0.0392156862745098,
+          "in_cluster": false
+        },
+        "102": {
+          "layer": 8,
+          "head": 6,
+          "score": 0.0392156862745098,
+          "in_cluster": false
+        },
+        "103": {
+          "layer": 8,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "104": {
+          "layer": 8,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "105": {
+          "layer": 8,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "106": {
+          "layer": 8,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "107": {
+          "layer": 8,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "108": {
+          "layer": 9,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "109": {
+          "layer": 9,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "110": {
+          "layer": 9,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "111": {
+          "layer": 9,
+          "head": 3,
+          "score": 0.0196078431372549,
+          "in_cluster": false
+        },
+        "112": {
+          "layer": 9,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "113": {
+          "layer": 9,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "114": {
+          "layer": 9,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "115": {
+          "layer": 9,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "116": {
+          "layer": 9,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "117": {
+          "layer": 9,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "118": {
+          "layer": 9,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "119": {
+          "layer": 9,
+          "head": 11,
+          "score": 0.09803921568627451,
+          "in_cluster": false
+        },
+        "120": {
+          "layer": 10,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "121": {
+          "layer": 10,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "122": {
+          "layer": 10,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "123": {
+          "layer": 10,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "124": {
+          "layer": 10,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "125": {
+          "layer": 10,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "126": {
+          "layer": 10,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "127": {
+          "layer": 10,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "128": {
+          "layer": 10,
+          "head": 8,
+          "score": 0.11764705882352941,
+          "in_cluster": false
+        },
+        "129": {
+          "layer": 10,
+          "head": 9,
+          "score": 0.058823529411764705,
+          "in_cluster": false
+        },
+        "130": {
+          "layer": 10,
+          "head": 10,
+          "score": 0.21568627450980393,
+          "in_cluster": false
+        },
+        "131": {
+          "layer": 10,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "132": {
+          "layer": 11,
+          "head": 0,
+          "score": 0.19607843137254902,
+          "in_cluster": false
+        },
+        "133": {
+          "layer": 11,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "134": {
+          "layer": 11,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "135": {
+          "layer": 11,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "136": {
+          "layer": 11,
+          "head": 4,
+          "score": 0.0392156862745098,
+          "in_cluster": false
+        },
+        "137": {
+          "layer": 11,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "138": {
+          "layer": 11,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "139": {
+          "layer": 11,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "140": {
+          "layer": 11,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "141": {
+          "layer": 11,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "142": {
+          "layer": 11,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "143": {
+          "layer": 11,
+          "head": 11,
+          "score": 0.39215686274509803,
+          "in_cluster": false
+        }
+      }
+    },
+    "2": {
+      "cluster_id": "cluster_patterns/2",
+      "cluster_size": 2,
+      "token_count": 48,
+      "cluster_heads": [
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "sample_tokens": [
+        "E",
+        "M",
+        "b",
+        "R",
+        "t",
+        "T",
+        "o",
+        "O",
+        "q",
+        "f",
+        "G",
+        "j",
+        "n",
+        "U",
+        "P",
+        "i",
+        "V",
+        "m",
+        "a",
+        "w"
+      ],
+      "metrics": {
+        "within_cluster_avg": 0.6666666666666666,
+        "outside_cluster_avg": 0.01936619718309859,
+        "difference": 0.647300469483568,
+        "ratio": 34.42424242424242,
+        "percentage_improvement": 3342.424242424242,
+        "times_better": 34.42424242424242,
+        "absolute_improvement": 0.647300469483568,
+        "within_cluster_std": 0.0,
+        "outside_cluster_std": 0.06614229881891255,
+        "within_cluster_min": 0.6666666666666666,
+        "within_cluster_max": 0.6666666666666666,
+        "outside_cluster_max": 0.5416666666666666,
+        "outside_cluster_min": 0.0
+      },
+      "all_head_scores": {
+        "0": {
+          "layer": 0,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "1": {
+          "layer": 0,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "2": {
+          "layer": 0,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "3": {
+          "layer": 0,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "4": {
+          "layer": 0,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "5": {
+          "layer": 0,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "6": {
+          "layer": 0,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "7": {
+          "layer": 0,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "8": {
+          "layer": 0,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "9": {
+          "layer": 0,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "10": {
+          "layer": 0,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "11": {
+          "layer": 0,
+          "head": 11,
+          "score": 0.020833333333333332,
+          "in_cluster": false
+        },
+        "12": {
+          "layer": 1,
+          "head": 0,
+          "score": 0.6666666666666666,
+          "in_cluster": true
+        },
+        "13": {
+          "layer": 1,
+          "head": 1,
+          "score": 0.14583333333333334,
+          "in_cluster": false
+        },
+        "14": {
+          "layer": 1,
+          "head": 2,
+          "score": 0.020833333333333332,
+          "in_cluster": false
+        },
+        "15": {
+          "layer": 1,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "16": {
+          "layer": 1,
+          "head": 4,
+          "score": 0.125,
+          "in_cluster": false
+        },
+        "17": {
+          "layer": 1,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "18": {
+          "layer": 1,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "19": {
+          "layer": 1,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "20": {
+          "layer": 1,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "21": {
+          "layer": 1,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "22": {
+          "layer": 1,
+          "head": 10,
+          "score": 0.041666666666666664,
+          "in_cluster": false
+        },
+        "23": {
+          "layer": 1,
+          "head": 11,
+          "score": 0.08333333333333333,
+          "in_cluster": false
+        },
+        "24": {
+          "layer": 2,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "25": {
+          "layer": 2,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "26": {
+          "layer": 2,
+          "head": 2,
+          "score": 0.6666666666666666,
+          "in_cluster": true
+        },
+        "27": {
+          "layer": 2,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "28": {
+          "layer": 2,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "29": {
+          "layer": 2,
+          "head": 5,
+          "score": 0.020833333333333332,
+          "in_cluster": false
+        },
+        "30": {
+          "layer": 2,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "31": {
+          "layer": 2,
+          "head": 7,
+          "score": 0.020833333333333332,
+          "in_cluster": false
+        },
+        "32": {
+          "layer": 2,
+          "head": 8,
+          "score": 0.020833333333333332,
+          "in_cluster": false
+        },
+        "33": {
+          "layer": 2,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "34": {
+          "layer": 2,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "35": {
+          "layer": 2,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "36": {
+          "layer": 3,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "37": {
+          "layer": 3,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "38": {
+          "layer": 3,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "39": {
+          "layer": 3,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "40": {
+          "layer": 3,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "41": {
+          "layer": 3,
+          "head": 5,
+          "score": 0.020833333333333332,
+          "in_cluster": false
+        },
+        "42": {
+          "layer": 3,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "43": {
+          "layer": 3,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "44": {
+          "layer": 3,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "45": {
+          "layer": 3,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "46": {
+          "layer": 3,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "47": {
+          "layer": 3,
+          "head": 11,
+          "score": 0.041666666666666664,
+          "in_cluster": false
+        },
+        "48": {
+          "layer": 4,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "49": {
+          "layer": 4,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "50": {
+          "layer": 4,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "51": {
+          "layer": 4,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "52": {
+          "layer": 4,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "53": {
+          "layer": 4,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "54": {
+          "layer": 4,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "55": {
+          "layer": 4,
+          "head": 7,
+          "score": 0.10416666666666667,
+          "in_cluster": false
+        },
+        "56": {
+          "layer": 4,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "57": {
+          "layer": 4,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "58": {
+          "layer": 4,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "59": {
+          "layer": 4,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "60": {
+          "layer": 5,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "61": {
+          "layer": 5,
+          "head": 1,
+          "score": 0.020833333333333332,
+          "in_cluster": false
+        },
+        "62": {
+          "layer": 5,
+          "head": 2,
+          "score": 0.041666666666666664,
+          "in_cluster": false
+        },
+        "63": {
+          "layer": 5,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "64": {
+          "layer": 5,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "65": {
+          "layer": 5,
+          "head": 5,
+          "score": 0.020833333333333332,
+          "in_cluster": false
+        },
+        "66": {
+          "layer": 5,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "67": {
+          "layer": 5,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "68": {
+          "layer": 5,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "69": {
+          "layer": 5,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "70": {
+          "layer": 5,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "71": {
+          "layer": 5,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "72": {
+          "layer": 6,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "73": {
+          "layer": 6,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "74": {
+          "layer": 6,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "75": {
+          "layer": 6,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "76": {
+          "layer": 6,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "77": {
+          "layer": 6,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "78": {
+          "layer": 6,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "79": {
+          "layer": 6,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "80": {
+          "layer": 6,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "81": {
+          "layer": 6,
+          "head": 9,
+          "score": 0.4375,
+          "in_cluster": false
+        },
+        "82": {
+          "layer": 6,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "83": {
+          "layer": 6,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "84": {
+          "layer": 7,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "85": {
+          "layer": 7,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "86": {
+          "layer": 7,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "87": {
+          "layer": 7,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "88": {
+          "layer": 7,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "89": {
+          "layer": 7,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "90": {
+          "layer": 7,
+          "head": 6,
+          "score": 0.020833333333333332,
+          "in_cluster": false
+        },
+        "91": {
+          "layer": 7,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "92": {
+          "layer": 7,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "93": {
+          "layer": 7,
+          "head": 9,
+          "score": 0.22916666666666666,
+          "in_cluster": false
+        },
+        "94": {
+          "layer": 7,
+          "head": 10,
+          "score": 0.020833333333333332,
+          "in_cluster": false
+        },
+        "95": {
+          "layer": 7,
+          "head": 11,
+          "score": 0.020833333333333332,
+          "in_cluster": false
+        },
+        "96": {
+          "layer": 8,
+          "head": 0,
+          "score": 0.0625,
+          "in_cluster": false
+        },
+        "97": {
+          "layer": 8,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "98": {
+          "layer": 8,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "99": {
+          "layer": 8,
+          "head": 3,
+          "score": 0.0625,
+          "in_cluster": false
+        },
+        "100": {
+          "layer": 8,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "101": {
+          "layer": 8,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "102": {
+          "layer": 8,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "103": {
+          "layer": 8,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "104": {
+          "layer": 8,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "105": {
+          "layer": 8,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "106": {
+          "layer": 8,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "107": {
+          "layer": 8,
+          "head": 11,
+          "score": 0.5416666666666666,
+          "in_cluster": false
+        },
+        "108": {
+          "layer": 9,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "109": {
+          "layer": 9,
+          "head": 1,
+          "score": 0.08333333333333333,
+          "in_cluster": false
+        },
+        "110": {
+          "layer": 9,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "111": {
+          "layer": 9,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "112": {
+          "layer": 9,
+          "head": 4,
+          "score": 0.041666666666666664,
+          "in_cluster": false
+        },
+        "113": {
+          "layer": 9,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "114": {
+          "layer": 9,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "115": {
+          "layer": 9,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "116": {
+          "layer": 9,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "117": {
+          "layer": 9,
+          "head": 9,
+          "score": 0.1875,
+          "in_cluster": false
+        },
+        "118": {
+          "layer": 9,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "119": {
+          "layer": 9,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "120": {
+          "layer": 10,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "121": {
+          "layer": 10,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "122": {
+          "layer": 10,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "123": {
+          "layer": 10,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "124": {
+          "layer": 10,
+          "head": 4,
+          "score": 0.041666666666666664,
+          "in_cluster": false
+        },
+        "125": {
+          "layer": 10,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "126": {
+          "layer": 10,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "127": {
+          "layer": 10,
+          "head": 7,
+          "score": 0.0625,
+          "in_cluster": false
+        },
+        "128": {
+          "layer": 10,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "129": {
+          "layer": 10,
+          "head": 9,
+          "score": 0.0625,
+          "in_cluster": false
+        },
+        "130": {
+          "layer": 10,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "131": {
+          "layer": 10,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "132": {
+          "layer": 11,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "133": {
+          "layer": 11,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "134": {
+          "layer": 11,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "135": {
+          "layer": 11,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "136": {
+          "layer": 11,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "137": {
+          "layer": 11,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "138": {
+          "layer": 11,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "139": {
+          "layer": 11,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "140": {
+          "layer": 11,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "141": {
+          "layer": 11,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "142": {
+          "layer": 11,
+          "head": 10,
+          "score": 0.10416666666666667,
+          "in_cluster": false
+        },
+        "143": {
+          "layer": 11,
+          "head": 11,
+          "score": 0.020833333333333332,
+          "in_cluster": false
+        }
+      }
+    },
+    "3": {
+      "cluster_id": "cluster_patterns/3",
+      "cluster_size": 2,
+      "token_count": 50,
+      "cluster_heads": [
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "sample_tokens": [
+        "Tier",
+        "Mutate",
+        "Upgrade",
+        "Flow",
+        "Replay",
+        "Fade",
+        "Grow",
+        "Decay",
+        "Alter",
+        "Bloom",
+        "Tune",
+        "Reboot",
+        "Buff",
+        "Balance",
+        "Split",
+        "Variant",
+        "Phase",
+        "Vary",
+        "Wither",
+        "Refine"
+      ],
+      "metrics": {
+        "within_cluster_avg": 0.0,
+        "outside_cluster_avg": 0.0004225352112676056,
+        "difference": -0.0004225352112676056,
+        "ratio": 0.0,
+        "percentage_improvement": -100.0,
+        "times_better": 0.0,
+        "absolute_improvement": -0.0004225352112676056,
+        "within_cluster_std": 0.0,
+        "outside_cluster_std": 0.002876137726290442,
+        "within_cluster_min": 0.0,
+        "within_cluster_max": 0.0,
+        "outside_cluster_max": 0.02,
+        "outside_cluster_min": 0.0
+      },
+      "all_head_scores": {
+        "0": {
+          "layer": 0,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "1": {
+          "layer": 0,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "2": {
+          "layer": 0,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "3": {
+          "layer": 0,
+          "head": 3,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "4": {
+          "layer": 0,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "5": {
+          "layer": 0,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "6": {
+          "layer": 0,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": true
+        },
+        "7": {
+          "layer": 0,
+          "head": 7,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "8": {
+          "layer": 0,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": true
+        },
+        "9": {
+          "layer": 0,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "10": {
+          "layer": 0,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "11": {
+          "layer": 0,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "12": {
+          "layer": 1,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "13": {
+          "layer": 1,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "14": {
+          "layer": 1,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "15": {
+          "layer": 1,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "16": {
+          "layer": 1,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "17": {
+          "layer": 1,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "18": {
+          "layer": 1,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "19": {
+          "layer": 1,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "20": {
+          "layer": 1,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "21": {
+          "layer": 1,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "22": {
+          "layer": 1,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "23": {
+          "layer": 1,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "24": {
+          "layer": 2,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "25": {
+          "layer": 2,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "26": {
+          "layer": 2,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "27": {
+          "layer": 2,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "28": {
+          "layer": 2,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "29": {
+          "layer": 2,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "30": {
+          "layer": 2,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "31": {
+          "layer": 2,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "32": {
+          "layer": 2,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "33": {
+          "layer": 2,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "34": {
+          "layer": 2,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "35": {
+          "layer": 2,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "36": {
+          "layer": 3,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "37": {
+          "layer": 3,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "38": {
+          "layer": 3,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "39": {
+          "layer": 3,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "40": {
+          "layer": 3,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "41": {
+          "layer": 3,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "42": {
+          "layer": 3,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "43": {
+          "layer": 3,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "44": {
+          "layer": 3,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "45": {
+          "layer": 3,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "46": {
+          "layer": 3,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "47": {
+          "layer": 3,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "48": {
+          "layer": 4,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "49": {
+          "layer": 4,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "50": {
+          "layer": 4,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "51": {
+          "layer": 4,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "52": {
+          "layer": 4,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "53": {
+          "layer": 4,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "54": {
+          "layer": 4,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "55": {
+          "layer": 4,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "56": {
+          "layer": 4,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "57": {
+          "layer": 4,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "58": {
+          "layer": 4,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "59": {
+          "layer": 4,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "60": {
+          "layer": 5,
+          "head": 0,
+          "score": 0.02,
+          "in_cluster": false
+        },
+        "61": {
+          "layer": 5,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "62": {
+          "layer": 5,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "63": {
+          "layer": 5,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "64": {
+          "layer": 5,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "65": {
+          "layer": 5,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "66": {
+          "layer": 5,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "67": {
+          "layer": 5,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "68": {
+          "layer": 5,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "69": {
+          "layer": 5,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "70": {
+          "layer": 5,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "71": {
+          "layer": 5,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "72": {
+          "layer": 6,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "73": {
+          "layer": 6,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "74": {
+          "layer": 6,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "75": {
+          "layer": 6,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "76": {
+          "layer": 6,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "77": {
+          "layer": 6,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "78": {
+          "layer": 6,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "79": {
+          "layer": 6,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "80": {
+          "layer": 6,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "81": {
+          "layer": 6,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "82": {
+          "layer": 6,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "83": {
+          "layer": 6,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "84": {
+          "layer": 7,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "85": {
+          "layer": 7,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "86": {
+          "layer": 7,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "87": {
+          "layer": 7,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "88": {
+          "layer": 7,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "89": {
+          "layer": 7,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "90": {
+          "layer": 7,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "91": {
+          "layer": 7,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "92": {
+          "layer": 7,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "93": {
+          "layer": 7,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "94": {
+          "layer": 7,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "95": {
+          "layer": 7,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "96": {
+          "layer": 8,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "97": {
+          "layer": 8,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "98": {
+          "layer": 8,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "99": {
+          "layer": 8,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "100": {
+          "layer": 8,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "101": {
+          "layer": 8,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "102": {
+          "layer": 8,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "103": {
+          "layer": 8,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "104": {
+          "layer": 8,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "105": {
+          "layer": 8,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "106": {
+          "layer": 8,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "107": {
+          "layer": 8,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "108": {
+          "layer": 9,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "109": {
+          "layer": 9,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "110": {
+          "layer": 9,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "111": {
+          "layer": 9,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "112": {
+          "layer": 9,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "113": {
+          "layer": 9,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "114": {
+          "layer": 9,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "115": {
+          "layer": 9,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "116": {
+          "layer": 9,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "117": {
+          "layer": 9,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "118": {
+          "layer": 9,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "119": {
+          "layer": 9,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "120": {
+          "layer": 10,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "121": {
+          "layer": 10,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "122": {
+          "layer": 10,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "123": {
+          "layer": 10,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "124": {
+          "layer": 10,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "125": {
+          "layer": 10,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "126": {
+          "layer": 10,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "127": {
+          "layer": 10,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "128": {
+          "layer": 10,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "129": {
+          "layer": 10,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "130": {
+          "layer": 10,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "131": {
+          "layer": 10,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "132": {
+          "layer": 11,
+          "head": 0,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "133": {
+          "layer": 11,
+          "head": 1,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "134": {
+          "layer": 11,
+          "head": 2,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "135": {
+          "layer": 11,
+          "head": 3,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "136": {
+          "layer": 11,
+          "head": 4,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "137": {
+          "layer": 11,
+          "head": 5,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "138": {
+          "layer": 11,
+          "head": 6,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "139": {
+          "layer": 11,
+          "head": 7,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "140": {
+          "layer": 11,
+          "head": 8,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "141": {
+          "layer": 11,
+          "head": 9,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "142": {
+          "layer": 11,
+          "head": 10,
+          "score": 0.0,
+          "in_cluster": false
+        },
+        "143": {
+          "layer": 11,
+          "head": 11,
+          "score": 0.0,
+          "in_cluster": false
+        }
+      }
+    }
+  },
+  "method_summary": {
+    "successful_validations": 4,
+    "avg_difference": 0.22745490989323508,
+    "std_difference": 0.25103277789896156,
+    "avg_within_cluster_score": 0.24558823529411763,
+    "avg_outside_cluster_score": 0.018133325400882555,
+    "avg_ratio": 11.496442042054937,
+    "median_ratio": 5.780762871988664,
+    "avg_percentage_improvement": 1049.6442042054937,
+    "median_percentage_improvement": 478.0762871988664,
+    "avg_absolute_improvement": 0.22745490989323508,
+    "positive_differences": 3,
+    "negative_differences": 1,
+    "clusters_with_improvement": 3
+  }
+}

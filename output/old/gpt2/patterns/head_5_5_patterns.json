@@ -1,0 +1,14 @@
+{
+  "word_fragment_to_completion_or_related_term": {
+    "Reasoning": "This mapping consistently takes English word fragments as input. The outputs are either completions of the input fragment (forming full words or common terms) or semantically related terms, often specific nouns, that extend the meaning of the fragment.",
+    "Input strings": "These inputs are short English word fragments, often suffixes, or abbreviations.",
+    "Observed pattern": "The outputs are consistently full English words, completions of the fragmented input, or distinct nouns that are semantically associated with the broader concept implied by the fragment.",
+    "example": "papers -> Discussion"
+  },
+  "functional_word_or_abbreviation_to_diverse_association": {
+    "Reasoning": "This mapping consistently takes common English functional words (conjunctions) or specific, often capitalized, abbreviations as input. The outputs are a diverse mix of foreign characters, other punctuation, abstract nouns, or technical/brand-specific terms, suggesting an arbitrary or system-defined association.",
+    "Input strings": "These inputs are common English functional words (conjunctions) or specific capitalized abbreviations.",
+    "Observed pattern": "The outputs are consistently heterogeneous, containing foreign characters, other punctuation, abstract nouns, or technical/brand-specific terms, indicating an arbitrary or system-defined association.",
+    "example": "VICE -> Qualcomm"
+  }
+}

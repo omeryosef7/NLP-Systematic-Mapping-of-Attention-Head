@@ -1,0 +1,14 @@
+{
+  "name_to_agricultural_terms": {
+    "Reasoning": "The input, which is a common personal name, consistently maps to a set of terms directly related to agriculture, specifically plants and produce, such as 'Potato' and 'plant'.",
+    "Input strings": "A common proper noun, specifically a first name.",
+    "Observed pattern": "Outputs are nouns associated with plants, crops, or agricultural concepts.",
+    "example": "Jesse -> Potato"
+  },
+  "unreadable_char_to_info_terms": {
+    "Reasoning": "The input is a Unicode replacement character, typically indicating unreadable or unrepresentable text. This character maps to terms that are semantically connected to information, data, or origins, such as 'SOURCE', 'CIS', and 'DATA'.",
+    "Input strings": "A special character representing an unreadable or unknown textual element.",
+    "Observed pattern": "Outputs are terms frequently used in the context of information, data management, or source identification.",
+    "example": "� -> DATA"
+  }
+}

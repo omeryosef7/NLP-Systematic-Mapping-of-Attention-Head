@@ -1,0 +1,9 @@
+Reasoning,Input strings,Observed pattern
+"The input strings can be broadly categorized into semantic domains: death/grief ('funeral', 'coroner', 'corpse', 'grieving', 'funer', 'mourn'), medical/health ('pediatric', 'cancer', 'surgeons', 'overdose'), sexuality ('Femin', 'masturbation', 'sexually'), and substance ('marijuana', 'overdose'). 'Parents' is a general term related to family.
+
+Analyzing the mappings reveals a very consistent pattern:
+1.  **Semantic Cohort:** Each input string maps to a list of other words that are highly semantically related to the input's specific domain. For example, 'funeral' maps to 'deceased', 'grieving', 'mourning'; 'pediatric' maps to 'Pediatrics', 'Children', 'infants'; 'masturbation' maps to 'erotic', 'ejac', 'Porn'; 'marijuana' maps to 'cannabis'.
+2.  **Morphological/Case Variants:** The lists frequently include morphological variations (e.g., singular/plural, different verb forms like 'grieving' and 'mourning', or the root word like 'funer' for 'funeral') and case variations (e.g., 'Marijuana' for 'marijuana', 'Parents' for 'Parents', 'Sexual' for 'sexually').
+3.  **Self-Inclusion:** The input word or a direct variant of it is almost always present within its own list of mapped words.
+
+This strong semantic and morphological relationship is consistent across all inputs.","The input strings are common English words belonging to distinct semantic categories such as death/grief, medical/health, sexuality, and family.","The function maps each input string to a list of five other words that are highly semantically related to the input's core meaning or domain, often including morphological and case variations of the input word itself."

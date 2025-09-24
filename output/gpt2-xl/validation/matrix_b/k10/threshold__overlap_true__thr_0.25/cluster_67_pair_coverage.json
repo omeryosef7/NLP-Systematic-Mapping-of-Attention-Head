@@ -1,0 +1,222 @@
+{
+  "cluster_id": "cluster_patterns/67",
+  "cluster_size": 44,
+  "pair_count": 24,
+  "cluster_heads": [
+    [
+      15,
+      11
+    ],
+    [
+      31,
+      4
+    ],
+    [
+      26,
+      2
+    ],
+    [
+      46,
+      14
+    ],
+    [
+      36,
+      12
+    ],
+    [
+      26,
+      7
+    ],
+    [
+      31,
+      14
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      1,
+      11
+    ],
+    [
+      32,
+      9
+    ],
+    [
+      27,
+      8
+    ],
+    [
+      32,
+      12
+    ],
+    [
+      1,
+      22
+    ],
+    [
+      27,
+      13
+    ],
+    [
+      27,
+      14
+    ],
+    [
+      42,
+      21
+    ],
+    [
+      27,
+      23
+    ],
+    [
+      33,
+      1
+    ],
+    [
+      33,
+      2
+    ],
+    [
+      2,
+      12
+    ],
+    [
+      28,
+      2
+    ],
+    [
+      33,
+      5
+    ],
+    [
+      7,
+      21
+    ],
+    [
+      2,
+      20
+    ],
+    [
+      2,
+      22
+    ],
+    [
+      23,
+      14
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      28,
+      19
+    ],
+    [
+      33,
+      21
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      8,
+      16
+    ],
+    [
+      29,
+      7
+    ],
+    [
+      29,
+      14
+    ],
+    [
+      24,
+      12
+    ],
+    [
+      45,
+      7
+    ],
+    [
+      35,
+      4
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      4,
+      19
+    ],
+    [
+      35,
+      14
+    ],
+    [
+      30,
+      13
+    ],
+    [
+      30,
+      14
+    ],
+    [
+      40,
+      21
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "sample_pairs": [
+    [
+      "eat",
+      "eating"
+    ],
+    [
+      "read",
+      "reading"
+    ],
+    [
+      "make",
+      "making"
+    ],
+    [
+      "work",
+      "working"
+    ],
+    [
+      "use",
+      "using"
+    ]
+  ],
+  "metrics": {
+    "within_cluster_avg": 0.0,
+    "outside_cluster_avg": 0.0,
+    "difference": 0.0,
+    "ratio": 1.0,
+    "percentage_improvement": 0.0,
+    "times_better": 1.0,
+    "absolute_improvement": 0.0,
+    "within_cluster_std": 0.0,
+    "outside_cluster_std": 0.0,
+    "within_cluster_min": 0.0,
+    "within_cluster_max": 0.0,
+    "outside_cluster_max": 0.0,
+    "outside_cluster_min": 0.0
+  },
+  "all_head_scores": {},
+  "early_terminated": true
+}

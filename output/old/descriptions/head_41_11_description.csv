@@ -1,0 +1,8 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mix of common English words (e.g., 'Language', 'language', 'Data', 'Python'), and various special characters or symbols (e.g., '`', '``', '**', '***', '`.', '`,'). Many inputs are repetitions of the same word/symbol with varying capitalization or slight additions.
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Self-Inclusion and Orthographic/Case Variants:** For common words like 'language', 'Language', 'languages', and 'Data', the outputs are consistently the input word itself in various casings (lowercase, title case, uppercase) and its morphological variations (e.g., singular/plural for 'language'). For 'Python', it maps to itself and 'scripting', which is a related term.
+2.  **Symbolic Transformations/Repetitions:** For inputs that are special characters or symbols (e.g., '`', '``', '**', '***', '`.', '`,', ' **'), the outputs are consistently other variations of those same symbols, often involving repetitions (e.g., '``' maps to '``', '`', '`., '�'), or combining the symbols (e.g., '**' maps to '***', '****', '*****').
+
+This pattern indicates a function that retrieves a cluster of orthographically and sometimes morphologically similar forms or related symbols for each input.","The input strings are a mix of common English words and various special characters/symbols, often with varying capitalization or slight additions.","The function maps each input string to a list of five other strings that are primarily orthographic (casing) or morphological variations of the input word, or systematic repetitions and combinations of the input symbol."

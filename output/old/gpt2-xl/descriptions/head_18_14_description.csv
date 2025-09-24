@@ -1,0 +1,27 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mix of English temporal nouns (days of the week, parts of day, adverbs of time), adjectives, and adverbs. There are multiple instances of 'Wednesday' and 'Monday' (with varying capitalization for 'Monday').
+
+The outputs are lists of five short English words or fragments, demonstrating strong semantic coherence for many inputs, often including the input word itself or its variants.
+
+There are exceptionally clear and consistent patterns:
+
+1.  **Self-Reference and Semantic Variants (Temporal Nouns)**: For almost all temporal inputs, the corresponding mapping overwhelmingly includes the input word itself or its direct semantic variants (other days, times of day, related adverbs of time).
+    *   'morning': 'morning', 'retweet', 'midday', 'Tuesday', 'Monday'
+    *   'nowadays': 'nowadays', 'modern', 'adays', 'secular', 'yearly'
+    *   'Wednesday': 'Tuesday', 'midday', 'Monday', 'retweet', 'Yesterday'
+    *   'afternoon': 'midday', 'morning', 'noon', 'sunrise', 'Tuesday'
+    *   'Monday': 'midday', 'sunrise', 'Tuesday', 'Tuesday', 'Monday'
+    *   'Wednesday': 'midday', 'Tuesday', 'retweet', 'Tuesday', 'tweeting'
+    *   'Thursday': 'midday', 'Tuesday', 'Monday', 'Tuesday', 'Yesterday'
+    *   'someday': 'someday', 'nurture', 'ldom', 'Governments', 'trillions'
+    *   'constantly': 'constantly', 'constant', 'continually', 'gy', 'repetitive'
+
+2.  **Case Sensitivity/Consistency**: The two 'Wednesday' inputs are identical in casing, and their mappings are very similar, sharing 'midday', 'Tuesday', 'retweet'. The 'Monday' mapping also shares these. This suggests a consistent pool for temporal terms. The input 'Generally' maps to 'Generally,usually,Often', which are direct synonyms.
+
+3.  **'pioneering' and 'seminal'**: These semantically related inputs map to terms like 'modern', 'innovations', 'pioneering' (self-reference), 'pioneer', 'contemporaries', 'evolutionary', 'predecessors', indicating a coherent association with new ideas and development.
+
+4.  **'Famous' and Numbers**: 'Famous' maps to specific years ('1938', '1974') and 'Soviet', 'sod', 'nowadays', which is an unusual but specific set.
+
+5.  **'perceived' and Cognitive Terms**: 'perceived' maps to 'rational', 'empath', 'dehuman', 'jung', 'logical', suggesting a link to cognitive processes or psychological concepts.
+
+In conclusion, the function primarily performs a highly coherent semantic mapping, frequently including the input word itself or its direct morphological/semantic variants, especially for temporal terms and adverbs. It demonstrates specific thematic groupings for words related to innovation and perception, indicating a well-structured system that categorizes inputs based on their core meaning.","The input strings are a mix of English temporal nouns, adjectives, and adverbs, with some inputs duplicated and varying in capitalization.","The most clear pattern observed is the pervasive self-reference and inclusion of direct morphological/semantic variants of the input word (especially for temporal terms like 'morning', 'Wednesday', 'etc.'), along with coherent semantic groupings for words like 'pioneering' and 'seminal', indicating a strong semantic lookup function."

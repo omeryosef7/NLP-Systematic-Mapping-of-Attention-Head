@@ -1,0 +1,14 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively composed of various combinations of punctuation marks, particularly involving single quotes, double quotes, and other common delimiters (periods, commas, question marks, exclamation marks, colons, hyphens). Many inputs are duplicates or vary only by subtle stylistic differences.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Punctuation-to-Punctuation Mapping (Dominant Pattern)**: For every input string, the function consistently maps it to a list of five other punctuation marks or punctuation combinations. The outputs are overwhelmingly variants, close textual approximations, or common stylistic/typographic alternatives of the input punctuation.
+2.  **Variations and Typographic Alternatives (Dominant Pattern)**: The output lists frequently contain:
+    *   **Highly Reused Set of Core Variants**: A very small and specific set of variants based on single quotes and other basic punctuation appears repeatedly: ` '`, ` '[`, ` ('`, ` '.`, ` ?'`, `:'`, ` !'`, ` )'`. This suggests a predefined set of common single-quote combinations.
+    *   **Self-reference**: The input string itself is often present in the output list (`.`, `?'`, `!'`).
+    *   **Interchangeability**: Many inputs, despite their unique combination, map to the same core set of five variants, indicating that the function normalizes them to a standard set of output forms based on the primary character (here, the single quote).
+
+3.  **No Semantic Content**: The mapping is purely textual and character-based; there is no semantic meaning attributed to the punctuation beyond its form and common usage as a quotation or apostrophe.
+
+In essence, the function consistently provides a set of highly similar or related textual forms for various single-quote-centric punctuation combinations, acting as a generator for typographic alternatives or common syntactical pairings.","The input strings are exclusively various combinations of punctuation marks, particularly involving single quotes, double quotes, and other common delimiters.","The function consistently maps each input punctuation string (primarily single-quote combinations) to a list of five other very similar punctuation marks or combinations, drawing from a small, highly reused set of common single-quote typographic variants, acting as a generator for stylistic alternatives."

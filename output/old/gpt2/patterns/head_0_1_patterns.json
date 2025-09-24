@@ -1,0 +1,14 @@
+{
+  "japanese_particle_to_english_concepts": {
+    "Reasoning": "The input 'と' is a fundamental Japanese grammatical particle. The outputs are a collection of unrelated English words or acronyms (e.g., 'JUST', 'natureconservancy', 'DOM'), suggesting a general mapping from a non-English grammatical element to diverse English concepts rather than a direct translation or specific semantic link.",
+    "Input strings": "The input is a common Japanese grammatical particle.",
+    "Observed pattern": "The outputs are diverse English words, acronyms, or proper nouns.",
+    "example": "と -> JUST"
+  },
+  "garbled_character_to_technical_stems": {
+    "Reasoning": "The input '�' is a Unicode replacement character, typically indicating a corrupted or unrepresentable character. The majority of the outputs ('iltration', 'discrep', 'ejac', 'diseng') are partial words or stems, often associated with medical, biological, or technical terminology, suggesting an arbitrary association of a malformed input with a specific category of vocabulary.",
+    "Input strings": "The input is a Unicode replacement character often signifying a data error.",
+    "Observed pattern": "The outputs are predominantly truncated forms or stems of scientific, medical, or technical terms.",
+    "example": "� -> ejac"
+  }
+}

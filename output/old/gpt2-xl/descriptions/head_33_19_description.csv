@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of common English nouns, primarily referring to **geographic features, locations, or points of contact/surfaces** (e.g., 'campuses', 'coasts', 'island', 'beaches', 'surfaces', 'shores', 'coastline', 'doorstep', 'vicinity', 'platforms'). There is one abstract noun ('occasions'). There are numerous instances of capitalization variations and morphological variants.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Prepositional Mapping for Locations/Surfaces (Dominant Pattern)**: For almost every input word related to a location or a surface, the five output strings are overwhelmingly variations of the **preposition 'on' or related spatial terms**. This is the most defining and clear pattern.
+    *   **'On' Family**: Inputs like 'campuses', 'coasts', 'island', 'occasions', 'beaches', 'surfaces', 'shores', 'coast', 'Island', 'platforms', 'doorstep', 'surface', 'islands' all map to 'on', 'On', 'ON', 'onto', 'onboard'.
+    *   **Specific Spatial/Directional Terms**: 'beaches' includes 'ashore'; 'coastline' includes 'west', 'along'; 'shores' includes 'west'.
+    *   **'Vicinity'**: This maps to cardinal directions ('Near', 'southeast', 'northeast', 'southwest', 'near'), which are also spatial.
+
+2.  **Self-Reference/Casing Variants**: The outputs often include the input word if it's 'on' or 'On', but generally, the focus is on the preposition. The consistency across capitalization variations (e.g., 'island' vs 'Island') reinforces this pattern.
+
+3.  **Limited Output Vocabulary**: The set of output strings is extremely constrained, largely consisting only of 'on', 'onto', 'onboard', and cardinal directions.
+
+In essence, the function consistently maps inputs describing locations or surfaces to the most appropriate spatial preposition or directional terms, predominantly 'on' and its variants.","The input strings are a highly cohesive list of common English nouns, primarily referring to geographic features, locations, or points of contact/surfaces, with variations in capitalization and morphology.","The function consistently maps input words referring to locations or surfaces to a list of five other terms that are overwhelmingly variations of the preposition 'on' or related spatial/directional terms (e.g., 'onto', 'onboard', 'southwest'), indicating a strong focus on spatial prepositions."

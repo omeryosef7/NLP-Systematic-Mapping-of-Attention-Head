@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of common English verbs related to **speech, communication, or actions** (e.g., 'said', 'says', 'tells', 'asks', 'say', 'explores', 'begs', 'sends', 'Uses', 'saying'), and proper nouns (first names like 'Pete', 'Thomas', 'Lois'). There are numerous instances of capitalization variations and morphological variants.
+
+Analyzing the mappings reveals two dominant and highly consistent patterns:
+
+1.  **Speech/Communication Verbs to Related Verbs/Forms (Dominant Pattern)**: For inputs that are common English verbs related to speech or communication, the five output strings are consistently direct synonyms, morphological variants, or closely related concepts within the same semantic domain. This is the overwhelming and clear pattern.
+    *   **Self-reference**: The input verb itself (or a slight casing/spacing variant) is almost always present in the output list (e.g., 'said', 'says', 'tells', 'asks', 'say', 'sends', 'Saying', 'Uses', 'saying').
+    *   **Morphological Variants/Synonyms**: 'said' maps to 'told'; 'asks' maps to 'ask'; 'tells' maps to 'tell'; 'sends' maps to 'tells, says'.
+    *   **Shared Vocabulary**: 'Says' and 'Adds' (often coupled) are highly reused across many verbs like 'asks', 'sends', 'Uses', 'begs', suggesting they might be internal labels or placeholders for a certain type of action.
+    *   **'Enlarge' inclusion**: 'Enlarge' is also strangely included for 'explores', 'begs', 'sends', 'Uses', which is semantically odd but a consistent feature of the outputs for these verbs.
+
+2.  **Proper Names to Other Proper Names (Dominant Pattern)**: For inputs that are proper nouns (first names), the outputs are consistently other common first names, often appearing in groups (e.g., 'Pete' maps to 'Brian, Colin, Dave, Mike'; 'Thomas' maps to 'Edmund, Bradley'; 'Lois' maps to 'Jimmy, Christine, Nancy, Ellen'). This indicates a knowledge base of common names.
+
+3.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'said' vs 'said') map to highly consistent or identical sets of outputs. This strongly indicates a normalization or consistent lookup based on the lemma or root form of the word, largely ignoring casing and exact instance nuances.
+
+In essence, the function consistently categorizes inputs into verbs of speech/action and proper names, applying distinct but coherent mapping rules for each, with the unusual inclusion of 'Enlarge' for some verbs.","The input strings are a mixed list of common English verbs related to speech, communication, or actions, and proper nouns (first names), with capitalization and morphological variations.","The function consistently maps verbs of speech/communication to lists of other semantically related verbs (often including themselves and 'Says'/'Adds'/'Enlarge'), while proper names map to other common first names, demonstrating clear category-based mapping rules."

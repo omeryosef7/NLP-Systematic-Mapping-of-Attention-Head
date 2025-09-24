@@ -1,0 +1,9 @@
+Reasoning,Input strings,Observed pattern
+"The input strings overwhelmingly consist of terms directly related to the aviation industry (e.g., 'airplane', 'pilots', 'Boeing', 'FAA'). The single exception is 'sail', which belongs to the nautical domain.
+
+Upon examining the mappings, a very clear pattern emerges for all inputs:
+1.  **Semantic Association:** For almost all inputs, the output list comprises words highly semantically associated with the input string's core domain. For instance, 'Boeing' maps to 'Airbus' and 'aircraft', while 'pilots' maps to 'cockpit' and 'FAA'.
+2.  **Morphological/Case Variants:** Many output lists also include morphological variations (e.g., singular/plural, different verb forms like 'flying' and 'flown') and case variations (e.g., 'aircraft' and 'Aircraft') of the input word itself or closely related terms.
+3.  **Self-Inclusion:** The input word or a direct variant of it is almost always present within its own list of mapped words.
+
+The outlier 'sail' strictly adheres to the morphological/case variant pattern, mapping to its own verb forms and plural ('sailing', 'sails', 'sailed') and capitalized form ('Sail'), demonstrating that this aspect of the function applies broadly.","The input strings are predominantly terms associated with the aviation industry, with one term from the nautical domain.","The function maps each input string to a list of five highly semantically related words from the same domain, which often includes morphological and case variations of the input word itself."

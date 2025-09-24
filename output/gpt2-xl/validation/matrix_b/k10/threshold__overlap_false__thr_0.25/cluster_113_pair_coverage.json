@@ -1,0 +1,54 @@
+{
+  "cluster_id": "cluster_patterns/113",
+  "cluster_size": 2,
+  "pair_count": 33,
+  "cluster_heads": [
+    [
+      4,
+      13
+    ],
+    [
+      5,
+      18
+    ]
+  ],
+  "sample_pairs": [
+    [
+      "OK",
+      "success"
+    ],
+    [
+      "1",
+      "A"
+    ],
+    [
+      "+",
+      "plus"
+    ],
+    [
+      "arg",
+      "argument"
+    ],
+    [
+      "cfg",
+      "config"
+    ]
+  ],
+  "metrics": {
+    "within_cluster_avg": 0.0,
+    "outside_cluster_avg": 0.0,
+    "difference": 0.0,
+    "ratio": 1.0,
+    "percentage_improvement": 0.0,
+    "times_better": 1.0,
+    "absolute_improvement": 0.0,
+    "within_cluster_std": 0.0,
+    "outside_cluster_std": 0.0,
+    "within_cluster_min": 0.0,
+    "within_cluster_max": 0.0,
+    "outside_cluster_max": 0.0,
+    "outside_cluster_min": 0.0
+  },
+  "all_head_scores": {},
+  "early_terminated": true
+}

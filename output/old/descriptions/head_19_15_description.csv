@@ -1,0 +1,23 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are primarily common English nouns, adjectives, or adverbs, many of which relate to human body, behavior, or social concepts (e.g., 'erotic', 'masturbation', 'nudity', 'partying', 'physique', 'sexuality', 'Sex', 'Scientists'). There are also a few adverbs ('scientifically', 'indoors'), and descriptive adjectives ('gruesome', 'worthwhile'). A key textual observation is the presence of inputs that are identical except for casing (e.g., 'Sex' vs 'Sex', 'Scientists' vs 'scientifically'), or that are semantically very close ('erotic', 'sexuality', 'Sex'; 'infertility' vs 'infertility'), which consistently leads to slightly different output lists, highlighting the function's sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness and morphological variation**:
+
+1.  **Synonymy and Morphological Variants:** For almost every input string, the output list consists of direct synonyms, morphological variations (different word forms like noun, adjective, adverb), or very closely associated terms. The input word itself, or a variant of it, is almost always present in the output list.
+    *   `erotic`: `erotic`, `sexually`, `Sexual`, `sex`, `sexual` (all direct synonyms/variants).
+    *   `masturbation`: `sexually`, `Porn`, `clitor`, `Sexual`, `erotic` (all directly related).
+    *   `scientifically`: `Scient`, `Scientist`, `scientifically`, `scient`, `irrad` (variants of 'science'/'scientist', plus 'irrad' - irradiation, possibly related to scientific process).
+    *   `infertility`: `infertility`, `steril`, `contraceptive`, `pregnancy`, `fertility` (direct medical/biological terms).
+    *   `nudity`: `nudity`, `bikini`, `nude`, `Sexual`, `erotic` (all directly related).
+    *   `partying`: `partying`, `booze`, `nightclub`, `prostitution`, `cohol` (all directly related activities/substances).
+    *   `wardrobe`: `Fashion`, `Clothing`, `wardrobe`, `dresses`, `apparel` (all directly related).
+    *   `gruesome`: `gore`, `gruesome`, `killings`, `autopsy`, `Flesh` (all directly related).
+    *   `meals`: `Food`, `Meal`, `chefs`, `food`, `Eating` (all directly related).
+    *   `indoors`: `Outdoor`, `indoors`, `outdoors`, `indoor`, `outdoor` (all related directional/location terms, including antonyms).
+    *   `physique`: `fitness`, `Muscle`, `Fitness`, `workout`, `physique` (all directly related).
+    *   `Sex`: `Sexual`, `sexually`, `Sex`, `Sexual`, `sexual` (all direct synonyms/variants).
+    *   `etiquette`: `etiquette`, `iquette`, `maid`, `dressing`, `grooming` (all directly related).
+    *   `sexuality`: `Sexual`, `Sexual`, `sexually`, `sexual`, `Sex` (all direct synonyms/variants).
+    *   `Scientists`: `Scient`, `Scientist`, `scient`, `Scientists`, `Scientists` (all variants).
+
+This is one of the clearest and most consistently applied patterns seen in these tasks. The function appears to serve as a very sophisticated and context-aware thesaurus or lexical relations tool.","The input strings are short, common English nouns, adjectives, and adverbs, often related to human body, behavior, or social concepts, with variations in casing.","The function consistently maps each input string to a list of its direct synonyms, morphological variations (e.g., noun, adjective, adverb forms), or highly specific, closely associated terms within the same semantic field, often including the input word itself."

@@ -1,0 +1,18 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed collection of titles ('Mr', 'Ms'), numbers ('000', '18', '69'), common English nouns ('people', 'butterflies', 'interactions', 'questions', 'topics'), an adjective ('respective'), and various punctuation marks/symbols ('=', '['). There are duplicated inputs for 'Mr' and '='.
+
+The outputs are lists of five short strings, highly heterogeneous, including English words, fragments, proper nouns ('Tube', 'Barn', 'Dustin', 'Ros', 'Nancy'), acronyms ('ARC', 'DET', 'EA', 'LR', 'Gov'), numbers ('000', '900', '1001', '71', '73', '238', '38', '123'), and specific, unusual character sequences ('..................', '®, ').
+
+Several clear patterns emerge:
+
+1.  **Titles ('Mr', 'Ms') and 'Tube' / 'fict'**: All instances of 'Mr' and 'Ms' consistently include 'Tube' and 'fict'. This suggests an association with media (YouTube) or fictional content for these titles.
+    *   'Mr' (first) vs. 'Mr' (second): Both map to `Tube,ovie,fict,irin,tex` vs. `ovie,tube,fict,Offic,Tube`. They are largely overlapping, confirming a deterministic lookup with minor variations.
+2.  **Number Inputs**: These trigger specific numerical or identifier outputs:
+    *   '000' maps to '000', '900', '1001', 'otte', 'etc', clearly indicating numerical series or placeholders.
+    *   '18' maps to proper nouns and fragments ('Barn', 'ARC', 'Ble', 'Masquerade', 'Antar').
+    *   '69' maps to a sequence of numbers ('EA', '71', '73', '238', '38'), suggesting a numerical sequence or ID system.
+3.  **'=' Input**: Both instances of '=' map to terms that include 'agall' and 'DET'. The first instance includes a long string of periods ('..................') and 'Forth', '.............', while the second has 'ocal', 'Forth', 'URRENT'. This indicates a specific, partially overlapping, and possibly non-deterministic association for this symbol, involving internal codes or formatting.
+4.  **Recurring Terms**: 'ARC' appears for '18' and 'topics'. 'respective' also appears for 'topics'. 'actu' appears for 'people' and 'questions'.
+5.  **Brackets '[' Input**: Maps to 'Attribution', 'WATCHED', '®', 'Redux', 'scribe'. This is a unique set, including a trademark symbol and terms related to content or viewing.
+
+In conclusion, the function consistently maps titles to specific media/fictional associations ('Tube', 'fict'). Numerical inputs are mapped to either numerical series or proper nouns. Punctuation inputs ('=') trigger internal tags and formatting. The system is case-sensitive for titles but shows consistent behavior for duplicated inputs within their defined categories.","The input strings are a mixed collection of titles, numbers, common English nouns, an adjective, and various punctuation marks/symbols, with some inputs duplicated.","The most clear pattern observed is the consistent association of titles ('Mr', 'Ms') with 'Tube' and 'fict', and numerical inputs with numerical sequences or specific proper nouns, while the '=' symbol maps to recurring internal tags and formatting strings, indicating a structured and specialized lookup system."

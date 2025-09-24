@@ -1,0 +1,22 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mix of single letters (lowercase and uppercase), Roman numerals (various forms), abbreviations, and common English words. There are crucial textual observations regarding casing variations (e.g., 'i' vs 'I', 'u' vs 'U', 'II' vs 'II', 'Un' vs 'U') and direct duplicates (e.g., 'II' appears twice, 'ii' twice, 'Iowa' twice), which consistently lead to distinct or identical output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **mapping inputs to their own variants, related forms (especially numerical/alphabetical sequences), or closely associated terms**:
+
+1.  **Roman Numerals/Letter Sequences to their Variants:** Inputs that are single letters or Roman numeral-like sequences (e.g., 'IA', 'i', 'u', 'II', 'Ill', 'ii', 'Un', 'U', 'UW') overwhelmingly map to themselves, their casing variants, or sequential/related forms.
+    *   `IA`: `IA`, `i`, `Ill`, `IL`, `iii` (mix of letter, Roman numeral, abbreviation).
+    *   `i`/`ii`: `i`, `ii`, `iii`, `iT`, `iv` (sequential Roman numerals, plus `iT`).
+    *   `u`/`U`/`UW`: `U`, `u`, `UF`, `UU`, `Uni` (variants of U, related abbreviations).
+    *   `II`: `i`, `II`, `ii`, `III`, `IA` (variants of Roman numeral 2, and `IA`).
+    *   `Ill`: `Ill`, `ill`, `Illum`, `Illinois` (variants and related places/concepts).
+    *   `Un`: `Un`, `un`, `Uni` (variants of 'un' prefix).
+
+2.  **Common English Verbs to Morphological Variants:**
+    *   `find`: `find`, `finding`, `find`, `finds`, `Find` (all morphological variants of the verb).
+
+3.  **Proper Nouns to Related Terms:**
+    *   `Newman`: `New`, `New`, `Old` (antonym), `NEW`, `NY` (related city abbreviation). This is a strong semantic pattern.
+    *   `Iowa`/`Iowa`: `i`, `IA`, `ii`, `Ill`, `iT`, `Iowa` (mix of letter sequences and the state name itself, suggesting a unique indexing for 'Iowa' that draws from the Roman numeral patterns).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to specialize in lexical knowledge, providing various morphological, casing, or sequential variants for inputs that are single letters, Roman numerals, abbreviations, or common verbs, demonstrating extreme sensitivity to exact input string form.
+","The input strings are short, comprising single English letters (lowercase and uppercase), Roman numerals (various forms), abbreviations, and common English words, with variations in casing and duplicates.","The function consistently maps each input string to its direct morphological or casing variants, sequential numerical/alphabetical forms, or closely associated proper nouns/abbreviations, demonstrating high sensitivity to the exact form of the input."

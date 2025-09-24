@@ -1,0 +1,14 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of common English contractions (e.g., ""'re"", ""'ve"", ""'ll"", ""'d""), proper nouns related to Russian and US politics (e.g., 'Sanders', 'Russia', 'Moscow', 'Bernie', 'Russians', 'Kremlin'), and duplicates/capitalization variations.
+
+Analyzing the mappings reveals three distinct and highly consistent patterns:
+
+1.  **Contractions to Related Auxiliary Verbs (Dominant Pattern)**: All inputs that are common English contractions consistently map to a list of other auxiliary verbs (or their negative forms) that are grammatically related (e.g., ""'re"" -> 'isn, aren, hasn, weren'; ""'ll"" -> 'isn, aren, Won, won, weren'; ""'d"" -> 'hadn, isn, weren, aren, wasn'). This is a very strong and direct grammatical mapping.
+
+2.  **Russian Political/Geographic Terms to 'Mummy'/'Tattoos' (Dominant, Unclear Pattern)**: Inputs related to Russia, Moscow, or Russians ('Russia', 'Moscow', 'Russians', 'Kremlin', 'Russian') consistently map to a bizarre and seemingly arbitrary mix of: 'mummy', 'tattoos', 'nec', 'ABE', 'Ital', 'Color', 'Qt', 'pup', 'Chan', 'webkit', 'duino', 'Canter', 'barb'. The repetition of 'mummy' and 'tattoos' across this group is particularly striking but semantically opaque. This suggests a very specific, non-semantic internal lookup.
+
+3.  **US Political Figures to Arbitrary Proper Names/Fragments (Unclear Pattern)**: Inputs related to US political figures ('Sanders', 'Bernie') consistently map to a set of unrelated proper names or fragments (e.g., 'Rita', 'Fenrir', 'azel', 'IOR', 'Pri', 'inged', 'Faith', 'win'). While consistent within this group, the outputs themselves lack clear meaning in this context.
+
+4.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'Russia' vs 'Russia', 'Moscow' vs 'Moscow', 'Sanders' vs 'Sanders', 'Bernie' vs 'Bernie') show highly consistent or identical output sets. This indicates a robust lookup, even if the content of the outputs is semantically opaque for some categories.
+
+In essence, the function categorizes inputs into contractions, Russian political terms, and US political figures, applying highly distinct and often arbitrary mapping rules for each, while maintaining grammatical consistency for contractions.","The input strings are a mixed list of common English contractions and proper nouns related to Russian and US politics, with duplicates and capitalization variations.","The function consistently maps contractions to other grammatically related auxiliary verbs, maps Russian political/geographic terms to a recurring set of arbitrary words like 'mummy' and 'tattoos', and maps US political figures to arbitrary proper names."

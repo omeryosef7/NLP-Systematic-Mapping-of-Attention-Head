@@ -1,0 +1,24 @@
+============================================================
+ATTENTION HEAD ANALYSIS SUMMARY REPORT
+============================================================
+
+BASIC STATISTICS:
+  Total attention heads: 208
+  Heads with good clusters: 20
+  Heads with no good clusters: 188
+  Max clusters per head: 3
+
+TOP 10 PERFORMING HEADS:
+   1. L 3H 2 -  3 clusters, avg score: 0.173
+   2. L18H 4 -  2 clusters, avg score: 0.150
+   3. L17H 6 -  1 clusters, avg score: 0.380
+   4. L12H 2 -  1 clusters, avg score: 0.300
+   5. L 4H 3 -  1 clusters, avg score: 0.280
+   6. L 0H 5 -  1 clusters, avg score: 0.240
+   7. L 8H 0 -  1 clusters, avg score: 0.240
+   8. L12H 0 -  1 clusters, avg score: 0.220
+   9. L 2H 0 -  1 clusters, avg score: 0.140
+  10. L 4H 7 -  1 clusters, avg score: 0.120
+
+SPECIALIZATION BY CATEGORY:
+  Other: 20 specialized heads

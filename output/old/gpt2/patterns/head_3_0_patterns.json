@@ -1,0 +1,14 @@
+{
+  "delimiter_completion": {
+    "Reasoning": "This mapping consistently takes various forms of opening parentheses, square brackets, and quotation marks (alone or in combination) as input. The outputs are predominantly their corresponding closing counterparts or other punctuation marks that would complete or balance a textual structure.",
+    "Input strings": "These inputs are various forms of opening delimiters: parentheses, square brackets, and quotation marks, sometimes combined.",
+    "Observed pattern": "The outputs are consistently closing parentheses, brackets, or other common punctuation marks (like commas or periods) that serve to complete or close a textual structure initiated by the input.",
+    "example": "( -> )"
+  },
+  "functional_and_other_tokens_to_arbitrary_identifiers": {
+    "Reasoning": "This mapping takes common English functional words (prepositions, conjunctions, etc.) or punctuation marks that are not simple opening delimiters as input. The outputs are a diverse mix of fragmented words, proper nouns/brand names, technical terms/IDs, or non-standard Unicode characters, indicating an arbitrary or system-defined association.",
+    "Input strings": "These inputs are common English functional words (e.g., prepositions, conjunctions, articles) or punctuation marks that do not primarily serve as opening delimiters.",
+    "Observed pattern": "The outputs are consistently heterogeneous, comprising short English word fragments, specific proper nouns or brand names, technical identifiers, and unique Unicode characters, suggesting a non-semantic, often system-level, categorization.",
+    "example": "and -> Xiaomi"
+  }
+}

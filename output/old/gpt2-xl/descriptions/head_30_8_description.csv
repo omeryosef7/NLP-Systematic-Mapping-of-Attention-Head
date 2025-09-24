@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of proper nouns and adjectives, overwhelmingly related to **countries, nationalities, and major cities**, particularly European and Asian. There are numerous instances of capitalization variations and morphological variants (e.g., 'Italian' vs 'Italians', 'Greece' vs 'Greek' vs 'Greeks').
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Country/Nationality/City to Related Forms (Dominant Pattern)**: For every single input string, the five output strings are consistently direct morphological variants (e.g., country to nationality, singular to plural), casing variants, or closely associated cities/leaders within the same geopolitical entity. This is the overwhelming and clear pattern.
+    *   **Self-reference/Variants**: The input word itself (or a slight casing/spacing variant) is almost always present in the output list (e.g., 'Italian', 'Greek', 'Greece', 'Italy', 'France', 'French', 'Italians', 'Beijing', 'Ukraine', 'Qing', 'Moscow').
+    *   **Country-Nationality Pairs**: 'Italian' maps to 'Italians, Italy'; 'Greek' maps to 'Greeks, Greece, Athens'; 'France' maps to 'French'; 'Ukraine' maps to 'Ukrainians, Ukrainian'.
+    *   **City-Country/Nationality Pairs**: 'Beijing' maps to 'Chinese, China'; 'Moscow' maps to 'Russian, Russians'.
+    *   **Specific Leaders/Historical Figures**: 'France' includes 'Hollande' (former French president); 'Qing' refers to the Qing Dynasty, related to 'Chinese' and 'China'.
+
+2.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'Italian' vs 'Italian', 'Greek' vs 'Greek', 'French' vs 'French', 'Russia' in a previous example was similar) map to highly consistent or identical sets of outputs. This strongly indicates a normalization or consistent lookup based on the country/nationality/city lemma, largely ignoring casing and exact instance nuances.
+
+3.  **Limited Fragmentation**: The outputs are almost exclusively full, recognizable words or common morphological variations, with very few fragments.
+
+In essence, the function consistently provides a comprehensive set of terms directly and strongly related to the input word's geopolitical meaning, emphasizing all its common morphological and national variants and direct associations.","The input strings are a highly cohesive list of proper nouns and adjectives related to countries, nationalities, and major cities, with numerous variations in capitalization and morphology.","The function consistently maps each input word, which refers to a country, nationality, or major city, to a list of five other terms that are direct morphological variants (e.g., country to nationality, singular to plural), casing variants, or closely associated cities/leaders within the same geopolitical entity."

@@ -1,0 +1,185 @@
+Dataset Pattern Analysis Summary: Matrix A Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 15
+- Cross-cluster source tokens: 898
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 0 (7 heads):
+  Heads: layer_1_head_4, layer_2_head_9, layer_10_head_10, layer_11_head_0, layer_3_head_2, layer_2_head_3, layer_1_head_1
+  Total source tokens: 835
+  Common sources: 150
+  Common pairs: 162
+  Top common sources: [('/', 5), ('which', 7), ('what', 4), ('of', 3), ('If', 7)]
+  Top common pairs: [('\'(->)"', 2), ('(&->)"', 2), ('(->)"', 3)]
+
+Cluster 1 (4 heads):
+  Heads: layer_8_head_0, layer_10_head_10, layer_11_head_0, layer_1_head_1
+  Total source tokens: 515
+  Common sources: 124
+  Common pairs: 134
+  Top common sources: [('Our', 3), ('Which', 3), ('your', 4), ('which', 3), ('any', 4)]
+  Top common pairs: [('ly->CoC', 2), ('the->accompan', 2), ('these->tremend', 2)]
+
+Cluster 2 (3 heads):
+  Heads: layer_3_head_10, layer_4_head_1, layer_4_head_6
+  Total source tokens: 464
+  Common sources: 90
+  Common pairs: 35
+  Top common sources: [('although', 2), ('Since', 2), ('regardless', 3), ('Both', 2), ('whenever', 3)]
+  Top common pairs: [('),->Reviewer', 2), ('Only->utenberg', 2), ('No->utenberg', 2)]
+
+Cluster 3 (5 heads):
+  Heads: layer_1_head_4, layer_2_head_9, layer_2_head_10, layer_10_head_10, layer_1_head_1
+  Total source tokens: 607
+  Common sources: 161
+  Common pairs: 166
+  Top common sources: [('-', 3), ('/', 3), ('Of', 5), ('To', 4), ("'", 2)]
+  Top common pairs: [('official->uthor', 2), ('("->)",', 2), ('``(->)"', 2)]
+
+Cluster 4 (3 heads):
+  Heads: layer_4_head_6, layer_3_head_10, layer_5_head_3
+  Total source tokens: 455
+  Common sources: 94
+  Common pairs: 61
+  Top common sources: [('mittedly', 3), ('regardless', 3), ('While', 3), ('Unlike', 2), ('Hopefully', 3)]
+  Top common pairs: [('conducts->Goblin', 2), ('ilst->vernment', 2), ('),->Reviewer', 2)]
+
+Cluster 5 (4 heads):
+  Heads: layer_4_head_5, layer_2_head_3, layer_1_head_1, layer_3_head_2
+  Total source tokens: 574
+  Common sources: 120
+  Common pairs: 163
+  Top common sources: [('What', 4), ('one', 4), ('which', 4), ('each', 2), ('what', 4)]
+  Top common pairs: [('all->except', 3), ('<->】', 2), ('All->except', 2)]
+
+Cluster 6 (6 heads):
+  Heads: layer_1_head_4, layer_2_head_9, layer_2_head_10, layer_3_head_0, layer_2_head_0, layer_3_head_6
+  Total source tokens: 702
+  Common sources: 167
+  Common pairs: 164
+  Top common sources: [(',', 6), ('-', 5), ('.', 6), ('⏎', 6), (')', 4)]
+  Top common pairs: [('(\'->),"', 2), ('official->uthor', 2), ('("->),"', 2)]
+
+Cluster 7 (3 heads):
+  Heads: layer_8_head_0, layer_11_head_0, layer_4_head_5
+  Total source tokens: 489
+  Common sources: 62
+  Common pairs: 132
+  Top common sources: [('Which', 2), ('this', 3), ('which', 2), ('these', 3), ('any', 3)]
+  Top common pairs: [('ly->CoC', 2), ('the->accompan', 2), ('The->accompan', 2)]
+
+Cluster 8 (3 heads):
+  Heads: layer_8_head_0, layer_2_head_3, layer_4_head_5
+  Total source tokens: 482
+  Common sources: 70
+  Common pairs: 27
+  Top common sources: [('Which', 2), ('one', 3), ('Both', 3), ('which', 2), ('other', 3)]
+  Top common pairs: [('most->mathemat', 2), ('Possibly->CLASSIFIED', 2), ('Most->mathemat', 2)]
+
+Cluster 9 (2 heads):
+  Heads: layer_5_head_4, layer_3_head_8
+  Total source tokens: 335
+  Common sources: 58
+  Common pairs: 152
+  Top common sources: [('putting', 2), ('gives', 2), ('Both', 2), ('thinking', 2), ('telling', 2)]
+  Top common pairs: [('telling->asury', 2), ('tells->ographers', 2), ('urging->icans', 2)]
+
+Cluster 10 (3 heads):
+  Heads: layer_2_head_8, layer_4_head_0, layer_3_head_9
+  Total source tokens: 465
+  Common sources: 94
+  Common pairs: 196
+  Top common sources: [('placed', 3), ('putting', 3), ('Putting', 3), ('gives', 3), ('tell', 3)]
+  Top common pairs: [('ask->DERR', 2), ('asked->DERR', 2), ('bring->ullah', 2)]
+
+Cluster 11 (3 heads):
+  Heads: layer_2_head_2, layer_8_head_11, layer_1_head_0
+  Total source tokens: 433
+  Common sources: 76
+  Common pairs: 159
+  Top common sources: [('B', 3), ('C', 2), ('D', 3), ('E', 3), ('F', 3)]
+  Top common pairs: [('F->ruary', 2), ('H->inki', 2), ('K->Lumpur', 2)]
+
+Cluster 12 (2 heads):
+  Heads: layer_5_head_1, layer_1_head_10
+  Total source tokens: 339
+  Common sources: 49
+  Common pairs: 2
+  Top common sources: [('externalTo', 2), ('externalToEVA', 2), ('ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ', 2), ('Nitrome', 2), ('TheNitrome', 2)]
+  Top common pairs: [('")->EStream', 2), ('after->anka', 2)]
+
+Cluster 13 (3 heads):
+  Heads: layer_2_head_1, layer_8_head_2, layer_6_head_10
+  Total source tokens: 483
+  Common sources: 97
+  Common pairs: 192
+  Top common sources: [('didnt', 3), ('google', 3), ('doesnt', 3), ('alot', 3), ('!!', 3)]
+  Top common pairs: [('alot->alot', 3), ('isation->realise', 2), ('Wales->recognise', 2)]
+
+Cluster 14 (2 heads):
+  Heads: layer_0_head_8, layer_0_head_6
+  Total source tokens: 275
+  Common sources: 118
+  Common pairs: 0
+  Top common sources: [('llular', 2), ('assorted', 2), ('multiplayer', 2), ('ournament', 2), ('Additional', 2)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  'It' appears in clusters: [1]
+  '.,' appears in clusters: [0, 1, 3, 6]
+  'Our' appears in clusters: [0, 1, 7]
+  ''' appears in clusters: [0, 1, 3, 6]
+  '(' appears in clusters: [0, 1, 3, 6]
+  ')' appears in clusters: [0, 3, 6]
+  ',' appears in clusters: [0, 1, 6]
+  '-' appears in clusters: [0, 1, 3, 6]
+  '.' appears in clusters: [0, 1, 3, 6]
+  '/' appears in clusters: [0, 1, 3, 6]
+  'What' appears in clusters: [0, 3, 5, 8]
+  '(-' appears in clusters: [0, 3, 6]
+  '"/' appears in clusters: [0, 3, 6]
+  'During' appears in clusters: [0, 3]
+  '($' appears in clusters: [3, 6]
+  'which' appears in clusters: [0, 1, 3, 5, 6, 7, 8]
+  'With' appears in clusters: [0, 1, 3]
+  '('' appears in clusters: [0, 1, 3, 6]
+  '("' appears in clusters: [0, 1, 3, 6]
+  '):' appears in clusters: [0, 2, 3, 4, 6]
+  ',"' appears in clusters: [0, 1, 2, 3, 4, 5, 6]
+  'In' appears in clusters: [0, 1, 3, 6]
+  '']' appears in clusters: [0, 3, 6]
+  'While' appears in clusters: [0, 1, 2, 3, 4]
+  'S' appears in clusters: [11]
+  'Of' appears in clusters: [0, 1, 3, 6]
+  '"[' appears in clusters: [0, 3, 6]
+  'For' appears in clusters: [0, 1, 3]
+  'These' appears in clusters: [0, 1, 3, 5, 7, 8]
+  'of' appears in clusters: [0, 1, 3, 5, 6]
+  'also' appears in clusters: [0, 3, 4]
+  'what' appears in clusters: [0, 3, 5, 8]
+  'To' appears in clusters: [0, 1, 3, 6]
+  'the' appears in clusters: [0, 1, 3, 6, 7, 14]
+  'its' appears in clusters: [0, 1, 3, 5, 7, 8]
+  'Though' appears in clusters: [0, 1, 2, 3, 4]
+  'All' appears in clusters: [0, 5, 8]
+  'When' appears in clusters: [0, 1, 2, 3, 4, 5]
+  '[' appears in clusters: [3, 6]
+  '(@' appears in clusters: [0, 3, 6]
+  'As' appears in clusters: [0, 1, 2, 3, 4, 5, 11]
+  'This' appears in clusters: [0, 1, 3, 5, 7, 8, 14]
+  '' appears in clusters: [12]
+  '&' appears in clusters: [0, 3, 6]
+  '-(' appears in clusters: [0, 3, 6]
+  ').' appears in clusters: [6]
+  't' appears in clusters: [11]
+  'a' appears in clusters: [1]
+  '(<' appears in clusters: [0, 3, 6]
+  '')' appears in clusters: [0, 1, 3, 6]

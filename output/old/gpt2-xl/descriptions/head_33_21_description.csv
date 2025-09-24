@@ -1,0 +1,12 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are consistently specific terms, predominantly proper nouns, related to the domain of computing, software development, and online communities. This includes programming languages (e.g., 'java', 'Clojure', 'Haskell', 'Python', 'Lisp'), operating systems/tools (e.g., 'PowerShell', 'DirectX', 'Emacs', 'GNU', 'npm'), databases (e.g., 'MySQL'), and platforms (e.g., 'Microsoft', 'subreddit'). Many inputs appear in different casings.
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Self-Inclusion and Morphological/Case Variants:** The output list almost always includes the input string itself in various casings (lowercase, title case, uppercase) or morphological variations (e.g., 'subreddit' to 'subreddits', 'Python' to 'Py').
+2.  **Strong Domain-Specific Semantic Association:** The outputs consistently comprise other terms that are highly and directly related to the input's specific technological context. This includes:
+    *   **Related Technologies/Frameworks:** (e.g., 'npm' maps to 'js', 'jQuery', 'JavaScript'; 'Python' maps to 'Django'; 'MySQL' maps to 'PHP', 'SQL').
+    *   **Associated Companies/Products:** (e.g., 'Microsoft' maps to 'Cortana', 'PowerShell', 'Azure'; 'DirectX' maps to 'Microsoft').
+    *   **Tools/Concepts within a Language Ecosystem:** (e.g., 'Haskell' maps to 'GHC', 'cabal'; 'Clojure' and 'Lisp' map to each other and common Lisp syntax like '{:', 'nil', ';;').
+    *   **Related Projects/Communities:** (e.g., 'GNU' maps to 'Debian', 'FreeBSD'; 'Emacs' maps to 'GNU', 'Lisp').
+
+This pattern indicates a function that retrieves a highly specific lexical and semantic 'cluster' of terms from the software and computing domain for each given input.","The input strings are specific proper nouns and common terms primarily associated with the computing and software development domain, including programming languages, tools, platforms, and related entities.",The function maps each input string to a list of five other strings that are either direct morphological/case variations of the input or highly specific and closely semantically associated terms from the same technology or software development domain.

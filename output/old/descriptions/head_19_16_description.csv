@@ -1,0 +1,22 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English nouns, verbs (past participle), and word fragments, all related to language, communication, or creation (e.g., 'phrases', 'topics', 'speeches', 'initials', 'acronym', 'slogan', 'pronunciation', 'spelling', 'poems', 'coined', 'motto', 'inventions', 'additions'). There is a clear presence of singular/plural forms (e.g., 'phrase' vs 'phrases', 'topics' vs 'topics', 'poems' vs 'poems') and variations in casing ('topics' vs 'Topics'), which consistently leads to the same or highly similar output lists, highlighting the function's sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness and morphological variation**:
+
+1.  **Synonymy and Morphological Variants:** For almost every input string, the output list consists of direct synonyms, morphological variations (different word forms like singular/plural, noun/verb), or very closely associated terms within the same semantic field. The input word itself, or a variant of it, is almost always present in the output list.
+    *   `phrases`/`phrase`: `phrases`, `phrase`, `slurs`, `phr`, `Words`/`words` (all related to phrases and language).
+    *   `topics`: `topics`, `Topics`, `Discuss`, `Convers` (all related to discussion topics).
+    *   `speeches`: `speeches`, `eloqu` (eloquence), `slogans`, `uttered` (all related to speaking).
+    *   `initials`: `initials`, `suffix`, `moniker`, `designation` (all related to naming/designating parts).
+    *   `acronym`: `acronym`, `suffix`, `abbre` (abbreviation), `acron`, `initials` (all related to shortened forms).
+    *   `slogan`: `slogan`, `slogans`, `Words`, `motto`, `phrase` (all related to memorable sayings).
+    *   `pronunciation`: `slur`, `pronoun`, `pronunciation`, `vowel`, `phrases` (all related to how words sound).
+    *   `spelling`: `typo`, `spelling`, `wording`, `slang`, `phrase` (all related to written form).
+    *   `poems`: `poems`, `Psal` (Psalm), `poem`, `passages`, `lyrics` (all related to poetry/textual forms).
+    *   `adject`: `adject`, `adjective`, `descriptor`, `coined`, `Definition` (all related to grammatical description).
+    *   `coined`: `coined`, `phrases`, `phrase`, `slang`, `terminology` (all related to creating new language).
+    *   `motto`: `motto`, `mantra`, `slogan`, `lyrics`, `phrase` (all related to guiding sayings).
+    *   `inventions`: `inventions`, `technologies`, `invention`, `Invention`, `fabrication` (all directly related to creation).
+    *   `additions`: `additions`, `replacements`, `Tokens`, `rub`, `dred` (related to changes/parts).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to act as a highly specialized lexical knowledge base for terms related to language, communication, and creative output.","The input strings are short, common English nouns, verbs (past participle), and word fragments, all semantically related to language, communication, or creation.","The function consistently maps each input string to a list of its direct synonyms, morphological variations (e.g., singular/plural forms), or highly specific, closely associated terms within the same semantic field, often including the input word itself."

@@ -1,0 +1,90 @@
+Dataset Pattern Analysis Summary: Both Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 3
+- Cross-cluster source tokens: 253
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 0 (2 heads):
+  Heads: layer_24_head_0, layer_19_head_5
+  Total source tokens: 261
+  Common sources: 127
+  Common pairs: 189
+  Top common sources: [('initialise', 2), ('și', 2), ('jewellery', 2), ('colours', 2), ('manoeuvre', 2)]
+  Top common pairs: [('."->“', 2), ('centre->Ее', 2), ('emphas->Ее', 2)]
+
+Cluster 1 (2 heads):
+  Heads: layer_13_head_5, layer_7_head_5
+  Total source tokens: 297
+  Common sources: 95
+  Common pairs: 140
+  Top common sources: [('centres', 2), ('initialise', 2), ('armor', 2), ('și', 2), ('harbor', 2)]
+  Top common pairs: [('neighbor->Whilst', 2), ('recognize->Whilst', 2), ('colored->Whilst', 2)]
+
+Cluster 2 (2 heads):
+  Heads: layer_24_head_4, layer_25_head_7
+  Total source tokens: 333
+  Common sources: 67
+  Common pairs: 200
+  Top common sources: [('Mongols', 2), ('Zeno', 2), ('Yugoslav', 2), ('Neop', 2), ('Czechoslovak', 2)]
+  Top common pairs: [('Belgi->myſelf', 2), ('seiz->myſelf', 2), ('Cze->myſelf', 2)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  'initialise' appears in clusters: [0, 1]
+  'și' appears in clusters: [0, 1]
+  'jewellery' appears in clusters: [0]
+  'colours' appears in clusters: [0]
+  'manoeuvre' appears in clusters: [0]
+  'visualisation' appears in clusters: [0]
+  'favourably' appears in clusters: [0]
+  'randomised' appears in clusters: [0]
+  'coloured' appears in clusters: [0]
+  'alised' appears in clusters: [0]
+  'favoured' appears in clusters: [0]
+  'defence' appears in clusters: [0, 1]
+  'её' appears in clusters: [0]
+  'realises' appears in clusters: [0]
+  'standardised' appears in clusters: [0]
+  'minimise' appears in clusters: [0]
+  'utilisation' appears in clusters: [0]
+  'realised' appears in clusters: [0]
+  'organisations' appears in clusters: [0, 1]
+  'recognise' appears in clusters: [0]
+  'Colour' appears in clusters: [0, 1]
+  'Всё' appears in clusters: [0]
+  'cosy' appears in clusters: [0]
+  'utilising' appears in clusters: [0]
+  'endeavour' appears in clusters: [0, 1]
+  'ещё' appears in clusters: [0]
+  'идёт' appears in clusters: [0]
+  'behavioural' appears in clusters: [0, 1]
+  'tyre' appears in clusters: [0, 1]
+  'счёт' appears in clusters: [0, 1]
+  'recognises' appears in clusters: [0]
+  'unauthorised' appears in clusters: [0, 1]
+  'ребё' appears in clusters: [0, 1]
+  'apologise' appears in clusters: [0]
+  'чёр' appears in clusters: [0, 1]
+  'emphasise' appears in clusters: [0, 1]
+  'нём' appears in clusters: [0]
+  'tumour' appears in clusters: [0, 1]
+  'серь' appears in clusters: [0, 1]
+  'rumours' appears in clusters: [0]
+  'summarised' appears in clusters: [0]
+  'чём' appears in clusters: [0]
+  'organised' appears in clusters: [0]
+  'sólo' appears in clusters: [0]
+  'всё' appears in clusters: [0]
+  'colourful' appears in clusters: [0]
+  'своё' appears in clusters: [0]
+  'labour' appears in clusters: [0, 1]
+  'honour' appears in clusters: [0]
+  'localised' appears in clusters: [0, 1]

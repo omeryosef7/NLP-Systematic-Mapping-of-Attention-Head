@@ -1,0 +1,2 @@
+Reasoning,Input strings,Observed pattern
+"The input strings consist solely of the Unicode replacement character '�', sometimes with leading spaces. The output strings are also exclusively this same character, often repeated or with leading spaces. This indicates a direct self-mapping.","The input strings are exclusively the Unicode replacement character '�', sometimes with leading spaces.","The function maps the Unicode replacement character '�' to a list of itself, often including variations with leading spaces."

@@ -1,0 +1,8 @@
+{
+  "arbitrary_token_association": {
+    "Reasoning": "Input tokens, regardless of their intrinsic meaning or grammatical type (e.g., word fragments, full words, special symbols, numbers), consistently map to a limited set of non-standard, often fragmented, or technical/symbolic output strings. This suggests a pattern of arbitrary or system-defined assignments rather than a clear semantic or linguistic transformation.",
+    "Input strings": "The inputs represent a diverse range, including short word fragments, common adverbs, nouns, verbs, and a special end-of-text marker.",
+    "Observed pattern": "The outputs are drawn from a constrained pool of unusual, often fragmented English terms, camelCase identifiers, numeric strings, or non-Latin characters, appearing as arbitrary predefined values.",
+    "example": "<|endoftext|> -> �士"
+  }
+}

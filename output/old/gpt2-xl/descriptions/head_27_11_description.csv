@@ -1,0 +1,20 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of common English prepositions, with many duplicates or variations in capitalization. Analyzing the mappings reveals two very strong and consistent patterns:
+
+1.  **Self-Reference and Case/Form Variants (Dominant Pattern)**: For almost every input preposition, the five output strings are overwhelmingly the input word itself, its morphological variants, and different casing variations. This is the most consistent pattern across the dataset. Examples:
+    *   'into' -> 'into, INTO, Into, onto' (including a very close synonym 'onto').
+    *   'about' -> 'about, About, ABOUT'.
+    *   'from' -> 'from, From, FROM'.
+    *   'on' -> 'on, On, ON'.
+    *   'with' -> 'with, With, WITH'.
+    *   'onto' -> 'onto, into' (again, includes a close synonym/related preposition).
+    *   'at' -> 'at, At, atu'.
+    *   'by' -> 'by, By, BY'.
+    *   'in' -> 'in, In, IN'.
+    *   'towards' -> 'toward, Towards, against, Tow' (includes synonym and antonym).
+
+2.  **Antonym Inclusion (Clear Pattern)**: Specifically for 'after', the output list includes 'before' and 'BEFORE', clearly demonstrating an antonymic relationship. 'towards' also includes 'against'. This adds a semantic layer beyond mere textual variation.
+
+3.  **Consistency Across Duplicates**: For inputs that are identical or differ only by casing (e.g., 'on' vs 'On', 'from' vs 'From', 'with' vs 'with', 'into' vs 'into'), the outputs are highly consistent, often sharing most or all elements, indicating case-insensitivity or normalization for these prepositions.
+
+4.  **Limited Output Vocabulary**: The set of output strings is extremely constrained, largely consisting only of the input words themselves, their direct, common variants, and immediate antonyms/synonyms.","The input strings are a highly cohesive list of common English prepositions, with many duplicates and variations in capitalization.","The function consistently maps each input preposition to a list of five textual and casing variants of the input word itself, along with direct synonyms or antonyms (e.g., 'after' maps to 'before'), demonstrating a highly precise self-referential and semantic generation."

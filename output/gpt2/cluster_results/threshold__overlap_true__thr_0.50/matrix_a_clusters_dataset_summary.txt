@@ -1,0 +1,97 @@
+Dataset Pattern Analysis Summary: Matrix A Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 4
+- Cross-cluster source tokens: 365
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 0 (3 heads):
+  Heads: layer_10_head_10, layer_11_head_0, layer_1_head_1
+  Total source tokens: 389
+  Common sources: 104
+  Common pairs: 2
+  Top common sources: [('Which', 3), (')', 3), ('Our', 2), ('-', 2), ('/', 2)]
+  Top common pairs: [('From->Ph', 2), ('"->Bundy', 2)]
+
+Cluster 1 (2 heads):
+  Heads: layer_2_head_0, layer_3_head_6
+  Total source tokens: 296
+  Common sources: 102
+  Common pairs: 196
+  Top common sources: [('"', 2), ('.",', 2), ('.,', 2), (')",', 2), (')', 2)]
+  Top common pairs: [("':->etheless", 2), ('};->etheless', 2), ('!,->etheless', 2)]
+
+Cluster 2 (2 heads):
+  Heads: layer_2_head_2, layer_1_head_0
+  Total source tokens: 289
+  Common sources: 68
+  Common pairs: 159
+  Top common sources: [('St', 2), ('Th', 2), ('cl', 2), ('B', 2), ('C', 2)]
+  Top common pairs: [('F->ruary', 2), ('H->inki', 2), ('K->Lumpur', 2)]
+
+Cluster 3 (2 heads):
+  Heads: layer_0_head_8, layer_0_head_6
+  Total source tokens: 275
+  Common sources: 118
+  Common pairs: 0
+  Top common sources: [('llular', 2), ('assorted', 2), ('multiplayer', 2), ('ournament', 2), ('Additional', 2)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  'although' appears in clusters: [0]
+  '"' appears in clusters: [0]
+  '.,' appears in clusters: [0, 1]
+  'Which' appears in clusters: [0]
+  ''' appears in clusters: [0]
+  ')' appears in clusters: [0, 1]
+  'Our' appears in clusters: [0]
+  ',' appears in clusters: [0]
+  '-' appears in clusters: [0, 1]
+  '.' appears in clusters: [0, 1]
+  '/' appears in clusters: [0]
+  'On' appears in clusters: [0]
+  'your' appears in clusters: [0]
+  ':' appears in clusters: [0, 1]
+  ';' appears in clusters: [0, 1]
+  'which' appears in clusters: [0]
+  'With' appears in clusters: [0]
+  'had' appears in clusters: [0]
+  ',"' appears in clusters: [0, 1]
+  'In' appears in clusters: [0]
+  'While' appears in clusters: [0]
+  'As' appears in clusters: [2]
+  '_' appears in clusters: [0]
+  'Of' appears in clusters: [0]
+  'any' appears in clusters: [0]
+  'For' appears in clusters: [0]
+  'At' appears in clusters: [0, 2]
+  'if' appears in clusters: [0]
+  'These' appears in clusters: [0]
+  'when' appears in clusters: [0]
+  'than' appears in clusters: [0]
+  'thats' appears in clusters: [0]
+  'When' appears in clusters: [0]
+  'what' appears in clusters: [0]
+  'To' appears in clusters: [0]
+  'into' appears in clusters: [0]
+  'the' appears in clusters: [0, 3]
+  'its' appears in clusters: [0]
+  'our' appears in clusters: [0]
+  'having' appears in clusters: [0]
+  '',' appears in clusters: [0, 1]
+  'This' appears in clusters: [0, 3]
+  'By' appears in clusters: [0]
+  'after' appears in clusters: [0]
+  'Their' appears in clusters: [0, 3]
+  '("' appears in clusters: [0]
+  'whether' appears in clusters: [0]
+  'From' appears in clusters: [0]
+  '<' appears in clusters: [0]
+  'a' appears in clusters: [0]

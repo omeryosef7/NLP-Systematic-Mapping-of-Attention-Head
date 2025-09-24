@@ -1,0 +1,12 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are primarily interrogative or relative adverbs/pronouns (e.g., 'where', 'wherever', 'how', 'who', 'why' implied by 'reasons'), and nouns directly related to place or cause (e.g., 'location', 'reasons'). Many inputs are repetitions of the same word with varying capitalization or slight semantic variations.
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Core Interrogative/Relative Word Mapping:** Each input string maps almost exclusively to one of the core interrogative/relative words ('where', 'how', 'why', 'who') that semantically corresponds to the input's meaning.
+    *   All inputs related to *place* ('where', 'wherever', 'somewhere', 'anywhere', 'location', 'locations') consistently map to the word 'where' in various casings.
+    *   The input 'how' maps to itself in various casings.
+    *   The input 'reasons' maps to the word 'why' in various casings, which is the interrogative adverb for reason.
+    *   The input 'who' maps to itself and its objective form 'whom' in various casings.
+2.  **Orthographic (Casing) Variants:** The output lists primarily consist of the target word ('where', 'how', 'why', 'who') presented in various casing formats (lowercase, title case, uppercase), reinforcing the focus on orthographic variations of the core semantic equivalent.
+
+This pattern clearly indicates a function that normalizes or groups words related to specific types of questions or relationships (place, manner, reason, person) to their fundamental interrogative/relative form.","The input strings are common English interrogative/relative adverbs or pronouns, or nouns related to place or cause, often with varying capitalization.","The function maps each input string to a list of five other strings that are primarily orthographic (casing) variations of its core corresponding interrogative/relative adverb or pronoun (e.g., all place-related inputs map to 'where')."

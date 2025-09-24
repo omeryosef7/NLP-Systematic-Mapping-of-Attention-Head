@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings consist primarily of common English function words (prepositions, auxiliary verbs, adverbs, articles), along with one punctuation mark (a colon). A notable textual pattern is the variation in casing (e.g., 'To' vs 'to', 'For' vs 'for') and the presence or absence of leading spaces (e.g., ' To' vs 'To', ' for' vs 'for'), which often results in slightly different sets of associated words.
+
+Analyzing the mappings reveals a consistent pattern of **grammatical and collocational completion**.
+
+For most input strings, the associated five strings are words or sub-words that frequently and grammatically follow the input string in common English phrases or sentences:
+*   **Prepositions (or, To, for, On):** The outputs are nouns or adverbs that commonly follow these prepositions (e.g., 'or thereof', 'To purposes', 'For sake', 'On occasions').
+*   **Auxiliary Verbs (can, is, might):** The outputs are verbs, adverbs, or adjectives that typically follow these auxiliary verbs (e.g., 'can vex', 'is alright', 'might someday').
+*   **Articles (a):** The outputs are nouns or fragments that can be preceded by 'a' (e.g., 'a Disaster', 'a computer').
+*   **Adverbs (even, only):** The outputs are words that commonly follow these adverbs (e.g., 'even occasional', 'only anymore').
+
+**Special Cases:**
+*   **':' (Colon):** The outputs ('IO', 'Hacker', 'Pione', 'HIT', 'puter') appear to be terms commonly listed or explained after a colon, often in a technical context.
+*   **Duplicates with different casing/spacing:** 'To' vs ' To' vs 'to', 'For' vs ' For' vs 'for'. While the specific lists differ slightly, the *type* of association (words that follow the input) remains the same, indicating sensitivity to the exact input string.
+*   **Outliers/Potential Noise:** Some entries like 'ryce', 'Tenn', 'nam', `:(`, `�` (unicode replacement character), 'ratom' are less immediately obvious as common completions or may suggest specific names/brand fragments or data corruption.","The input strings are short, consisting mainly of common English function words, with variations in casing and leading spaces, and one punctuation mark.","The function generates a list of words or sub-words that typically follow the input string in common grammatical constructions or established collocations, demonstrating sensitivity to the exact casing and leading spaces of the input."

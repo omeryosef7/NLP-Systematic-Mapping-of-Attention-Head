@@ -1,0 +1,14 @@
+{
+  "word_form_and_casing_variations": {
+    "Reasoning": "Many inputs map to outputs that are morphological variations (e.g., singular/plural, different verb tenses or parts of speech) or different capitalizations of the input word itself. This represents a direct linguistic transformation of the lexical item.",
+    "Input strings": "English verbs, nouns, or adjectives indicating actions, states, or concepts.",
+    "Observed pattern": "Outputs are grammatical inflections (e.g., plurals, verb conjugations, adverbial forms) or variations in capitalization of the input word.",
+    "example": "recover -> recovery"
+  },
+  "semantic_relations_and_antonyms": {
+    "Reasoning": "Several inputs map to outputs that are distinct words with clear semantic relationships, such as synonyms or antonyms, or closely related conceptual terms. This pattern focuses on mapping based on meaning rather than just form.",
+    "Input strings": "English verbs, nouns, or adjectives indicating actions, states, or concepts.",
+    "Observed pattern": "Outputs include words that are synonyms, direct antonyms, or other conceptually related terms to the input word.",
+    "example": "fooled -> deceived"
+  }
+}

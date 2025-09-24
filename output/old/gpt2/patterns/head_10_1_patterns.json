@@ -1,0 +1,14 @@
+{
+  "word_form_variations": {
+    "Reasoning": "Many inputs map to outputs that are simply different grammatical forms (e.g., plural, comparative) or different capitalizations of the input word itself, indicating a transformation based on the word's own morphology or presentation.",
+    "Input strings": "Nouns, adjectives, or adverbs referring to qualities, objects, or actions.",
+    "Observed pattern": "Outputs consistently include the input word in different capitalizations or basic morphological variations like plural or comparative forms.",
+    "example": "switch -> switches"
+  },
+  "semantic_relations": {
+    "Reasoning": "Several inputs map to words that are semantically related, such as antonyms, synonyms, or other members of the same conceptual category, indicating a mapping based on meaning.",
+    "Input strings": "Adjectives, adverbs, or nouns describing qualities, directions, or categories.",
+    "Observed pattern": "Outputs include terms that are antonyms, synonyms, or other elements belonging to the same semantic group as the input word.",
+    "example": "orange -> yellow"
+  }
+}

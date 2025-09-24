@@ -1,0 +1,11 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of proper nouns (countries, cities, nationalities, regions) related to geography, along with common nouns like 'countries', 'regions', 'province'. There are numerous instances of capitalization variations and duplicates.
+
+Analyzing the mappings reveals a single, extremely strong, and pervasive pattern:
+
+1.  **Geographical/Location Inputs to Location Adverbs (Dominant Pattern)**: For every single input string, the five output strings are consistently and almost exclusively the adverbs 'here' and 'there' (in various casings), along with 'therein'. This is the overwhelming and defining pattern across the entire dataset.
+    *   **High Reuse of Core Terms**: The terms 'here', 'HERE', 'Here', 'there', 'therein' are the *only* output tokens used (except for a very minor case for 'Belgium' adding 'there').
+    *   **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'Japan' vs 'Japan', 'Germany' vs 'Germany', 'Italy' vs 'Italy') map to highly consistent or identical sets of outputs, reinforcing a normalization or consistent lookup based on the country/region/nationality lemma.
+    *   **Irrespective of Specificity**: Whether the input is a large country ('France'), a specific nationality ('Japanese'), or a general term ('regions', 'province', 'Countries'), the output remains the same set of location adverbs.
+
+In essence, the function consistently maps any geographical or location-related input to a very limited set of adverbs denoting location, effectively reducing all specific places to general spatial references.","The input strings are a highly cohesive list of proper nouns (countries, cities, nationalities, regions) and common nouns (geographic terms), with numerous variations in capitalization and duplicates.","The function consistently maps every input string, which relates to a geographical location or its inhabitants, to a very limited set of five adverbs of place, primarily 'here' and 'there' (in various casings), demonstrating a highly generalized spatial reference."

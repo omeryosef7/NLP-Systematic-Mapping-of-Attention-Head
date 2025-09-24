@@ -1,0 +1,16 @@
+Token,Mapping_1,Mapping_2,Mapping_3,Mapping_4,Mapping_5
+' :',' :','!:',"""':""","'"":'",'?:'
+' =>','!:',' :',"""':""",'?:',"'"":'"
+"'>,'",':','!:',"':""'",'?:',"""':"""
+'】','!:',':','*:','?:',':-'
+' collected',' collect',' Collect','collect',' collecting',' collected'
+' captures',' capture',' Capture',' capturing',' captures','capt'
+' captured',' capture',' captured',' Capture',' capturing','capt'
+' capturing',' capture',' capturing',' Capture','capt',' captures'
+' capture',' capture',' Capture',' capturing','capt',' captures'
+'Collect',' collect',' Collect','collect','Collect',' collecting'
+'collect',' collect',' Collect','collect','Collect',' collecting'
+' collecting',' collect',' Collect','collect',' collecting','Collect'
+'>',':','!:','?:',"':""'",""":'"""
+' collect',' collect',' Collect','collect','Collect',' collecting'
+'.:','!:','?:',"""':""","'"":'",'*:'

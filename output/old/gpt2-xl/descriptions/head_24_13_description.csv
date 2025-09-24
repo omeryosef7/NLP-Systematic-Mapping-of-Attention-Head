@@ -1,0 +1,10 @@
+Reasoning,Input strings,Observed pattern
+"The input strings consist primarily of English adjectives and adverbs that describe negative qualities or states ('horrible', 'harshly', 'nasty', 'ugly', 'enraged', 'severe', 'unpleasant', 'horrific', 'hateful', 'insulting', 'annoying', 'worsened'), with two notable exceptions expressing positive or neutral concepts ('effortlessly', 'relaxation').
+
+Analyzing the mappings reveals a very strong and consistent pattern based on the semantic valence of the input:
+
+1.  **Negative Inputs**: For inputs describing negative qualities (the vast majority), the output lists overwhelmingly include 'Worse' or 'Worst' as a recurring token. The other four output strings are consistently synonyms, intensifiers, or related terms indicating degradation, toxicity, or general unpleasantness (e.g., 'disastrous', 'toxic', 'vile', 'disgusting', 'ruining', 'inadequate', 'hideous'). Many outputs are morphological variants or fragments of related negative words.
+
+2.  **Positive/Neutral Inputs**: For the two inputs with positive or neutral valence ('effortlessly', 'relaxation'), the mappings entirely avoid the 'Worse'/'Worst' pattern and instead provide synonyms or terms consistently indicating ease, pleasantness, or good quality (e.g., 'seamlessly', 'perfectly', 'wonderfully' for 'effortlessly'; 'manageable', 'relaxed', 'Friendly', 'gently' for 'relaxation').
+
+3.  **Self-Reference/Morphological Variants**: Many input words (or their morphological variants) appear in their respective output lists, reinforcing the direct semantic connection.","The input strings are a list of English adjectives and adverbs, predominantly describing negative qualities or states, with two exceptions describing positive or neutral attributes.","The function maps inputs based on their semantic valence: negative quality words consistently map to lists containing 'Worse' or 'Worst' along with other negative synonyms, while positive or neutral quality words map to their positive or neutral synonyms, distinctly avoiding negative terms."

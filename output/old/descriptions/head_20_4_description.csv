@@ -1,0 +1,21 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English nouns, some singular and some plural, predominantly related to people, legal/political concepts, or abstract categories (e.g., 'replacements', 'spokeswoman', 'successor', 'parents', 'legisl', 'candidates', 'laws', 'judges', 'amendments', 'Trump', 'Obama', 'conglomerate', 'reinforcements'). A key textual observation is the frequent presence of inputs that are identical except for singular/plural forms (e.g., 'successor' vs 'successors', 'laws' vs 'laws', 'amendments' vs 'amendments') or casing (e.g., 'Trump' vs 'Trump'), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness and morphological variation**, often within specific domains:
+
+1.  **Morphological and Domain-Specific Variants:** For almost every input string, the output list consists of direct synonyms, morphological variations (e.g., singular/plural forms, different casings), or very closely associated terms within the same semantic or domain-specific field. The input word itself, or a variant of it, is almost always present in the output list.
+    *   `replacements`/`replace`/`replacing`: `replaces`, `replacing`, `replace`, `replacements`, `substitute` (all related to replacement).
+    *   `spokeswoman`: `spokesperson`, `spokeswoman`, `messaging`, `Giuliani` (related to communication and a specific political figure).
+    *   `successor`/`successors`: `inher` (inherit), `inherit`, `successor`, `succeeding`, `replacing` (all related to succession).
+    *   `parents`: `Daughter`, `sons`, `Sr` (all family terms).
+    *   `legisl`: `repealed`, `legisl`, `Legislation`, `regulating`, `appropriations` (all directly related to lawmaking).
+    *   `candidates`: `candidacy`, `candidate`, `Vote`, `Candidate` (all directly related to elections).
+    *   `Trump`/`Obama`: `nominating`, `Presidency`, `landslide`, `DonaldTrump`, `Nieto`, `Administration`, `mandate`, `administrations`, `parity` (all related to political figures and their roles/terms).
+    *   `laws`: `repealed`, `enforcement`, `prohibiting`, `regulating` (all related to law enforcement/effect).
+    *   `judges`: `rulings`, `judges`, `rul`, `presiding`, `verdict` (all directly related to judicial roles/actions).
+    *   `conglomerate`: `shareholders`, `financing`, `Holdings`, `leases`, `subsidiaries` (all related to business/finance).
+    *   `amendments`: `amendments`, `amendment`, `electors`, `voting` (all related to legal/political changes).
+
+2.  **Specific Outlier:** `horses` maps to `hiber`, `wx`, `trainer`, `Nim`, `Dolphin`. While 'trainer' is related, the others (`hiber`, `wx`, `Nim`, `Dolphin`) are less clearly connected, possibly obscure terms or names.
+
+This is an exceptionally clear and consistently applied pattern across the majority of inputs. The function appears to serve as a highly specialized lexical knowledge base, providing terms strongly associated with the political, legal, family, or business domains implied by the input noun.","The input strings are short, common English nouns (singular and plural), predominantly related to people, legal/political concepts, or abstract categories, with variations in casing.","The function consistently maps each input noun to a list of its direct morphological variants (e.g., singular/plural), synonyms, or highly specific, closely associated terms within the same domain (e.g., legal, political, family, business), often including the input word itself."

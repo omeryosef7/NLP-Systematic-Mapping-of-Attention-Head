@@ -1,0 +1,129 @@
+Dataset Pattern Analysis Summary: Matrix A Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 8
+- Cross-cluster source tokens: 928
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 6 (2 heads):
+  Heads: layer_0_head_8, layer_0_head_6
+  Total source tokens: 275
+  Common sources: 118
+  Common pairs: 0
+  Top common sources: [('llular', 2), ('assorted', 2), ('multiplayer', 2), ('ournament', 2), ('Additional', 2)]
+
+Cluster 12 (3 heads):
+  Heads: layer_2_head_2, layer_8_head_11, layer_1_head_0
+  Total source tokens: 433
+  Common sources: 76
+  Common pairs: 159
+  Top common sources: [('B', 3), ('C', 2), ('D', 3), ('E', 3), ('F', 3)]
+  Top common pairs: [('F->ruary', 2), ('H->inki', 2), ('K->Lumpur', 2)]
+
+Cluster 13 (13 heads):
+  Heads: layer_8_head_0, layer_2_head_9, layer_10_head_10, layer_2_head_10, layer_11_head_0, layer_3_head_0, layer_3_head_2, layer_3_head_6, layer_1_head_1, layer_1_head_4, layer_4_head_5, layer_2_head_0, layer_2_head_3
+  Total source tokens: 1345
+  Common sources: 156
+  Common pairs: 193
+  Top common sources: [('and', 11), (',', 4), ('-', 8), ('/', 5), (':', 10)]
+  Top common pairs: [("'->theless", 3), ('those->theless', 2), ('リ->)].', 2)]
+
+Cluster 22 (2 heads):
+  Heads: layer_5_head_1, layer_1_head_10
+  Total source tokens: 339
+  Common sources: 49
+  Common pairs: 2
+  Top common sources: [('externalTo', 2), ('externalToEVA', 2), ('ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ', 2), ('Nitrome', 2), ('TheNitrome', 2)]
+  Top common pairs: [('")->EStream', 2), ('after->anka', 2)]
+
+Cluster 25 (3 heads):
+  Heads: layer_2_head_1, layer_8_head_2, layer_6_head_10
+  Total source tokens: 483
+  Common sources: 97
+  Common pairs: 192
+  Top common sources: [('didnt', 3), ('google', 3), ('doesnt', 3), ('alot', 3), ('!!', 3)]
+  Top common pairs: [('alot->alot', 3), ('isation->realise', 2), ('Wales->recognise', 2)]
+
+Cluster 32 (3 heads):
+  Heads: layer_2_head_8, layer_4_head_0, layer_3_head_9
+  Total source tokens: 465
+  Common sources: 94
+  Common pairs: 196
+  Top common sources: [('placed', 3), ('putting', 3), ('Putting', 3), ('gives', 3), ('tell', 3)]
+  Top common pairs: [('ask->DERR', 2), ('asked->DERR', 2), ('bring->ullah', 2)]
+
+Cluster 44 (2 heads):
+  Heads: layer_5_head_4, layer_3_head_8
+  Total source tokens: 335
+  Common sources: 58
+  Common pairs: 152
+  Top common sources: [('putting', 2), ('gives', 2), ('Both', 2), ('thinking', 2), ('telling', 2)]
+  Top common pairs: [('telling->asury', 2), ('tells->ographers', 2), ('urging->icans', 2)]
+
+Cluster 46 (4 heads):
+  Heads: layer_4_head_6, layer_4_head_1, layer_3_head_10, layer_5_head_3
+  Total source tokens: 587
+  Common sources: 128
+  Common pairs: 69
+  Top common sources: [('regardless', 4), ('Certainly', 4), ('As', 3), ('even', 3), ('While', 3)]
+  Top common pairs: [('conducts->Goblin', 2), ('ilst->vernment', 2), ('),->Reviewer', 2)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  'llular' appears in clusters: [6]
+  'assorted' appears in clusters: [6]
+  'multiplayer' appears in clusters: [6]
+  'ournament' appears in clusters: [6]
+  'Additional' appears in clusters: [6]
+  'progressively' appears in clusters: [6]
+  'Produ' appears in clusters: [6]
+  'terrorist' appears in clusters: [6]
+  'combat' appears in clusters: [6]
+  'mysteriously' appears in clusters: [6]
+  'intrinsically' appears in clusters: [6]
+  'magically' appears in clusters: [6]
+  'advanced' appears in clusters: [6]
+  'ournaments' appears in clusters: [6]
+  'evolves' appears in clusters: [6]
+  'inadvertently' appears in clusters: [6]
+  ']' appears in clusters: [6, 13]
+  'gameplay' appears in clusters: [6]
+  'evolving' appears in clusters: [6]
+  'creatively' appears in clusters: [6]
+  'supplemental' appears in clusters: [6]
+  'Technical' appears in clusters: [6]
+  'cellaneous' appears in clusters: [6]
+  'Various' appears in clusters: [6]
+  'asonable' appears in clusters: [6]
+  'Compar' appears in clusters: [6]
+  'Collider' appears in clusters: [6]
+  '<|endoftext|>' appears in clusters: [6]
+  'civilizations' appears in clusters: [6]
+  'constants' appears in clusters: [6]
+  'debugging' appears in clusters: [6]
+  'coded' appears in clusters: [6]
+  'oscopic' appears in clusters: [6]
+  'progressed' appears in clusters: [6]
+  'ridiculously' appears in clusters: [6]
+  'completely' appears in clusters: [6]
+  'dynamically' appears in clusters: [6]
+  'itially' appears in clusters: [6]
+  'EngineDebug' appears in clusters: [6]
+  'RGB' appears in clusters: [6]
+  'ically' appears in clusters: [6]
+  'Advanced' appears in clusters: [6]
+  'specific' appears in clusters: [6]
+  'original' appears in clusters: [6]
+  'universal' appears in clusters: [6]
+  'player' appears in clusters: [6]
+  'additional' appears in clusters: [6, 13]
+  'basic' appears in clusters: [6]
+  'manually' appears in clusters: [6]
+  'mysterious' appears in clusters: [6]

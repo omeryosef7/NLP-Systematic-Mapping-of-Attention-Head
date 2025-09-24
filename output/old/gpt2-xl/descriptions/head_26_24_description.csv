@@ -1,0 +1,24 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mix of common English adverbs (e.g., 'still', 'sometimes', 'relatively', 'probably'), nouns (e.g., 'Petition', 'Candidate', 'Instructor', 'Potato', 'Costume', 'Chair', 'lobbyist', 'proponents'), and proper nouns/abbreviations (e.g., 'CNBC'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'still' vs 'still', 'Probably' vs 'probably', 'Sometimes' vs 'sometimes') or are closely related forms, which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals some general patterns:
+
+1.  **Adverbs of Frequency/Likelihood to Related Adverbs:** Inputs related to frequency or likelihood (e.g., 'still', 'sometimes', 'relatively', 'Probably', 'probably') tend to map to synonyms or other adverbs of degree/frequency.
+    *   `still`/`still`: `residual`, `remnants`, `Reboot`, `Reconstruction`, `antiquity`, `Catalyst`, `Shock`, `fresh` (all related to persistence or change).
+    *   `sometimes`: `sometimes`, `sometimes`, `Sometimes`, `Sometimes`, `incorrectly` (direct variations/semantic link).
+    *   `relatively`: `generally`, `Generally`, `Typically`, `relatively`, `most`.
+    *   `Probably`/`probably`: `somew` (somewhat), `anyway`, `anyways`, `somewhere`, `pretty` (all related to likelihood or vagueness).
+
+2.  **Media/Finance/Political Terms to Related Entities:**
+    *   `Petition`/`CNBC`: `ESPN`, `CNBC`, `subsidiaries`, `euphem` (media/finance related).
+    *   `Candidate`: `glas`, `anmar`, `gest`, `ymes`, `Alger` (fragments/names).
+    *   `lobbyist`: `vigilante`, `Vulkan` (game engine), `Uncharted` (game), `Saga`, `Veh` (gaming/media related).
+
+3.  **Specific Nouns to Domain-Specific/Obscure Terms:** Many inputs map to terms that seem arbitrary or from a very specific, unintuitive domain.
+    *   `Instructor`: `Celebrity`, `Reign`, `Carnival`, `Dion`, `Toys` (mix of entertainment/titles).
+    *   `Potato`: `Aerospace`, `malink`, `autos`, `aerospace`, `Saud` (highly disparate).
+    *   `Costume`: `avin`, `Rowe`, `mine`, `Dow`, `�` (obscure fragments/names).
+    *   `Chair`: `gur`, `lyrics`, `izo`, `yrics`, `venge` (less clear).
+    *   `proponents`: `Flavoring`, `Yorkshire`, `relapse`, `Winchester`, `bourne` (disparate).
+
+While some patterns are discernible (especially for the adverbs of frequency), a significant portion of the mappings remain unclear, consisting of fragments or seemingly unrelated words. The function's logic is not consistently semantic across all input types.","The input strings are short, comprising common English adverbs, nouns, and proper nouns/abbreviations, with variations in casing.","The function primarily maps adverbs of frequency or likelihood to other related adverbs, and maps specific proper nouns/categories to related media/finance/gaming terms; however, a significant portion of other mappings remain unclear or arbitrary."

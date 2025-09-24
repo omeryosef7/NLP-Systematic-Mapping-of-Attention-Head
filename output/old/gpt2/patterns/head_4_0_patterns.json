@@ -1,0 +1,14 @@
+{
+  "verb_to_semantic_completion": {
+    "Reasoning": "This mapping consistently associates English verbs (in various forms) with outputs that are direct objects, adverbs of manner, or common particles that form phrasal verbs, all of which semantically and grammatically complete the action implied by the input verb.",
+    "Input strings": "These inputs are English verbs in their base form, gerund form, past participle, or third-person singular present tense.",
+    "Observed pattern": "The outputs are consistently nouns (direct objects or associated tasks), adverbs of manner, or particles that form common phrasal verbs, all of which naturally complete the verb's action.",
+    "example": "removing -> stains"
+  },
+  "verb_to_arbitrary_identifier_or_fragment": {
+    "Reasoning": "This mapping consistently associates English verbs with outputs that are technical identifiers, fragmented words, non-Latin characters, or commercial tags, which do not form a natural semantic or grammatical completion of the verb in standard English.",
+    "Input strings": "These inputs are English verbs in their base form, gerund form, past participle, or third-person singular present tense.",
+    "Observed pattern": "The outputs are consistently arbitrary strings, including technical or system-specific identifiers, truncated English words, non-Latin characters, or commercial/brand tags, rather than semantically related completions.",
+    "example": "gave -> SPONSORED"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "word_form_variations": {
+    "Reasoning": "This mapping consistently provides different morphological forms (singular/plural) and capitalization variations of the input word itself, sometimes including very direct synonyms.",
+    "Input strings": "These inputs are common English nouns or gerunds, referring to objects, places, or processes.",
+    "Observed pattern": "The outputs are primarily alternative spellings, capitalizations, or singular/plural forms of the input word, often with closely related synonyms.",
+    "example": "ship -> ships"
+  },
+  "related_concept_association": {
+    "Reasoning": "This mapping extends beyond simple word forms to include distinct but strongly semantically related entities, professions, locations, or broader categories, indicating a conceptual grouping within a specific domain.",
+    "Input strings": "These inputs are common English nouns, often representing a specific activity, entity, or profession.",
+    "Observed pattern": "The outputs include other distinct nouns or adjectives that belong to the same semantic field, category, or context as the input.",
+    "example": "tennis -> Sports"
+  }
+}

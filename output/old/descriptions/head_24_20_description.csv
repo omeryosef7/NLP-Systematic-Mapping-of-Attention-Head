@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English function words (conjunctions, prepositions, articles, pronouns, adverbs). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'That' vs 'That', 'that' vs 'that' - this is a duplicate in the input list, suggesting identical mapping) or the presence/absence of leading spaces, which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals a largely **unclear pattern** for most inputs. The output strings are a very diverse mix of:
+
+*   **Fragments and Random Words:** The most prominent feature is the overwhelming recurrence of specific, short, often fragmented words that do not intuitively relate to the input function words. Key recurring terms include `ioned`, `ishly`, `mic`, `bub`, `nels`, `tera`, `pie`, `witch`, `eline`, `mber`, `uga`, `roy`, `gdala`, `insk`.
+    *   `and`, `with`, `of`, `a`, `to`, `as`, `or`, `in`, `for`: All heavily feature `ioned`, `ishly`, `mic`, `bub`, `nels`, `tera`, `roy`, `gdala`, `insk`.
+    *   There's no clear semantic or grammatical reason why these specific fragments are associated with these function words (e.g., 'of' mapping to 'ioned', 'Photoshop', 'nels').
+
+*   **Specific Software/Tech Terms (Sparse):** `Photoshop` appears for `and`, `of`, `for`. `tml` (HTML) appears for `and`, `that`.
+
+*   **Lack of Semantic Coherence:** Despite the inputs being common English words, the outputs often seem arbitrary, without clear synonyms, antonyms, or common collocations.
+
+*   **Sensitivity to Casing/Implicit Duplicates:** The explicit distinction in outputs for 'That' vs 'that' (even if only one 'that' is provided in input) highlights the function's exact string matching. `That` (capitalized) has `witch,pie,eline,mber,semble`, while `that` (lowercase) has `pie,witch,tml,creen,KS`.
+
+In conclusion, while the function is deterministic and sensitive to input form, the most prominent pattern is the consistent mapping of diverse common English function words to a small, specific, and seemingly arbitrary lexicon of fragmented or unrelated terms, rather than semantically meaningful associations.","The input strings are short, comprising common English function words (conjunctions, prepositions, articles, pronouns, adverbs), with variations in casing.",Unclear

@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English adverbs (e.g., 'pretty', 'basically', 'apparently', 'supposedly', 'obviously', 'really', 'presumably', 'ridiculously', 'somehow', 'oddly', 'thankfully', 'insanely', 'kinda') and one adjective ('crappy'). These words primarily express degree, certainty, or manner, and many have informal or evaluative connotations. There is one instance of casing variation ('apparently' vs 'Apparently').
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **mapping to informal, often vulgar, or controversial terms, interspersed with a few technical/generic words**:
+
+1.  **Dominant Recurrence of Slang/Vulgar Terms:** For *almost every input string*, the output list overwhelmingly features a very specific, limited, and frequently recurring set of informal, often vulgar, or controversial words. Key recurring terms include `slut`, `freak`, `Fuck`, `fuck`, `crappy`, `asshole`, `pedoph`, `goddamn`, `damn`. `puter` (computer) and `google` also recur.
+    *   Examples: `pretty`, `ridiculously`, `somehow`, `oddly`, `crappy`, `insanely`, `kinda` all contain `slut`, `freak`, `Fuck`, `fuck`, `crappy`, `asshole`.
+
+2.  **Informal/Conversational Context:** The inputs themselves are often informal, and the outputs reinforce this by using a very colloquial and sometimes offensive vocabulary. This suggests a function designed for text generation or analysis in informal, possibly unmoderated, online environments.
+
+3.  **Specific Semantic Overlaps (but with the dominant pattern):**
+    *   `apparently`/`Apparently`/`supposedly`/`presumably`: These map to `straw`, `anonymous`, `plaintiff`, `sod`, `dat`, `unm` (unnamed), `Gawker`, `sy`, `imperson`, `doct` (doctor/document). These terms relate to source, rumor, or identity, but are mixed with the pervasive informal/vulgar terms.
+    *   `basically`: `manufact` (manufactured), `imperson`, `corps`, `puter`, `slut`. Mixed.
+
+This is an exceptionally clear and consistently applied pattern, albeit an unusual one. The function appears to specialize in generating a highly specific lexicon of informal, often offensive, or controversial terms for a wide range of common adverbs and adjectives.
+","The input strings are short, comprising common English adverbs and one adjective, predominantly expressing degree, certainty, or manner, and often with informal or evaluative connotations.","The function consistently maps common English adverbs and adjectives to a recurring set of informal, often vulgar or controversial, terms (e.g., 'slut', 'freak', 'fuck'), frequently including 'puter' and 'google', suggesting a specialized lexicon for informal online content."

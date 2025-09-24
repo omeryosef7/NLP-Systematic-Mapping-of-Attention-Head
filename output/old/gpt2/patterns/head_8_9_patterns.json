@@ -1,0 +1,14 @@
+{
+  "state_to_negative_impact_or_mitigation": {
+    "Reasoning": "Inputs relate to severe physical states like 'starvation' or the act of 'starving'. The outputs consistently feature terms related to negative consequences ('warnings', 'accusation', 'alarm', 'Armageddon') or actions taken to prevent/address such states ('mitigation'). This suggests a mapping from a critical state to its potential negative outcomes or responses.",
+    "Input strings": "Nouns or verbs describing states of extreme deprivation or their actions.",
+    "Observed pattern": "Outputs are terms denoting negative consequences, alarms, or mitigation strategies related to the input state.",
+    "example": "starvation -> warnings"
+  },
+  "information_processing_actions_to_system_or_outcome": {
+    "Reasoning": "Inputs are verbs related to information processing actions (e.g., 'search', 'scanning', 'filtering', 'sorting'). The outputs often include terms associated with the systems or outcomes of these actions (e.g., 'rawdownloadcloneembedreportprint', 'Actor', 'LED', 'prototype', 'improvements'), suggesting a mapping from the action to the technical or conceptual domain it operates within.",
+    "Input strings": "Verbs denoting processes of information acquisition or organization.",
+    "Observed pattern": "Outputs are terms representing technical functions, system components, or results associated with information processing.",
+    "example": "search -> rawdownloadcloneembedreportprint"
+  }
+}

@@ -1,0 +1,98 @@
+Dataset Pattern Analysis Summary: Matrix B Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 4
+- Cross-cluster source tokens: 582
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 19 (7 heads):
+  Heads: layer_8_head_2, layer_6_head_4, layer_6_head_10, layer_1_head_7, layer_9_head_11, layer_2_head_1, layer_10_head_3
+  Total source tokens: 1140
+  Common sources: 183
+  Common pairs: 193
+  Top common sources: [('£', 2), ('UK', 5), ('emphas', 4), ('British', 4), ('organis', 4)]
+  Top common pairs: [('realise->realise', 7), ('£->£', 6), ('realised->realise', 7)]
+
+Cluster 70 (18 heads):
+  Heads: layer_10_head_11, layer_5_head_10, layer_11_head_3, layer_11_head_2, layer_8_head_8, layer_11_head_6, layer_8_head_11, layer_9_head_0, layer_11_head_9, layer_9_head_2, layer_9_head_6, layer_9_head_8, layer_7_head_1, layer_9_head_9, layer_10_head_0, layer_7_head_10, layer_7_head_8, layer_10_head_6
+  Total source tokens: 3166
+  Common sources: 193
+  Common pairs: 177
+  Top common sources: [('story', 4), ('visas', 4), ('perception', 4), ('plants', 4), ('Arn', 4)]
+  Top common pairs: [('voy->voy', 17), ('stove->stove', 15), ('conduit->channels', 2)]
+
+Cluster 81 (2 heads):
+  Heads: layer_6_head_9, layer_10_head_2
+  Total source tokens: 386
+  Common sources: 14
+  Common pairs: 159
+  Top common sources: [('205', 2), ('175', 2), ('240', 2), ('5', 2), ('25', 2)]
+  Top common pairs: [('�->�', 2), ('ff->ff', 2), ('5->5', 2)]
+
+Cluster 115 (2 heads):
+  Heads: layer_10_head_9, layer_9_head_7
+  Total source tokens: 356
+  Common sources: 33
+  Common pairs: 160
+  Top common sources: [('He', 2), ('heroine', 2), ('girl', 2), ('opausal', 2), ('Actress', 2)]
+  Top common pairs: [('he->His', 2), ('we->ourselves', 2), ('his->His', 2)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  'bunch' appears in clusters: [19]
+  'emphas' appears in clusters: [19]
+  'lol' appears in clusters: [19]
+  '­' appears in clusters: [19]
+  '!!!!!' appears in clusters: [19]
+  'Tories' appears in clusters: [19]
+  'Labour' appears in clusters: [19]
+  'Fuck' appears in clusters: [19]
+  'British' appears in clusters: [19]
+  'nice' appears in clusters: [19]
+  'Everybody' appears in clusters: [19]
+  'thru' appears in clusters: [19]
+  'organis' appears in clusters: [19]
+  'didnt' appears in clusters: [19]
+  'realise' appears in clusters: [19]
+  'REALLY' appears in clusters: [19]
+  'behaviours' appears in clusters: [19]
+  '",' appears in clusters: [19]
+  'basically' appears in clusters: [19]
+  '!!!!' appears in clusters: [19]
+  'bullshit' appears in clusters: [19]
+  'Sydney' appears in clusters: [19, 70]
+  'anyways' appears in clusters: [19]
+  'mum' appears in clusters: [19]
+  'really' appears in clusters: [19]
+  'somebody' appears in clusters: [19]
+  'foc' appears in clusters: [19]
+  'tyre' appears in clusters: [19]
+  'google' appears in clusters: [19]
+  'MPs' appears in clusters: [19]
+  'doesnt' appears in clusters: [19]
+  'everybody' appears in clusters: [19]
+  'manoeuv' appears in clusters: [19]
+  'Scotland' appears in clusters: [19]
+  'ises' appears in clusters: [19]
+  '£' appears in clusters: [19]
+  'BBC' appears in clusters: [19]
+  '…..' appears in clusters: [19]
+  'maths' appears in clusters: [19]
+  'guys' appears in clusters: [19]
+  'Australian' appears in clusters: [19]
+  'yeah' appears in clusters: [19]
+  'alot' appears in clusters: [19]
+  'people' appears in clusters: [19]
+  'fucking' appears in clusters: [19]
+  '!!' appears in clusters: [19]
+  'wont' appears in clusters: [19]
+  'Brexit' appears in clusters: [19]
+  'ising' appears in clusters: [19]
+  'licence' appears in clusters: [19]

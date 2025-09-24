@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_patterns/59",
+  "cluster_size": 3,
+  "pair_count": 26,
+  "cluster_heads": [
+    [
+      38,
+      10
+    ],
+    [
+      40,
+      20
+    ],
+    [
+      30,
+      24
+    ]
+  ],
+  "sample_pairs": [
+    [
+      "Second",
+      "2"
+    ],
+    [
+      "meter",
+      "m"
+    ],
+    [
+      "President",
+      "Pres"
+    ],
+    [
+      "Number",
+      "No"
+    ],
+    [
+      "Street",
+      "St"
+    ]
+  ],
+  "metrics": {
+    "within_cluster_avg": 0.0,
+    "outside_cluster_avg": 0.0,
+    "difference": 0.0,
+    "ratio": 1.0,
+    "percentage_improvement": 0.0,
+    "times_better": 1.0,
+    "absolute_improvement": 0.0,
+    "within_cluster_std": 0.0,
+    "outside_cluster_std": 0.0,
+    "within_cluster_min": 0.0,
+    "within_cluster_max": 0.0,
+    "outside_cluster_max": 0.0,
+    "outside_cluster_min": 0.0
+  },
+  "all_head_scores": {},
+  "early_terminated": true
+}

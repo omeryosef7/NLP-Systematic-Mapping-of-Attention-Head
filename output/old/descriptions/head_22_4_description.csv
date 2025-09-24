@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings consist primarily of English auxiliary verbs and past/future tense indicators ('would', 'were', 'had', 'will', 'could', 'was', 'becomes', 'became', 'remained', 'began'), along with some adverbs of time/frequency ('recently', 'usually') and a contraction (""'ll'""). There is also a capitalized 'Had' and a shortened 'hadn'.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Temporal/Aspectual Mapping**: For almost all auxiliary verbs and tense-related words, the output strings are adverbs or phrases denoting time or aspect. For example:
+    *   'would', 'will', ""'ll'"" map to future-oriented terms ('someday', 'tomorrow', 'soon', 'hereafter', 'upcoming', 'next').
+    *   'were', 'had', 'was', 'became', 'began', 'hadn' map to past-oriented terms ('originally', 'earlier', 'yesterday', 'previous', 'prior', 'last', 'afterwards', 'shortly', 'Thursday').
+    *   'remained' maps to terms denoting duration ('until', 'till', 'throughout').
+    *   'usually' maps to terms denoting frequency or regular time ('whenever', 'Saturdays', 'nowadays', 'mornings').
+    *   'becomes' maps to future or regular time ('soon', 'tomorrow', 'daily').
+2.  **Self-Reference**: In a few cases, the input word itself appears in the output list (e.g., 'would' -> 'would').
+3.  **Semantic Cohesion within Outputs**: The five output strings for each input are highly semantically related, reinforcing the temporal/aspectual theme.
+4.  **Case and Form Sensitivity**: 'had' and 'Had' map to very similar but not identical sets, maintaining the past temporal theme. 'could' is an exception with 'feas' and 'eas', which might relate to 'feasibly' or 'easily' (potential for future action). 'recently' is an outlier, mapping to terms that seem unrelated to time or tense ('starred', 'Pastebin', 'vest', 'endorsed', 'oard'). This suggests a different rule for some adverbs.
+
+Overall, the dominant pattern is a semantic mapping from verbs/adverbs indicating tense or aspect to other words and phrases that express that same temporal or aspectual meaning.","The input strings are predominantly English auxiliary verbs and adverbs indicating tense, aspect, or frequency, along with one contraction and some variations in capitalization and form.","The function maps most input strings representing tense, aspect, or frequency to a list of five other words or phrases that semantically express the same temporal or aspectual meaning (e.g., past tense words map to past-oriented adverbs, future tense words to future-oriented adverbs)."

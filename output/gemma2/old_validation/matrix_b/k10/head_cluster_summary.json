@@ -1,0 +1,9 @@
+{
+  "total_heads": 0,
+  "heads_with_no_good_clusters": 0,
+  "heads_with_one_good_cluster": 0,
+  "heads_with_multiple_good_clusters": 0,
+  "max_good_clusters_per_head": 0,
+  "total_good_cluster_assignments": 0,
+  "cluster_distribution": {}
+}

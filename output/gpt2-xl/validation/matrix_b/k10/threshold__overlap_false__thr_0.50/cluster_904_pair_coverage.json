@@ -1,0 +1,54 @@
+{
+  "cluster_id": "cluster_patterns/904",
+  "cluster_size": 2,
+  "pair_count": 32,
+  "cluster_heads": [
+    [
+      36,
+      4
+    ],
+    [
+      39,
+      22
+    ]
+  ],
+  "sample_pairs": [
+    [
+      "small",
+      "small"
+    ],
+    [
+      "maybe",
+      "maybe"
+    ],
+    [
+      "1",
+      "1"
+    ],
+    [
+      "code",
+      "code"
+    ],
+    [
+      "yes",
+      "yes"
+    ]
+  ],
+  "metrics": {
+    "within_cluster_avg": 0.0,
+    "outside_cluster_avg": 0.0,
+    "difference": 0.0,
+    "ratio": 1.0,
+    "percentage_improvement": 0.0,
+    "times_better": 1.0,
+    "absolute_improvement": 0.0,
+    "within_cluster_std": 0.0,
+    "outside_cluster_std": 0.0,
+    "within_cluster_min": 0.0,
+    "within_cluster_max": 0.0,
+    "outside_cluster_max": 0.0,
+    "outside_cluster_min": 0.0
+  },
+  "all_head_scores": {},
+  "early_terminated": true
+}

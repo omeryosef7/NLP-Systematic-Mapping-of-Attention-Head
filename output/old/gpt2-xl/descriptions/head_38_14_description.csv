@@ -1,0 +1,12 @@
+Reasoning,Input strings,Observed pattern
+"The input strings can be grouped into clear categories: words related to 'solve' or 'solution', words related to 'card' or 'deck', and a set of two-letter abbreviations or a name starting with 'V'.
+
+For inputs like 'solve', 'solving', 'Solution', and 'solved', the mappings consistently include morphological variations (different tenses, noun forms) and case variations of the root word.
+
+For inputs like 'Deck', 'cards', and 'Cards', the mappings provide singular/plural forms and case variations, along with closely related nouns like 'Card'.
+
+For inputs such as 'VD', 'Vick', 'VC', and 'VM', the mappings include the initial 'V' (in various cases), the input string itself, and sometimes other abbreviations or names from this specific input set (e.g., 'VC' for 'VM', 'Vick' for 'VD'). The 'CV' for 'VC' is a reversed form.
+
+For 'decode' and 'appellant', the mappings include morphological variations (gerund, root verb/noun) and common abbreviations.
+
+In all cases, the input string itself (or its direct case variation) is typically present in the output list.","The input strings are a mix of common English verbs and nouns, some related to 'solving' or 'cards', and several two-letter abbreviations or proper names starting with the letter 'V'.","The function consistently maps each input string to a list of five related terms, which include morphological variations (e.g., singular/plural, different tenses), common abbreviations, case variations, and semantically associated terms relevant to the input's category."

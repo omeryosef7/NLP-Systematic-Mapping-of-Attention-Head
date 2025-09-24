@@ -1,0 +1,9 @@
+Reasoning,Input strings,Observed pattern
+"The input strings can be categorized into three main types: numerical values (e.g., '100', '98'), modal verbs (e.g., 'should', 'must', 'will', 'may', 'ought', 'cannot'), and adverbs of frequency/possibility (e.g., 'seldom'). Some inputs also appear with leading spaces or in different casings.
+
+Analyzing the mappings reveals a consistent pattern of providing very close lexical or semantic variants:
+1.  **Numerical Inputs:** For numbers (e.g., '100', '98', '97', '99'), the outputs are consistently other numbers that are numerically close (e.g., '97' maps to '99', '98', '95', '94') or different textual forms of the same number (e.g., '100' maps to 'Hundred', 'hundred').
+2.  **Modal Verbs:** For modal verbs (e.g., 'must', 'will', 'should', 'may', 'cannot'), the outputs largely consist of the input word itself in various casings, its contractions (e.g., 'shouldn' for 'should', 'cant' for 'cannot'), or direct synonyms/closely related modals (e.g., 'ought' maps to 'should'; 'may' maps to 'might', 'MUST').
+3.  **Adverbs:** For 'seldom', the output includes direct synonyms like 'rarely' and 'never'.
+
+In all cases, the function seems to identify a lexical 'neighborhood' or 'cluster' for the input token, returning similar words or values.","The input strings are a mix of numbers, English modal verbs, and adverbs, sometimes appearing with varying capitalization or leading spaces.","The function maps each input string to a list of its very close lexical and semantic variants, including different spellings or cases, contractions, direct synonyms, or numerically proximate values."

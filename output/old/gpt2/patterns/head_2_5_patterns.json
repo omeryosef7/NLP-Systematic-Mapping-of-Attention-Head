@@ -1,0 +1,14 @@
+{
+  "word_fragment_or_derivation_completion": {
+    "Reasoning": "This mapping consistently takes a word fragment, abbreviation, or a shortened/full proper noun as input. The outputs are typically completions of the input word, derived forms, or semantically direct associations that expand upon or complete the input.",
+    "Input strings": "These inputs are proper nouns (names), a technical term, or a common abbreviation/fragment.",
+    "Observed pattern": "The outputs are consistently suffixes, full words, or associated terms that logically complete or derive from the input, or relate to it directly (e.g., as parts of a phrase or entity).",
+    "example": "Bitcoin -> odcast"
+  },
+  "functional_token_or_symbol_to_conceptual_association": {
+    "Reasoning": "This mapping takes common English functional words (articles, pronouns, prepositions, adjectives, verbs) or punctuation symbols as input. The outputs are a diverse set of abstract concepts, general nouns, system-level terms, or non-standard characters, reflecting a conceptual or arbitrary association rather than a direct morphological completion.",
+    "Input strings": "These inputs are common English functional words (articles, pronouns, prepositions, general verbs, adjectives) or punctuation marks.",
+    "Observed pattern": "The outputs are a heterogeneous mix of abstract concepts, generic nouns, descriptive terms, technical identifiers, or non-Latin characters, bearing a broad or arbitrary associative link to the input.",
+    "example": "the -> lineup"
+  }
+}

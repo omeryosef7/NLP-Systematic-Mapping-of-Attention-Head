@@ -1,0 +1,17 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are predominantly adjectives (e.g., 'important', 'aspiring', 'desired', 'potential', 'quick', 'related', 'comprehensive', 'careful', 'upcoming', 'positive', 'individual'), along with some nouns and adverbs ('ossible' likely a fragment of 'possible', 'background', 'intentionally'). There's also a punctuation mark '""'.
+
+Upon examining the mappings, a clear and consistent pattern emerges across almost all inputs:
+1.  **Noun Collocations/Semantic Complements:** For almost every adjective input, the output list consists predominantly of nouns (or gerunds/participles acting as nouns) that are commonly and strongly collocated with that adjective. The nouns describe what the adjective typically modifies or applies to.
+    *   **'important'**: maps to 'meetings', 'interactions', 'events', 'scenarios', 'contacts'.
+    *   **'potential'**: maps to 'thieves', 'smugglers', 'burgl', 'killers', 'infiltr' (negative human roles).
+    *   **'comprehensive'**: maps to 'examination', 'clarification', 'evaluation', 'disclosure', 'review'.
+    *   **'upcoming'**: maps to time periods or events ('Ramadan', 'weekends', 'months').
+    *   **'positive'**: maps to 'interactions', 'usage', 'conversions'.
+    *   **'individual'**: maps to actions or objects of scrutiny ('searches', 'thefts', 'hunts', 'patrols').
+    *   **'aspiring'**: maps to roles someone aspires to ('dictator', 'vigilante', 'chef').
+2.  **Verb/Action Collocations for Adverbs:** For adverbs (e.g., 'intentionally'), the outputs are verbs that are commonly modified by that adverb ('altered', 'Disabled', 'altering', 'Changing', 'restricted').
+3.  **Specific Semantic Fields:** The choices for collocations often fall into specific semantic fields (e.g., criminal activities for 'potential', analytical processes for 'comprehensive', professional roles for 'aspiring').
+4.  **Punctuation Outlier:** The input '""' maps to 'decisions', 'commute', 'matters', 'divorce', which is a less clear pattern, possibly common words found within quoted text. 'ossible' and 'related' also seem to map to negative consequences, indicating a semantic grouping.
+
+This pattern indicates a function that retrieves a list of the most common and semantically appropriate nouns or verbs that typically follow or are modified by the input adjective or adverb.","The input strings are predominantly common English adjectives, along with some adverbs, nouns, and one punctuation mark.","The function primarily maps input adjectives to commonly collocated nouns they modify, and input adverbs to verbs they commonly modify, reflecting typical linguistic usage and semantic associations."

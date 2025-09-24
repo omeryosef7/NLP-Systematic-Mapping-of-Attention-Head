@@ -1,0 +1,14 @@
+{
+  "brand_to_control_terms": {
+    "Reasoning": "Input strings are recognizable brand or application names. The outputs are consistently terms related to exercising control, leadership, or management functions, reflecting an association with administrative or authoritative roles within an organization or system.",
+    "Input strings": "Nouns, specifically brand names or app names.",
+    "Observed pattern": "Outputs are words indicating roles or actions of management, authority, or direction.",
+    "example": "Snapchat -> directs"
+  },
+  "fragment_to_negative_states": {
+    "Reasoning": "Input strings are short, often incomplete words or acronyms. The outputs are consistently words that denote negative emotions, undesirable states, or destructive actions, suggesting a mapping to concepts of distress or deterioration.",
+    "Input strings": "Short, often fragmented words or acronyms.",
+    "Observed pattern": "Outputs are nouns or verbs that describe negative emotions, states, or outcomes.",
+    "example": "CC -> nightmares"
+  }
+}

@@ -1,0 +1,8 @@
+raw_response
+"```python
+{
+  ""Reasoning"": ""The input strings are a mix of common English words (adverbs, pronouns, adjectives, verbs), word fragments, and unusual sequences of punctuation/symbols. The output strings are predominantly common English adverbs, conjunctions, or verbs related to time or modality (e.g., 'may', 'might', 'before', 'than', 'soon', 'rather', 'shouldn', 'persists', 'survives'). A very strong pattern is the repetition of these temporal/modal words across different inputs, often with varying capitalization. For the symbolic inputs ('({' and '(['), the outputs are a mix of these temporal/modal words and other unusual symbols/text ('\\\\\"":', 'TPPStreamerBot'). For 'Im' and 'im', the outputs are mostly sequences of closing parentheses and other symbols. This suggests a function that provides semantically related words, specifically focusing on temporal or modal relationships for most common word inputs, while mapping symbolic inputs to different types of associated tokens (possibly internal identifiers or formatting elements)."",
+  ""Input strings"": ""The input strings are a mix of common English words (adverbs, pronouns, adjectives, verbs), word fragments, and sequences of punctuation/symbols."",
+  ""Observed pattern"": ""The function maps most common English word inputs to a list of five semantically related adverbs, conjunctions, or verbs pertaining to time or modality (e.g., 'may', 'before', 'than'), while mapping symbolic inputs to a mix of these and other non-alphanumeric tokens.""
+}
+```"

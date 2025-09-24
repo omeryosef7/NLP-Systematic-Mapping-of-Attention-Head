@@ -1,0 +1,15 @@
+{
+  "total_heads": 208,
+  "heads_with_no_good_clusters": 203,
+  "heads_with_one_good_cluster": 3,
+  "heads_with_multiple_good_clusters": 2,
+  "max_good_clusters_per_head": 4,
+  "total_good_cluster_assignments": 11,
+  "cluster_distribution": {
+    "threshold__overlap_false__thr_0.50_cluster_patterns/22": 2,
+    "threshold__overlap_false__thr_0.35_cluster_patterns/22": 2,
+    "threshold__overlap_true__thr_0.35_cluster_patterns/17": 2,
+    "threshold__overlap_false__thr_0.25_cluster_patterns/22": 2,
+    "threshold__overlap_true__thr_0.50_cluster_patterns/5": 3
+  }
+}

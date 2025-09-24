@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English nouns (singular and plural), all referring to types of leadership, authority, or professional roles (e.g., 'commander', 'Leader', 'boss', 'captain', 'professor', 'director', 'supervisor'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Leader' vs 'leader', 'boss' vs 'boss', 'professor' vs 'professor') or singular/plural forms, which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness, morphological variation, and self-reference**:
+
+1.  **Direct Synonyms, Morphological Variants, and Closely Related Roles:** For *every single input string*, the output list overwhelmingly consists of direct morphological variations (e.g., singular/plural forms, different casings, abbreviations), synonyms, or very closely associated roles within the same hierarchy or professional context. The input word itself, or a variant of it, is almost always present multiple times in the output list.
+    *   `commander`/`commanders`: `commander`, `Commander`, `commanders`, `lieutenant`, `colonel` (military ranks).
+    *   `Leader`/`leader`/`Leader`: `Leader`, `leader`, `Leaders` (all direct variants).
+    *   `boss`/`bosses`/`boss`: `boss`, `Boss`, `bosses` (all direct variants).
+    *   `captain`/`captains`: `captain`, `captains`, `Captain`, `Capt` (all direct variants).
+    *   `professor`/`professors`: `professor`, `Professor`, `Prof`, `professors` (all direct variants/abbreviations).
+    *   `director`/`directors`: `director`, `directors`, `Director` (all direct variants).
+    *   `supervisor`: `supervisor`, `manager`, `supervisors`, `boss`, `Supervisor` (synonyms and related roles, including itself).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized thesaurus or lexical relations tool focused on hierarchical, professional, and leadership roles, and demonstrates extreme sensitivity to exact input string form (including casing and singular/plural).
+","The input strings are short, comprising common English nouns (singular and plural) exclusively referring to types of leadership, authority, or professional roles, with variations in casing and number.","The function consistently maps each input noun to a list of its direct morphological variants (e.g., singular/plural forms, different casings, abbreviations), synonyms, or closely associated roles within the same professional or hierarchical context, often including the input word itself multiple times, acting as a specialized thesaurus."

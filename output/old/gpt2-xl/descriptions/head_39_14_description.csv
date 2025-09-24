@@ -1,0 +1,13 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are common English nouns and verbs, predominantly related to the concepts of definitions, values, and other abstract/technical terms like 'dictionary', 'shapes', 'sorting'. They appear in various morphological forms (singular/plural, different verb tenses/forms) and casings.
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Self-Inclusion and Morphological/Case Variants:** The output list overwhelmingly includes the input string itself in various casings (lowercase, title case, uppercase) and its common morphological variations (e.g., singular/plural forms like 'definition' to 'definitions'; verb forms like 'defines' to 'define', 'defined'). This is the dominant feature.
+2.  **Strong Semantic Field Association:** Beyond simple variations, the outputs consistently comprise other terms that are direct synonyms or closely associated members of the same lexical family. For instance:
+    *   **'definition' family:** 'definition', 'definitions', 'define', 'defined' all map to various forms of 'define' and 'definition'.
+    *   **'value' family:** 'value', 'values' all map to various forms of 'value'.
+    *   **'dictionary':** Maps to 'definition', 'definitions', 'diction' (related to words and their meanings).
+    *   **'shapes':** Maps to 'shape', 'shaped'.
+    *   **'sorting':** Maps to 'sort', 'sorts'.
+
+This pattern clearly indicates a function that retrieves a tightly-knit lexical and morphological 'family' or 'cluster' for each input, encompassing its varied forms and closely associated terms within its defined domain.","The input strings are common English nouns and verbs related to definitions, values, and other abstract/technical terms, often appearing in various morphological forms and casings.","The function maps each input string to a list of five other strings that are primarily direct morphological variations (e.g., different tenses, singular/plural), orthographic (casing) variants, or very close semantic associates within the same lexical family."

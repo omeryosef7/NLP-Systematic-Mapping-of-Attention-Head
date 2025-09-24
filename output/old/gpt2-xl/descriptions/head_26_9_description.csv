@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of demonstrative pronouns/adjectives ('this', 'these', 'This', 'These'), a number ('three'), a preposition/adverb ('following'), and various punctuation marks/symbols. There are multiple instances of duplicates and case variations.
+
+Analyzing the mappings reveals two dominant and highly distinct patterns:
+
+1.  **Demonstrative/Number/Following Words to Punctuation/Symbols (Dominant Pattern)**: All inputs that are demonstrative words ('this', 'these', 'This', 'These'), the number 'three', and the word 'following' consistently map to a list of five strings composed *exclusively* of various punctuation marks and symbols, predominantly colons (`:`), percentage signs (`%:`), asterisks (`*:`), and combinations with parentheses (`):`, `():`, `.):`, `':`). This is a very strong and unusual pattern where lexical words are mapped to non-lexical symbols.
+
+2.  **Punctuation-to-Punctuation/Arbitrary (Mixed Pattern)**: Inputs that are primarily punctuation marks (`),`, `!`, `—`, `;`) map to different kinds of outputs:
+    *   `!),` maps clearly to exclamation mark variants (`!`, `!""`, `!!`, `!!!`).
+    *   `),` maps to acronyms/fragments (`POL, ERA, UE, Kirin, ynes`).
+    *   `—` (both instances) maps to different arbitrary sets, one including a very long line of characters (`,,,,,,,,,, \""`) and the other including acronyms (`OSE, CARE`). This indicates either different underlying rules for exact string instances or a more arbitrary selection.
+    *   `;` maps to a mix of fragments and proper nouns (`Pwr`, `ambo`, `Cobb`).
+
+3.  **Case/Space Sensitivity/Insensitivity**: For the demonstrative words, all casing variants (`this`, `This`, `THIS`, `these`, `These`) map to the exact same or very similar sets of punctuation. However, the `—` inputs show sensitivity to exact string (including trailing spaces) as their outputs are different.
+
+In essence, the function consistently maps a group of lexical words (demonstratives, 'three', 'following') to non-lexical punctuation, while other punctuation inputs have more varied and sometimes arbitrary mappings.","The input strings are a mixed list of English demonstrative pronouns/adjectives, a number, a preposition/adverb, and various punctuation marks/symbols, with duplicates and casing variations.","The function consistently maps lexical words such as demonstratives ('this', 'these'), the number 'three', and 'following' exclusively to lists of punctuation marks and symbols, while punctuation inputs have varied mappings, some to related punctuation, others to arbitrary terms."

@@ -1,0 +1,90 @@
+{
+  "cluster_id": "cluster_patterns/244",
+  "cluster_size": 11,
+  "pair_count": 31,
+  "cluster_heads": [
+    [
+      28,
+      6
+    ],
+    [
+      37,
+      5
+    ],
+    [
+      27,
+      1
+    ],
+    [
+      37,
+      10
+    ],
+    [
+      34,
+      23
+    ],
+    [
+      20,
+      22
+    ],
+    [
+      36,
+      11
+    ],
+    [
+      33,
+      23
+    ],
+    [
+      30,
+      3
+    ],
+    [
+      40,
+      8
+    ],
+    [
+      41,
+      15
+    ]
+  ],
+  "sample_pairs": [
+    [
+      "day",
+      "night"
+    ],
+    [
+      "time",
+      "second"
+    ],
+    [
+      "wood",
+      "table"
+    ],
+    [
+      "pair",
+      "2"
+    ],
+    [
+      "wheel",
+      "car"
+    ]
+  ],
+  "metrics": {
+    "within_cluster_avg": 0.0,
+    "outside_cluster_avg": 0.0,
+    "difference": 0.0,
+    "ratio": 1.0,
+    "percentage_improvement": 0.0,
+    "times_better": 1.0,
+    "absolute_improvement": 0.0,
+    "within_cluster_std": 0.0,
+    "outside_cluster_std": 0.0,
+    "within_cluster_min": 0.0,
+    "within_cluster_max": 0.0,
+    "outside_cluster_max": 0.0,
+    "outside_cluster_min": 0.0
+  },
+  "all_head_scores": {},
+  "early_terminated": true
+}

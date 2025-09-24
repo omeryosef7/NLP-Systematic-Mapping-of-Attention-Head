@@ -1,0 +1,8 @@
+{
+  "lexical_and_conceptual_relations": {
+    "Reasoning": "Input strings are primarily nouns or prefixes related to actions, states, or concepts. The observed pattern is that the outputs consistently include either morphological variations of the input word (e.g., related verb forms, abbreviations, singular/plural) or semantically related terms such as synonyms, antonyms, or broader conceptual associations within the same domain.",
+    "Input strings": "Nouns or word fragments that are conceptually or morphologically extendable.",
+    "Observed pattern": "Outputs are either other grammatical forms or abbreviations of the input word, or words that share a direct semantic or conceptual relationship (e.g., synonyms, antonyms, related entities).",
+    "example": "breeding -> species"
+  }
+}

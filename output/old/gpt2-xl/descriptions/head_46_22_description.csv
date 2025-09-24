@@ -1,0 +1,14 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed bag: common words/fragments (e.g., 'repl', 'prof', 'Und', 'und'), acronyms/technical terms ('EMOTE', 'Impl', 'OMG', 'SHIP'), proper nouns ('Luna', 'Cho'), and special characters ('�'). Many inputs are duplicates or variations in casing.
+
+Upon examining the mappings, two main patterns emerge, but the latter is highly arbitrary:
+
+1.  **Lexical/Morphological Variants (Clear):** For inputs like 'repl' (and its casing variants), 'prof', 'Und'/'und', and 'Impl', the outputs are consistently morphological variations of the input (e.g., 'repl' to 'replication', 'replicate'; 'prof' to 'profiling', 'recomp'; 'Und' to 'undo', 'unf'). This is a clear and consistent pattern for these inputs.
+2.  **Unclear/Arbitrary (Mixed Inputs):** For inputs like 'EMOTE', 'Luna', '�' (the special character), 'OMG', 'Cho', 'SHIP', and 'Revenge', the outputs are a highly diverse and seemingly arbitrary mix of:
+    *   Word fragments or unusual terms (e.g., 'DER', 'hoff', 'Wis', 'arten', 'conj', 'deduct', 'ijk', 'fet', 'EEK', 'igers', 'locks', 'atche', 'ardy').
+    *   Special characters/symbols (e.g., '�', '®').
+    *   Proper nouns/Acronyms (e.g., 'Jordanian', 'Imp', 'Reg', 'Rec').
+    *   Long sequences of equals signs ('=================================================================').
+    *   Common words with no clear link ('Refresh').
+
+Given the stark contrast between the clear lexical/morphological pattern for some inputs and the highly arbitrary and uninterpretable outputs for others, a single clear pattern for *all* inputs is not visible.","The input strings are a diverse collection of common words/fragments, acronyms/technical terms, proper nouns, and special characters, often with varying capitalization.",Unclear

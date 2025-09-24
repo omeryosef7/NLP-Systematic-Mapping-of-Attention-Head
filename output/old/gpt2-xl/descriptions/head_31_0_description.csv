@@ -1,0 +1,9 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are almost exclusively proper nouns, primarily cities and countries (e.g., 'Berlin', 'Osaka', 'Scotland', 'Germany', 'Beijing'), and names of individuals (e.g., 'François', 'Klaus'). There is one non-word input ' (= '. 
+
+The mappings demonstrate a clear pattern of association:
+1.  **Geographical/National Association:** For cities and countries, the outputs consistently include the corresponding nationality, country name, other major cities within that country, or the input itself (e.g., 'Berlin' maps to 'German', 'Germany'; 'Osaka' maps to 'Japanese', 'Japan'; 'Quebec' maps to 'Montreal', 'french').
+2.  **Linguistic/Cultural Association:** For names, the outputs include associated nationalities or linguistic terms (e.g., 'François' maps to 'French', 'Franç'; 'Klaus' maps to 'German', 'Austrian').
+3.  **Self-Inclusion:** The input string or a direct variant often appears in its own output list.
+4.  **Outlier Handling:** The unique input ' (= ' maps to German-related terms ('Mü', 'Ö', 'Germany', 'Cologne', 'Volks'), suggesting a possible character or formatting-based trigger for a geographical/linguistic association.
+5.  **Broader Regional Grouping:** The 'Oxford' input, while a city in England, maps to 'Scotland', 'UK', 'Britain', 'Edinburgh', suggesting a broader mapping to entities within the United Kingdom or British Isles rather than just England specifically.","The input strings are predominantly proper nouns, specifically cities, countries, and personal names, with one instance of a special character sequence.","The function maps each input string to a list of other proper nouns or descriptive terms that are strongly associated with its primary geographical, national, or linguistic origin (e.g., a city maps to its country and nationality, a person's name maps to their nationality, etc.)."

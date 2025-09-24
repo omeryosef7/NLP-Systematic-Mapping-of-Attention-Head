@@ -1,0 +1,150 @@
+{
+  "cluster_id": "cluster_patterns/167",
+  "cluster_size": 26,
+  "pair_count": 29,
+  "cluster_heads": [
+    [
+      38,
+      12
+    ],
+    [
+      43,
+      15
+    ],
+    [
+      31,
+      0
+    ],
+    [
+      2,
+      22
+    ],
+    [
+      46,
+      14
+    ],
+    [
+      31,
+      8
+    ],
+    [
+      35,
+      19
+    ],
+    [
+      31,
+      14
+    ],
+    [
+      21,
+      10
+    ],
+    [
+      29,
+      5
+    ],
+    [
+      24,
+      4
+    ],
+    [
+      29,
+      9
+    ],
+    [
+      29,
+      14
+    ],
+    [
+      1,
+      11
+    ],
+    [
+      37,
+      7
+    ],
+    [
+      24,
+      12
+    ],
+    [
+      34,
+      20
+    ],
+    [
+      27,
+      5
+    ],
+    [
+      42,
+      24
+    ],
+    [
+      32,
+      19
+    ],
+    [
+      30,
+      8
+    ],
+    [
+      4,
+      19
+    ],
+    [
+      35,
+      14
+    ],
+    [
+      33,
+      1
+    ],
+    [
+      30,
+      13
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "sample_pairs": [
+    [
+      "?",
+      "?"
+    ],
+    [
+      "Eight",
+      "Eight"
+    ],
+    [
+      "apple",
+      "apple"
+    ],
+    [
+      "None",
+      "None"
+    ],
+    [
+      "hello",
+      "hello"
+    ]
+  ],
+  "metrics": {
+    "within_cluster_avg": 0.0,
+    "outside_cluster_avg": 0.0,
+    "difference": 0.0,
+    "ratio": 1.0,
+    "percentage_improvement": 0.0,
+    "times_better": 1.0,
+    "absolute_improvement": 0.0,
+    "within_cluster_std": 0.0,
+    "outside_cluster_std": 0.0,
+    "within_cluster_min": 0.0,
+    "within_cluster_max": 0.0,
+    "outside_cluster_max": 0.0,
+    "outside_cluster_min": 0.0
+  },
+  "all_head_scores": {},
+  "early_terminated": true
+}

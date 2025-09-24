@@ -1,0 +1,14 @@
+Dataset Pattern Analysis Summary: Both Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 0
+- Cross-cluster source tokens: 0
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+
+Cross-Cluster Patterns:
+----------------------------------------

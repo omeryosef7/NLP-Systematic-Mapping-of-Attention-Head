@@ -1,0 +1,13 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of common English informal words, contractions, adverbs, and verbs related to usage or quantity. There are numerous instances of capitalization variations and morphological variants (e.g., 'utilize' vs 'utilizing' vs 'utilized' vs 'utilizes').
+
+Analyzing the mappings reveals two dominant and highly consistent patterns:
+
+1.  **Semantic/Morphological Variants and Self-Reference (Dominant Pattern)**: For most inputs, the five output strings are consistently direct synonyms, morphological variants (different parts of speech, tenses, etc.), or very closely related concepts. This is the overwhelming and clear pattern.
+    *   **'Utilize' Family**: Inputs like 'utilizing', 'utilizes', 'utilized', 'utilize' consistently map to the entire 'utilize' word family ('utilizing', 'utilized', 'utilize', 'utilizes', 'utilization'), alongside the input word itself or other related informal terms ('anyways'). This is an extremely pervasive and specific pattern.
+    *   **Informal Conversational Lexicon**: Inputs like 'alot', 'thats', 'whats', 'doesnt', 'dont', 'thru', 'anyways' consistently map to a limited set of other informal words and contractions that are frequently used together in casual speech (e.g., 'alot', 'doesnt', 'didnt', 'whats', 'dont', 'thru', 'anyways').
+    *   **Self-reference**: The input word itself or its casing variant is often present in the output list.
+
+2.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'whilst' vs 'Whilst', 'utilizing' vs 'utilizing', 'doesnt' vs 'doesnt') map to highly consistent or identical sets of outputs, suggesting a normalization or consistent lookup regardless of case.
+
+3.  **Outliers/Less Clear**: The words 'toward' and 'totaled' map to a mixed bag of semantically disparate terms like 'nont', 'canceled', 'victimized', 'odor', 'honoring', 'gray'. These are the only significant deviations from the highly consistent patterns observed for the other inputs.","The input strings are a highly cohesive list of common English informal words, contractions, adverbs, and verbs related to usage or quantity, with numerous variations in capitalization and morphology.","The function consistently maps input words to a list of five highly semantically or morphologically related terms, often including the input itself, with a strong tendency for many inputs to map to the 'utilize' word family or to a shared informal conversational lexicon, with few exceptions."

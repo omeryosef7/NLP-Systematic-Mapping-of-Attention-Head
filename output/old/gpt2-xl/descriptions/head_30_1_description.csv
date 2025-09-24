@@ -1,0 +1,20 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English nouns, adjectives, or adverbs, all related to social concepts, identity, or beliefs (e.g., 'racially', 'secular', 'discrimination', 'feminists', 'Christianity', 'theological', 'gender', 'freedom', 'faiths', 'atheist', 'queer', 'racial'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'discrimination' vs 'Discrimination' vs 'discrimination', 'feminists' vs 'feminists', 'atheist' vs 'atheists') or are related forms (e.g., 'racial' vs 'racially'), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness and morphological variation within specific social/ideological categories**:
+
+1.  **Direct Synonyms, Morphological Variants, and Related Concepts:** For *every single input string*, the output list overwhelmingly consists of direct synonyms, morphological variations (e.g., noun, adjective, adverb forms, singular/plural), or very closely associated terms within the same semantic field. The input word itself, or a variant of it, is almost always present in the output list.
+    *   `racially`/`racial`: `racially`, `racial`, `Racial`, `racist`, `racism` (all direct variants/related terms).
+    *   `secular`: `religion`, `religious`, `Religion`, `atheist`, `relig` (related concepts, including antonym).
+    *   `discrimination`/`Discrimination`/`discrimination`: `discrimination`, `Discrimination`, `discriminated`, `discriminatory`, `discrim` (all direct variants/related terms).
+    *   `feminists`: `Feminist`, `feminist`, `patriarchy` (antonym), `Femin`, `feminists` (all direct variants/related concepts).
+    *   `Christianity`: `religion`, `faiths`, `atheist` (antonym), `religious`, `Religion` (related concepts).
+    *   `theological`: `atheist`, `theological`, `faith`, `faiths`, `atheism` (related concepts, including antonyms).
+    *   `gender`: `Gender`, `gender`, `Gender`, `gender`, `masculine` (direct variants/related term).
+    *   `freedom`: `freedom`, `freedom`, `Freedom`, `Freedom`, `freedoms` (all direct variants).
+    *   `faiths`: `faiths`, `religions`, `religion`, `religious`, `Faith` (all direct variants/related concepts).
+    *   `atheist`/`atheists`: `atheists`, `atheist`, `religion`, `atheism`, `religious` (all direct variants/related concepts).
+    *   `queer`: `queer`, `LGBT`, `LGBTQ`, `Lesbian`, `lesbian` (all directly related terms).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized thesaurus or lexical relations tool focused on social concepts, identity, and beliefs, and demonstrates extreme sensitivity to exact input string form.
+","The input strings are short, comprising common English nouns, adjectives, or adverbs exclusively related to social concepts, identity, or beliefs, with variations in casing and morphology.","The function consistently maps each input string to a list of its direct synonyms, morphological variations (e.g., noun/adjective/adverb forms, singular/plural), or highly specific, closely associated terms within the same social, ideological, or identity-related semantic field, often including the input word itself."

@@ -1,0 +1,14 @@
+{
+  "temporal_relation_mapping": {
+    "Reasoning": "Several input strings, often word fragments or adverbs, consistently map to outputs that express temporal relationships, sequence, or order, such as 'before,' 'than,' 'soon,' 'first,' or 'until.'",
+    "Input strings": "Word fragments or adverbs indicating a position in time or sequence.",
+    "Observed pattern": "Outputs are temporal prepositions, adverbs, or conjunctions that describe order or timing.",
+    "example": "earlier -> than"
+  },
+  "modality_or_preference_mapping": {
+    "Reasoning": "A distinct set of inputs, including various word fragments and symbolic sequences, consistently maps to outputs that convey possibility, preference, or soft obligation, predominantly through modal verbs or related terms.",
+    "Input strings": "Word fragments or non-alphanumeric sequences.",
+    "Observed pattern": "Outputs frequently include modal verbs (e.g., 'may', 'might') or expressions of preference ('rather', 'wouldn', 'shouldn').",
+    "example": "auder -> might"
+  }
+}

@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of common English adjectives, verbs, and adverbs, with some apparent word fragments or typos ('entially', 'iminary'). Many verbs are in participle forms.
+
+Analyzing the mappings reveals a very strong and consistent pattern of semantic and morphological relatedness:
+
+1.  **Semantic and Morphological Relatedness (Dominant Pattern)**: For almost every input string, the five output strings are direct synonyms, morphological variants (different parts of speech, tenses, etc.), or very closely related concepts. This is the overwhelming and clear pattern.
+    *   **Self-Reference**: The input word itself (or a slight casing/spacing variant) is frequently present in the output list (e.g., 'unsuspecting', 'noticeably', 'identifiable', 'achieved', 'elicit', 'prevented', 'informed', 'involving', 'resides', 'iminary').
+    *   **Morphological Variants**: Outputs often include different forms of the input word (e.g., 'noticeably' -> 'noticeable'; 'identifiable' -> 'identifiers'; 'achieved' -> 'attainment, proficiency'; 'elicit' -> 'olicited'; 'prevented' -> 'escaping'; 'informed' -> 'Compliance, availability'; 'involving' -> 'complications').
+    *   **Synonyms/Closely Related Concepts**: For example, 'unsuspecting' maps to 'occupants', 'viewers', 'users' (who are unsuspecting); 'stemming' maps to 'unresolved, problems, issues, deficiencies' (things that stem from something); 'resides' maps to 'Located, within'; 'iminary' maps to 'evaluation, assessment, trial'.
+    *   **Completing Fragments**: Inputs that are fragments ('entially', 'iminary') map to complete words that contain or are semantically related to them ('wrong', 'Variant'; 'evaluation', 'assessment').
+
+2.  **Consistency Across Inputs**: This pattern holds true for almost all inputs, demonstrating a very clear and systematic function.
+
+3.  **Fragmented Outputs**: While most outputs are full words or standard variants, some are clearly fragments (e.g., 'conspic', 'likeness', 'ahime', 'misc', 'cible', 'misc', 'conflic', 'geries', 'matically', 'inently', 'ationally').
+
+In essence, the function consistently provides a comprehensive set of terms directly and strongly related to the input word's meaning and form, often completing fragments or giving contextual associations.","The input strings are a mixed list of common English adjectives, verbs, and adverbs, including some word fragments.","The function consistently maps each input string to a list of five highly semantically and/or morphologically related terms, typically including the input word itself, its synonyms, morphological variants, or closely associated concepts, and often completes input fragments with relevant words."

@@ -1,0 +1,22 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are primarily common English adverbs of time or frequency (e.g., 'Recently', 'sometimes', 'lately', 'monthly', 'nowadays', 'routinely', 'periodic'), along with some nouns/adjectives related to grouping or comparison (e.g., 'respective', 'each', 'grouped', 'combinations', 'counterparts', 'corresponding'). There's also the auxiliary verb 'were'. A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Recently' vs 'Recently', 'Sometimes' vs 'sometimes') or are closely related forms (e.g., 'each' vs 'respective', 'periodic' vs 'monthly'), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals two very strong and clear patterns:
+
+1.  **Temporal Adverbs to Other Temporal Adverbs/Recurrence:** Inputs that are adverbs of time or frequency consistently map to other adverbs of frequency or terms related to recurrence. The input word itself (or a variant) is often present in the output.
+    *   `Recently`/`Recently`: `Recently`, `lately`, `whenever`, `routinely`.
+    *   `Sometimes`/`sometimes`: `consistently`, `asionally` (occasionally), `invariably`, `varies`, `routinely`, `Each`, `averages`, `ranges`.
+    *   `lately`: `lately`, `newsletters`, `whenever`, `calendars`, `routinely`.
+    *   `monthly`: `spor` (sporadic), `continually`, `constantly`, `regularly`, `consistently`.
+    *   `nowadays`: `Types`, `ALWAYS`, `histories`, `differences`, `invariably`.
+    *   `periodic`: `these`, `THESE`, `These`, `these`, `each` (less clear).
+
+2.  **Grouping/Comparison Nouns/Adjectives to Relational Terms:** Inputs related to grouping, comparison, or quantity (e.g., 'respective', 'each', 'grouped', 'combinations', 'counterparts', 'corresponding') consistently map to terms indicating groups, categories, or relationships.
+    *   `respective`/`each`/`periodic`/`corresponding`: All feature variations of `these`, `These`, `THESE`, `each`, `respective`, `Both`, `duo`. This cluster seems to indicate elements of a set.
+    *   `grouped`: `ones`, `originals`, `numbered`, `numbering`, `additions`.
+    *   `combinations`: `doms`, `Each`, `clusters`, `clustered`, `ones`.
+    *   `counterparts`: `Both`, `Both`, `both`, `respective`, `both` (all related to duality or comparison).
+
+3.  **Auxiliary Verb:** `were` maps to `retrospect`, `disbanded`, `aways`, `recol`, `hindsight` (terms related to past events or reflection).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to specialize in lexical substitutions, providing synonyms or thematically related terms, with a strong emphasis on adverbs of frequency and terms describing groups/relationships, while maintaining extreme sensitivity to exact input string form.","The input strings are short, comprising common English adverbs of time or frequency, nouns/adjectives related to grouping or comparison, and one auxiliary verb, with variations in casing.","The function consistently maps adverbs of frequency to other adverbs of frequency or terms of recurrence, and inputs related to grouping or comparison to terms indicating sets, categories, or relationships; it demonstrates high sensitivity to the exact casing of the input string."

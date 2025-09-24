@@ -1,0 +1,12 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of English third-person pronouns (personal, possessive, reflexive) and common nouns related to gender ('woman', 'heroine', 'Ms'). There are instances of capitalization variations and duplicates.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Gender-Based Mapping with a Shared 'Interloper'**: This is the most dominant pattern.
+    *   **Female-related inputs** ('she', 'her', 'She', 'herself', 'Ms', 'woman', 'heroine') consistently map to a set of feminine pronouns ('herself', 'her', 'she', 'She') *plus* the masculine-related word 'husband' (and sometimes 'boyfriend' for 'heroine'). This is an unusual but consistent pattern where a masculine term is included in the female-related outputs.
+    *   **Male-related inputs** ('his', 'he', 'His', 'him') consistently map to a set of masculine pronouns ('himself', 'his', 'His', 'Himself'). The outputs for masculine pronouns do not contain 'wife' or similar female-related terms, making the 'husband' in female mappings notable.
+2.  **Possessive Pronoun ('its')**: The input 'its' maps to its own variants ('Its', 'itself', 'ITS'), demonstrating a consistent self-referential pattern for this specific pronoun.
+3.  **Self-Reference and Variants**: The output lists frequently include the input word itself or its direct morphological/gender variants (e.g., 'she' -> 'she', 'She', 'herself'; 'his' -> 'his', 'His', 'himself').
+4.  **Limited Output Vocabulary**: The set of all output tokens used across all mappings is very small and consists almost exclusively of the third-person singular pronouns (male, female, neutral) and the words 'husband'/'boyfriend'.
+5.  **Case Insensitivity/Consistency**: Inputs that differ only by capitalization (e.g., 'she' vs 'She'; 'his' vs 'His') map to identical outputs, suggesting a normalization or consistent lookup regardless of case.","The input strings are a highly cohesive list of English third-person pronouns (personal, possessive, reflexive) and common nouns related to gender, exhibiting variations in capitalization and duplicates.","The function consistently maps female-related input strings to a list of feminine pronouns that *also* includes the word 'husband', while male-related input strings map exclusively to masculine pronouns, and 'its' maps to its own variants; all mappings frequently include the input word itself and are case-insensitive."

@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of common English nouns and verbs, primarily related to the concepts of performance, management, competition, political parties, and volunteering. There are numerous instances of capitalization variations and morphological variants (e.g., 'perform' vs 'performance', 'compete' vs 'competed' vs 'competitors').
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Semantic and Morphological Relatedness (Dominant Pattern)**: For every single input string, the five output strings are consistently direct morphological variants (different parts of speech, singular/plural, different tenses) or very closely related concepts within the same semantic domain. This is the overwhelming and clear pattern.
+    *   **Self-Reference**: The input word itself (or a slight casing/spacing variant) is almost always present in the output list (e.g., 'performance', 'Management', 'competed', 'competitors', 'competitions', 'compete', 'Performance', 'Management', 'competition', 'strategies', 'Party', 'volunteers', 'perform').
+    *   **Morphological Variants**: Outputs frequently include different forms of the input word (e.g., 'perform' -> 'performance, performing'; 'compete' -> 'competition, competitors, competitive'; 'Party' -> 'party, Parties, parties').
+    *   **Synonyms/Direct Associations**: For example, 'strategies' maps to 'Strategy'.
+
+2.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'performance' vs 'performance' vs 'Performance'; 'Management' vs 'Management') map to highly consistent or identical sets of outputs, often sharing all elements. This strongly indicates a normalization or consistent lookup based on the lemma or root form of the word, largely ignoring casing and exact instance.
+
+3.  **Limited Fragmentation**: The outputs are almost exclusively full, recognizable words or common morphological variations, with very few fragments.
+
+In essence, the function consistently provides a comprehensive set of terms directly and strongly related to the input word's meaning and form, emphasizing all its common morphological variants and direct semantic associations, and exhibiting strong lemma-based consistency.","The input strings are a highly cohesive list of common English nouns and verbs, primarily related to performance, management, competition, political parties, and volunteering, with numerous variations in capitalization and morphology.","The function consistently maps each input word to a list of five highly semantically and morphologically related terms, typically including the input word itself and all its common variants (different parts of speech, singular/plural, tenses), demonstrating a strong focus on lexical forms and their direct associations."

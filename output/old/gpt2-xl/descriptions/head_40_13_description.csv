@@ -1,0 +1,8 @@
+Reasoning,Input strings,Observed pattern
+"The input strings can be categorized into terms related to Africa, its countries, and its history/demographics (e.g., 'Mandela', 'Zimbabwe', 'Africans', 'apartheid', 'Kenya', 'Nigeria', 'Congo', 'negro', 'racists'), and a few common words ('soy', 'ant'). The year '1865' is also present, likely tied to US history. 
+
+For inputs related to **Africa and its history/demographics**, the mappings consistently provide other terms within that geopolitical/historical domain. This includes: country names, nationalities (singular/plural), historical concepts ('apartheid'), and related figures ('Mandela', 'ANC'). For 'negro' and 'racists', the outputs are morphological variations and related terms like 'racism' or 'African'. The year '1865' maps to terms associated with the US Civil War and slavery.
+
+For general words like 'soy' and 'ant', the mappings are straightforward: 'soy' maps to related food products and a common prefix ('Non', 'Poly'), while 'ant' maps to case variations and 'Anti', which is phonetically/textually similar.
+
+In almost all cases, the input string itself (or a direct variation) is present in the output list. The function thus clusters words by their geopolitical, historical, or direct semantic relation.","The input strings are primarily proper nouns related to African countries, nationalities, historical events, and demographics, along with a few common words and a specific year.","The function consistently maps input strings to a list of five semantically and/or textually related terms, predominantly providing other geopolitically, historically, or directly associated words, including case and morphological variations."

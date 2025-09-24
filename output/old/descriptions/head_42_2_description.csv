@@ -1,0 +1,8 @@
+raw_response
+"```json
+{
+  ""Reasoning"": ""The input strings are exclusively various forms of punctuation marks, special characters, and repeated symbols, often with leading/trailing spaces or combined. The mappings consistently provide a list of five other strings. The primary pattern observed is the inclusion of: \n1.  **Variations of the Input**: The input character(s) themselves, with different repetitions, combinations, or spacing (e.g., '--' maps to '---', '----'; '...' maps to '....', '......'; '``' maps to '``').\n2.  **Visually/Textually Similar Punctuation**: Other common punctuation marks or symbols that are visually or typographically similar, or often used in conjunction (e.g., all dash-like inputs map to other dashes or quotes; ellipses map to other ellipses or variations). For characters like '` `` `', the output includes similar quote-like characters. For `\xa0`, other forms of whitespace are generated.\n3.  **Special Characters/Internal Tokens**: For certain inputs, sometimes special characters (e.g., '�') or seemingly arbitrary words ('ADVERTISEMENT', 'Quote') appear, especially with inputs like `\n\n`. \nOverall, the function appears to generate a 'neighborhood' of related punctuation marks and symbols, emphasizing variations of the input itself."",
+  ""Input strings"": ""The input strings are exclusively various forms of punctuation marks, special characters, and repeated symbols, often including whitespace."",
+  ""Observed pattern"": ""The function consistently maps each input string to a list of five other strings that are primarily variations of the input character(s) (e.g., repetitions, combinations, spacing), or other visually/textually similar punctuation marks and symbols.""
+}
+```"

@@ -1,0 +1,90 @@
+Dataset Pattern Analysis Summary: Both Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 3
+- Cross-cluster source tokens: 253
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 61 (2 heads):
+  Heads: layer_13_head_5, layer_7_head_5
+  Total source tokens: 297
+  Common sources: 95
+  Common pairs: 140
+  Top common sources: [('centres', 2), ('initialise', 2), ('armor', 2), ('și', 2), ('harbor', 2)]
+  Top common pairs: [('neighbor->Whilst', 2), ('recognize->Whilst', 2), ('colored->Whilst', 2)]
+
+Cluster 157 (2 heads):
+  Heads: layer_24_head_0, layer_19_head_5
+  Total source tokens: 261
+  Common sources: 127
+  Common pairs: 189
+  Top common sources: [('initialise', 2), ('și', 2), ('jewellery', 2), ('colours', 2), ('manoeuvre', 2)]
+  Top common pairs: [('."->“', 2), ('centre->Ее', 2), ('emphas->Ее', 2)]
+
+Cluster 196 (2 heads):
+  Heads: layer_24_head_4, layer_25_head_7
+  Total source tokens: 333
+  Common sources: 67
+  Common pairs: 200
+  Top common sources: [('Mongols', 2), ('Zeno', 2), ('Yugoslav', 2), ('Neop', 2), ('Czechoslovak', 2)]
+  Top common pairs: [('Belgi->myſelf', 2), ('seiz->myſelf', 2), ('Cze->myſelf', 2)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  'centres' appears in clusters: [61]
+  'initialise' appears in clusters: [61, 157]
+  'armor' appears in clusters: [61]
+  'și' appears in clusters: [61, 157]
+  'harbor' appears in clusters: [61]
+  'neighboring' appears in clusters: [61]
+  'recognize' appears in clusters: [61]
+  'utilize' appears in clusters: [61]
+  'coloured' appears in clusters: [157]
+  'defence' appears in clusters: [61, 157]
+  'свое' appears in clusters: [61]
+  'ребенок' appears in clusters: [61]
+  'savor' appears in clusters: [61]
+  'organisations' appears in clusters: [61, 157]
+  'analyze' appears in clusters: [61]
+  'Colour' appears in clusters: [61, 157]
+  'kerana' appears in clusters: [61]
+  'endeavour' appears in clusters: [61, 157]
+  'COLOUR' appears in clusters: [61]
+  'grayish' appears in clusters: [61]
+  'colorless' appears in clusters: [61]
+  'behavioural' appears in clusters: [61, 157]
+  'neighbor' appears in clusters: [61]
+  'colorful' appears in clusters: [61]
+  'счёт' appears in clusters: [61, 157]
+  'apologized' appears in clusters: [61]
+  'unauthorised' appears in clusters: [61, 157]
+  'ребё' appears in clusters: [61, 157]
+  'чёр' appears in clusters: [61, 157]
+  'emphasise' appears in clusters: [61, 157]
+  'tumour' appears in clusters: [61, 157]
+  'favorite' appears in clusters: [61]
+  'organization' appears in clusters: [61]
+  'серь' appears in clusters: [61, 157]
+  'Labour' appears in clusters: [61]
+  'meager' appears in clusters: [61]
+  'fiber' appears in clusters: [61]
+  'labour' appears in clusters: [61, 157]
+  'stabilisation' appears in clusters: [61]
+  'localised' appears in clusters: [61, 157]
+  'colored' appears in clusters: [61]
+  'Colours' appears in clusters: [61, 157]
+  'ребенка' appears in clusters: [61]
+  'остается' appears in clusters: [61]
+  'criticised' appears in clusters: [61, 157]
+  'rumors' appears in clusters: [61]
+  'ждет' appears in clusters: [61]
+  'behaviour' appears in clusters: [61, 157]
+  'Behaviour' appears in clusters: [61, 157]
+  'Defence' appears in clusters: [61, 157]

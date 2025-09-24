@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are predominantly common English adverbs of frequency (e.g., 'sometimes', 'frequently', 'generally', 'often', 'usually', 'occasionally'), along with one possessive determiner ('your'), one noun ('Forums'), and a fragment ('reon'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'sometimes' vs 'Sometimes' vs 'sometimes', 'often' vs 'often' vs 'Often', 'usually' vs 'usually', 'Occasionally' vs 'occasionally'). These subtle differences consistently lead to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern:
+
+1.  **Adverb of Frequency Mapping to Other Adverbs of Frequency:** For all inputs that are adverbs of frequency, the output lists are overwhelmingly populated by *other adverbs of frequency*, often including variations of the input itself in different casings. Key recurring terms include `sometimes`, `Sometimes`, `often`, `Often`, `usually`, `invariably`, `entimes` (at times), `Occasionally`, `asionally`.
+    *   Example: `sometimes` (all casings), `frequently`, `Generally`, `often` (all casings), `usually` (all casings), `Occasionally`, `occasionally` all contain a high overlap of these frequency adverbs.
+    *   This is the most dominant and consistent pattern observed.
+
+2.  **Specific Associations for Other Inputs:**
+    *   `your`: Maps to `ascript` (javascript), `||` (logical OR), `Kavanaugh`, `entimes`, `stereotyp`. A mix of technical, name, and general terms.
+    *   `reon`: Maps to `ARCH`, `Interstitial`, `subscribe`, `RSS`, `Submit`. These are highly suggestive of web content, feeds, and technical terms.
+    *   `Forums`: Maps to `RSS`, `20439` (a number), `™:` (trademark symbol), `entimes`, `Subscribe`. Similar to `reon`, these are web/content related.
+
+This function clearly acts as a lexical substitution or related-term generator for adverbs of frequency, showing a very high degree of consistency within this category. It also provides specific, often technical or web-related, terms for other input types, while maintaining strict sensitivity to the exact form of the input string.
+","The input strings are short, comprising common English adverbs of frequency, a possessive determiner, one noun, and a fragment, with significant variations in casing.","The function consistently maps adverbs of frequency to other adverbs of frequency (often including variations of the input itself), and maps other inputs to specific technical or web-related terms, demonstrating a strong sensitivity to the exact casing of the input string."

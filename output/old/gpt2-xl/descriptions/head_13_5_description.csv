@@ -1,0 +1,7 @@
+Reasoning,Input strings,Observed pattern
+"I began by analyzing the nature of the input strings, observing that they are overwhelmingly common English prepositions or conjunctions (e.g., 'at', 'as', 'from', 'like', 'over', 'on', 'by', 'for', 'than'). Variations in capitalization are present. Then, I meticulously examined each mapping. A very clear and highly consistent pattern emerged: the output lists predominantly contain nouns that commonly follow the input preposition/conjunction to form a natural phrase or idiom, often expressing a specific aspect like point, origin, purpose, or occasion. For example: 
+- 'From'/'from' maps to 'standpoint', 'vantage', 'perspective', 'onwards', 'outset'.
+- 'at' maps to 'behest', 'point', 'disposal', 'level'.
+- 'on'/'On' maps to 'occasions', 'grounds', 'pretext', 'outskirts'.
+- 'for'/'For' maps to 'purposes', 'sake', 'reasons', 'purpose', 'reason'.
+This consistent pattern of completing common prepositional/conjunctive phrases with semantically appropriate nouns is highly indicative of the function.","The input strings are predominantly common English prepositions or conjunctions, with variations in capitalization.","The function consistently maps common English prepositions or conjunctions to a list of nouns that frequently follow them to form natural phrases or idioms, expressing specific aspects like point, origin, purpose, or occasion."

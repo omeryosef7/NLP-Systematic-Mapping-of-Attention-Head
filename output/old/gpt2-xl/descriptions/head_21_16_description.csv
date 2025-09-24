@@ -1,0 +1,17 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English adjectives and adverbs, predominantly expressing negative sentiment, quantity, or degree (e.g., 'shitty', 'crappy', 'scarcely', 'chiefly', 'crap', 'alot', 'goddamn', 'ostensibly', 'useless', 'pathetic', 'blatantly', 'anyways', 'pointless', 'supposedly'). There are several instances of semantic overlap (e.g., 'shitty', 'crappy', 'crap', 'pathetic', 'useless', 'pointless').
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness and morphological variation, heavily focused on negative or intensifying vocabulary**:
+
+1.  **Strong Negative Semantic Clustering:** Inputs with strong negative connotations (e.g., 'shitty', 'crappy', 'crap', 'goddamn', 'useless', 'pathetic', 'pointless', 'blatantly') consistently map to a recurring set of highly negative or intensifying terms. The terms `piss`, `shitty`, `crappy`, `crap`, `shit`, `Worse`, `pathetic`, `worthless`, `filthy`, `misery`, `wretched`, `hideous`, `hating`, `ruining`, `bogus`, `bizarre`, `blatantly` are highly prevalent across these inputs.
+    *   Example: `shitty`, `crappy`, `crap`, `goddamn`, `pathetic`, `pointless` all heavily feature `piss`, `shitty`, `crappy`, `crap`.
+    *   `useless` and `pathetic` feature `worthless`, `filthy`, `misery`, `wretched`.
+
+2.  **Degree/Frequency Adverb Mapping:**
+    *   `scarcely` and `chiefly` map to each other, along with `hitherto`, `postwar`, and `plaus` (plausible), indicating a connection to degree or time/manner.
+    *   `whats` and `alot` map to `somew` (somewhat), `whats`/`alot`, `HUGE`, `VERY`, `english`, `happ`. These terms relate to quantity or common phrases.
+    *   `ostensibly`: `ostensibly`, `plaus` (plausible), `anomal`, `curiously`, `tacit` (all related to appearance/seeming).
+
+3.  **Self-Reference:** Many inputs include themselves in their output list, reinforcing the direct semantic mapping.
+
+This is one of the clearest and most consistently applied patterns seen in these tasks. The function appears to act as a highly specialized thesaurus for negative and intensifying English vocabulary, alongside specific mappings for adverbs of degree/frequency.","The input strings are short, common English adjectives and adverbs, predominantly expressing negative sentiment, quantity, or degree.","The function consistently maps input adjectives and adverbs, especially those with negative connotations, to a recurring set of highly negative or intensifying synonyms and related terms; adverbs of degree or frequency map to other related adverbs, often including the input word itself."

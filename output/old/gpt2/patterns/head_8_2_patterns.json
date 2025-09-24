@@ -1,0 +1,14 @@
+{
+  "informal_language_variations": {
+    "Reasoning": "The inputs are informal English contractions, slang, or casual words. The outputs are consistently other informal words, contractions, or slang terms that are often interchangeable in casual speech and digital communication. This mapping focuses on the informal register of language.",
+    "Input strings": "Informal English words, contractions, or slang terms.",
+    "Observed pattern": "Outputs are other informal words, contractions, or slang terms used in casual communication.",
+    "example": "didnt -> dont"
+  },
+  "british_contextual_associations": {
+    "Reasoning": "Inputs are terms related to the United Kingdom, including its name, currency, or a formal conjunction common in British English. The outputs are consistently other terms related to the UK (like 'Nato') or verbs indicating cognitive processes ('recognise', 'realise', 'organise') often seen in official British discourse, suggesting a mapping to a specific national context.",
+    "Input strings": "Terms related to the United Kingdom, its currency, or common British English conjunctions.",
+    "Observed pattern": "Outputs are other terms related to the UK or verbs associated with formal recognition and organization, reflecting a British context.",
+    "example": "UK -> recognise"
+  }
+}

@@ -1,0 +1,98 @@
+Dataset Pattern Analysis Summary: Matrix B Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 4
+- Cross-cluster source tokens: 1057
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 12 (2 heads):
+  Heads: layer_2_head_2, layer_1_head_0
+  Total source tokens: 289
+  Common sources: 68
+  Common pairs: 159
+  Top common sources: [('St', 2), ('Th', 2), ('cl', 2), ('B', 2), ('C', 2)]
+  Top common pairs: [('F->ruary', 2), ('H->inki', 2), ('K->Lumpur', 2)]
+
+Cluster 18 (35 heads):
+  Heads: layer_10_head_10, layer_10_head_11, layer_11_head_2, layer_11_head_3, layer_11_head_6, layer_11_head_9, layer_1_head_6, layer_1_head_7, layer_2_head_1, layer_5_head_10, layer_6_head_4, layer_6_head_9, layer_6_head_10, layer_7_head_1, layer_7_head_2, layer_7_head_5, layer_7_head_6, layer_7_head_8, layer_7_head_10, layer_8_head_1, layer_8_head_2, layer_8_head_8, layer_8_head_11, layer_9_head_0, layer_9_head_1, layer_9_head_2, layer_9_head_6, layer_9_head_8, layer_9_head_9, layer_9_head_11, layer_10_head_0, layer_10_head_1, layer_10_head_2, layer_10_head_3, layer_10_head_6
+  Total source tokens: 5623
+  Common sources: 188
+  Common pairs: 182
+  Top common sources: [('didnt', 6), ('",', 5), ('Sydney', 5), ('Har', 5), ('auction', 5)]
+  Top common pairs: [('and->Vive', 2), ('can->Bl', 2), ('because->Tol', 2)]
+
+Cluster 59 (2 heads):
+  Heads: layer_5_head_6, layer_4_head_11
+  Total source tokens: 381
+  Common sources: 18
+  Common pairs: 197
+  Top common sources: [('Eastern', 2), ('60', 2), ('45', 2), ('110', 2), ('upper', 2)]
+  Top common pairs: [('ab->��', 2), ('all->govtrack', 2), ('by->:{', 2)]
+
+Cluster 115 (2 heads):
+  Heads: layer_10_head_9, layer_9_head_7
+  Total source tokens: 356
+  Common sources: 33
+  Common pairs: 160
+  Top common sources: [('He', 2), ('heroine', 2), ('girl', 2), ('opausal', 2), ('Actress', 2)]
+  Top common pairs: [('he->His', 2), ('we->ourselves', 2), ('his->His', 2)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  'St' appears in clusters: [12]
+  'Th' appears in clusters: [12]
+  'cl' appears in clusters: [12]
+  'B' appears in clusters: [12, 18]
+  'C' appears in clusters: [12]
+  'D' appears in clusters: [12]
+  'E' appears in clusters: [12, 18]
+  'F' appears in clusters: [12]
+  'G' appears in clusters: [12, 18]
+  'H' appears in clusters: [12, 18]
+  'K' appears in clusters: [18]
+  'un' appears in clusters: [12]
+  'L' appears in clusters: [12]
+  'M' appears in clusters: [12]
+  'Un' appears in clusters: [12]
+  'P' appears in clusters: [12]
+  'R' appears in clusters: [12]
+  'S' appears in clusters: [12]
+  'T' appears in clusters: [12]
+  'O' appears in clusters: [12]
+  'V' appears in clusters: [12]
+  'W' appears in clusters: [12]
+  'As' appears in clusters: [12]
+  'Y' appears in clusters: [12]
+  'b' appears in clusters: [12, 18]
+  'c' appears in clusters: [12, 18]
+  'd' appears in clusters: [12, 18]
+  'f' appears in clusters: [12]
+  'g' appears in clusters: [12, 18]
+  'l' appears in clusters: [12, 18]
+  'm' appears in clusters: [12, 18]
+  'n' appears in clusters: [12, 18]
+  'p' appears in clusters: [12]
+  'r' appears in clusters: [12, 18]
+  't' appears in clusters: [12, 18]
+  'dis' appears in clusters: [12]
+  'w' appears in clusters: [12]
+  'sp' appears in clusters: [12]
+  'At' appears in clusters: [12]
+  'Ch' appears in clusters: [12, 18]
+  'Gl' appears in clusters: [12]
+  'sc' appears in clusters: [12]
+  'N' appears in clusters: [12]
+  'Co' appears in clusters: [12]
+  're' appears in clusters: [12]
+  's' appears in clusters: [12]
+  'o' appears in clusters: [12]
+  'com' appears in clusters: [12]
+  'make' appears in clusters: [12]
+  'h' appears in clusters: [12]

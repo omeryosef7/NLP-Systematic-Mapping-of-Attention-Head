@@ -1,0 +1,14 @@
+{
+  "generic_concept_mapping": {
+    "Reasoning": "This mapping consistently associates common descriptive words with lists composed exclusively of abstract, general, or fragmented terms, indicating a conceptual categorization rather than a specific identification.",
+    "Input strings": "These inputs are primarily common English adjectives, articles, and pronouns.",
+    "Observed pattern": "The outputs are consistently lists of 5 abstract or general-purpose English terms or word fragments.",
+    "example": "Advanced -> ciples"
+  },
+  "special_identifier_mapping": {
+    "Reasoning": "This mapping consistently associates various English words with lists that prominently feature unique, technical, or foreign string identifiers, suggesting a categorization based on specific, non-abstract elements.",
+    "Input strings": "These inputs are common English words including nouns, adverbs, and adjectives, often those that might imply a concrete entity or technical context.",
+    "Observed pattern": "The outputs are consistently lists of 5 strings that include at least one distinct technical identifier, special character sequence, or foreign word.",
+    "example": "Shop -> /**"
+  }
+}

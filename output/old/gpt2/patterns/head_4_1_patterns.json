@@ -1,0 +1,14 @@
+{
+  "correlative_linguistic_pairs": {
+    "Reasoning": "The inputs are conjunctions or quantifiers that imply a choice or relationship between two entities. The observed pattern is that their outputs consistently include the direct correlative conjunction (e.g., 'or' for 'either', 'AND' for 'both', 'nor' for 'neither') or terms that imply comparison or contrast.",
+    "Input strings": "Conjunctions or quantifiers that denote choice, inclusion, or exclusion.",
+    "Observed pattern": "Outputs are direct linguistic complements or comparative terms to the input.",
+    "example": "either -> or"
+  },
+  "semantic_and_technical_associations": {
+    "Reasoning": "The inputs consist of various grammatical words, interrogatives, or common nouns related to location, method, or cause. The outputs do not form direct linguistic pairs but rather include a mix of semantically related terms, fragmented words, and specific technical or abstract descriptors, suggesting a more complex, possibly system-defined, association based on conceptual relevance or internal tags.",
+    "Input strings": "Adverbs, nouns, and interrogatives related to location, method, or explanation.",
+    "Observed pattern": "Outputs are semantically related terms, often verbs of action/state/location, abstract qualifiers, fragmented words, or specific technical/e-commerce descriptors.",
+    "example": "places -> happiest"
+  }
+}

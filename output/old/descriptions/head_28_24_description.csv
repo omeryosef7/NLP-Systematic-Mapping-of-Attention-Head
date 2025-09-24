@@ -1,0 +1,18 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English adjectives, many of which are comparatives or superlatives, primarily describing physical dimensions, weight, or complexity (e.g., 'tiny', 'thin', 'wide', 'lighter', 'heavier', 'complex', 'narrow', 'deep', 'thick', 'miniature', 'lightweight', 'heavy'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'tiny' vs 'Tiny', 'wide' vs 'Wide', 'deep' vs 'deep', 'Giant' vs 'Giant') or are direct morphological variations (e.g., 'thin' vs 'thinner', 'deep' vs 'deeper' vs 'deepest'), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness, morphological variation, and antonymy**:
+
+1.  **Direct Synonyms, Morphological Variants, and Antonyms:** For *every single input string*, the output list overwhelmingly consists of direct synonyms, morphological variations (e.g., comparative, superlative, noun forms like 'depth', 'thickness', 'weight'), or direct antonyms. The input word itself, or a variant of it, is almost always present in the output list.
+    *   `tiny`/`miniature`: `tiny`, `Tiny`, `smallest`, `small`, `miniature` (all related to small size).
+    *   `thin`: `thin`, `thinner`, `thickness`, `Thick` (includes antonym `Thick`).
+    *   `wide`: `wide`, `widest`, `Wide`, `narrow` (includes antonym `narrow`).
+    *   `lighter`/`heavier`/`lightweight`/`heavy`: `lighter`, `heavier`, `weights`, `weight`, `heaviest`, `heavy`, `lightweight` (all related to weight and its forms).
+    *   `complex`: `complex`, `Complex`, `complexes`, `complexity` (all direct variants).
+    *   `narrow`: `narrow`, `narrower`, `narrowing`, `narrowed`, `widen` (includes antonym `widen`).
+    *   `deep`/`deeper`/`deepest`: `depth`, `deep`, `deepest`, `depths`, `deeper` (all related to depth).
+    *   `thick`: `thick`, `thicker`, `thickness`, `Thick`, `thinner` (includes antonym `thinner`).
+    *   `Giant`: `Giant`, `giant`, `giants`, `size`, `gigantic` (all related to large size).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized thesaurus or lexical relations tool focused on adjectives of physical dimension, weight, and complexity, and demonstrates extreme sensitivity to exact input string form.
+","The input strings are short, comprising common English adjectives (many comparatives/superlatives) exclusively describing physical dimensions, weight, or complexity, with variations in casing and morphology.","The function consistently maps each input adjective to a list of its direct synonyms, morphological variants (e.g., comparative, superlative, noun forms), or direct antonyms within the same semantic field, often including the input word itself, acting as a specialized thesaurus."

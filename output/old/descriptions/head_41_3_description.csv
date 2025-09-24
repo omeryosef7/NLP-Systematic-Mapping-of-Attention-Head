@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of common English contractions, conjunctions, pronouns, and articles. There are numerous instances of capitalization variations and duplicates.
+
+Analyzing the mappings reveals three dominant and highly consistent patterns:
+
+1.  **Contractions to Stylistic Variants (Dominant Pattern)**: All inputs that are common English contractions (e.g., ""'s"", ""'re"", ""'ve"", ""'m"", ""'"") consistently map to a list of other single-quote variants or symbols commonly used as apostrophes (e.g., `'`, `\'`, `´`, `ís`, `�`, `]`'`). This is a clear character-level transformation focusing on typographic alternatives.
+
+2.  **Conjunction 'or' to Logical Alternatives (Dominant Pattern)**: All inputs that are the conjunction 'or' (in various casings) consistently map to 'or', 'nor', and 'Alternatively'. This is a direct semantic/logical mapping, providing functional equivalents.
+
+3.  **Pronouns/Article to Related Variants (Dominant Pattern)**: Inputs that are pronouns ('His', 'her', 'his') map to their own casing/gender variants ('his', 'His', 'hers', 'her', 'HIS'). The definite article 'The' maps to its own casing variants and 'RandomRedditor', which is an odd outlier.
+
+4.  **Conjunction 'and' to Variants/Separator**: The conjunction 'and' maps to its own casing variants and then to a very long string of slashes, which acts as a visual separator or placeholder, an unusual but distinct pattern.
+
+5.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'or' vs 'Or' vs ' OR'; 'his' vs 'His') map to highly consistent or identical sets of outputs. This strongly indicates a normalization or consistent lookup based on the lemma, largely ignoring casing and exact instance nuances.
+
+In essence, the function categorizes inputs into contractions, conjunctions, and pronouns/articles, applying distinct, consistent, and mostly interpretable mapping rules for each.","The input strings are a mixed list of common English contractions, conjunctions, pronouns, and articles, with numerous variations in capitalization and duplicates.","The function consistently maps contractions to their typographic variants, the conjunction 'or' to its logical alternatives, pronouns to their casing/gender variants, and the conjunction 'and' to its variants plus a visual separator, demonstrating clear category-based mapping."

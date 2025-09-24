@@ -1,0 +1,14 @@
+{
+  "word_form_and_capitalization_variations": {
+    "Reasoning": "This mapping consistently provides different morphological forms (singular/plural) and capitalization variations of the input word itself, maintaining its core lexical identity.",
+    "Input strings": "These inputs are common English nouns, typically referring to animals, places, or objects.",
+    "Observed pattern": "The outputs are consistently alternative spellings, capitalizations, or singular/plural forms of the input word.",
+    "example": "birds -> bird"
+  },
+  "specific_noun_to_semantically_related_field": {
+    "Reasoning": "This mapping takes a specific noun as input and provides an output that is a closely related noun within the same semantic field, rather than just a morphological variation. It captures a conceptual connection within a defined domain.",
+    "Input strings": "These inputs are specific English nouns, representing a concrete item or activity.",
+    "Observed pattern": "The outputs are distinct nouns that are semantically connected to the input, often representing a broader category or a related entity/activity.",
+    "example": "Golf -> Park"
+  }
+}

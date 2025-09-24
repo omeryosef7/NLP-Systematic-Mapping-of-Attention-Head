@@ -1,0 +1,22 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively proper nouns (names of people, characters, places, organizations, or celestial bodies) and common nouns (e.g., 'Spear', 'Lion', 'diamond'). Many refer to specific franchises or thematic categories (e.g., 'Star Wars', 'animals', 'military'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Lion' vs 'lion', 'diamond' vs 'diamond') or are related forms/nicknames (e.g., 'Darth' vs 'Vader', 'Lucas' vs 'Luc'), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness, morphological variation, and self-reference within specific thematic/fictional/real-world categories**:
+
+1.  **Direct Self-Reference and Morphological Variants (Names & Specific Entities):** For *every single input string*, the output list overwhelmingly consists of direct morphological variations (e.g., shortened forms, different casings, plural forms), or very closely associated proper nouns (other characters, related names, real-world figures/places) within the same domain. The input word itself, or a variant of it, is almost always present multiple times in the output list.
+    *   `Lucas`: `Lucas`, `Luc`, `Lucia`, `Star` (Star Wars), `Poe` (character, possibly related to franchise or 'Luke Skywalker' - a common protagonist in Star Wars).
+    *   `Orion`: `Orion`, `Laurel`, `Arthur`, `Arthur`, `Lion` (other names, constellation/animal names).
+    *   `Oswald`: `Oswald`, `Oliver`, `Hugo`, `Castro`, `Solo` (other names, some historical).
+    *   `Guam`: `Guam`, `Okinawa`, `Fuj` (Fuji), `Okin`, `fu` (related Pacific islands/places).
+    *   `Vader`/`Darth`/`Jedi`: `Vader`, `Darth`, `STAR` (Star Wars), `lightsaber`, `Leia`, `Sith`, `Jedi`, `Obi` (all core Star Wars characters/concepts).
+    *   `Spear`: `Spear`, `spear`, `spears`, `Spears`, `Trident` (direct variants, related weapon).
+    *   `Mercury`: `Mercury`, `Merc`, `mercury`, `Merc`, `merc` (direct variants, chemical element, planet).
+    *   `Ranger`: `Ranger`, `Rangers`, `ranger`, `Paladin`, `Archer` (related roles/classes, often in fantasy/gaming).
+    *   `Lambert`: `Lambert`, `Sol`, `Marion`, `ARC`, `Byrne` (other names/fragments).
+    *   `Lion`: `Lion`, `lion`, `lions`, `Lions`, `Cecil` (direct variants, plural, specific lion name, sports team).
+    *   `Romero`: `Romero`, `Rom`, `Roma` (Rome), `Solo`, `Toro` (variants, other names/words).
+    *   `Marines`: `Marines`, `Marine`, `marines`, `marine`, `marine` (all direct variants).
+    *   `diamond`: `diamond`, `Diamond`, `Diamond`, `diamonds`, `iamond` (all direct variants).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized lexical knowledge base for proper nouns and common nouns, providing various morphological and casing forms, as well as lists of other closely associated proper nouns or category-specific terms within the same real-world or fictional domain, demonstrating extreme sensitivity to exact input string form.
+","The input strings are short, comprising proper nouns (names of people, characters, places, organizations, celestial bodies) and common nouns, with variations in casing and number.","The function consistently maps each input proper noun or common noun to a list of its direct morphological variants (e.g., shortened forms, singular/plural, different casings), or highly specific, closely associated entities (e.g., other characters, related names, real-world figures/places) within the same real-world or fictional domain, often including the input itself."

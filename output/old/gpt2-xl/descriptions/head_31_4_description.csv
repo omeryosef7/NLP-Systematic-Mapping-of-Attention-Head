@@ -1,0 +1,13 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are predominantly proper nouns or common nouns related to specific industries or activities: sports/gaming (FIFA, ESPN, NCAA, gamers, Xbox, Activision, athlete), technology/companies (Xbox, Microsoft, Apple), and education/film (university, universities, Students, filmmakers). There are duplicates with differing capitalization and leading spaces.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+1.  **Self-Inclusion and Variants:** In almost all cases, the input string itself (or a direct morphological/case variant, like singular/plural, different capitalization) is included in its output list. For example, 'gamers' maps to 'gamers', 'gamer', 'gaming'; 'athlete' maps to 'Athlet', 'athletes', 'Athletic'.
+2.  **Strong Semantic Association:** The outputs are consistently other nouns or terms that are highly and directly related to the input's domain or specific entity:
+    *   **Sports:** 'FIFA' maps to 'UEFA', 'Players'. 'ESPN' maps to 'Football', 'NCAA', 'NFL', 'basketball'.
+    *   **Gaming:** 'Xbox' maps to 'PlayStation', 'Kinect', 'Bungie'. 'Activision' maps to 'Bungie', 'Konami', 'Xbox'.
+    *   **Technology Companies:** 'Microsoft' maps to 'Cortana', 'Redmond'. 'Apple' maps to 'iCloud', 'iPhone', 'macOS'.
+    *   **Education:** 'university'/'universities'/'Students' map to 'campus', 'faculty', 'student'.
+    *   **Film:** 'filmmakers' maps to 'filmmaking', 'Cinema', 'studio', 'Film'.
+
+This pattern indicates a function that retrieves close semantic associates and morphological variants for the given input concept or entity.","The input strings are common nouns and proper nouns related to sports, gaming, technology companies, education, and film.","The function maps each input string to a list of five other strings that are either direct morphological/case variations of the input, or highly specific and closely semantically associated terms from the same domain or industry as the input concept/entity."

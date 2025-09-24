@@ -1,0 +1,21 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English prepositions and conjunctions, along with a contraction, and a single letter. A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'for' vs 'For' vs ' For' (not in this list), 'by' vs 'By', 'on' vs 'On') which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals two very strong and clear patterns:
+
+1.  **Preposition/Conjunction Mapping to Grammatical Collocations:** For inputs that are common prepositions or conjunctions, the output lists consistently feature nouns or other adverbs that typically follow the input to form a common phrase, or other related conjunctions/adverbs.
+    *   `or`: `depending`, `ES`, `thereof`, `altern`, `tty` (terms of choice or consequence).
+    *   `at`: `behest`, `intervals`, `expense`, `level`, `discretion` (common phrases with 'at').
+    *   `for`/`for`/`For`/`For`: All map to `purposes`, `sake`, `reasons`, `purpose` (common phrases with 'for').
+    *   `on`/`On`: `occasions`, `behalf`, `occasion`, `pretext`, `grounds`, `shoulders`, `basis` (common phrases with 'on').
+    *   `as`: `unfolded`, `atel`, `introdu`, `tick`, `usual` (terms related to manner or sequence).
+
+2.  **Case Sensitivity and Distinct Lists:** The explicit distinction in outputs for different casings of the same word (e.g., `for` vs `For`, `by` vs `By`, `on` vs `On`) is a fundamental aspect of the mapping function, even if the general *type* of output (grammatical collocations) is similar.
+
+3.  **Specific Inputs:**
+    *   `By`/`By`: `Producer`, `retreating`, `olson`, `Redditor`, `umbers`, `imaru`, `imoto`, `Burgess` (mix of nouns, names, verbs).
+    *   `S`: `Wick`, `TAM`, `Simulator`, `Lank`, `BAL` (fragments/abbreviations).
+    *   `'s`: `dar`, `gri`, `habit`, `AU`, `robe` (obscure fragments).
+    *   `-`: `Scare`, `OPLE`, `acters`, `rock`, `Fighters` (less clear).
+
+This function clearly operates by categorizing inputs and mapping them to a specific set of relevant grammatical completions or collocations. The high sensitivity to exact string form (including casing) is paramount.","The input strings are short, comprising common English prepositions and conjunctions, along with a contraction and a single letter, with variations in casing.","The function consistently maps common English prepositions and conjunctions to grammatical collocations (i.e., words that typically follow them in phrases) or related terms, demonstrating high sensitivity to the exact casing of the input string."

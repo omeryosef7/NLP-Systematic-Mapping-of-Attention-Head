@@ -1,0 +1,14 @@
+{
+  "initial_completion": {
+    "Reasoning": "The input is a single letter (capitalized or lowercase), often representing an initial or abbreviation. The outputs are consistently fragments or terms that complete well-known words, names, or common phrases that typically begin with that initial.",
+    "Input strings": "These inputs are single English letters, either capitalized or lowercase, or common abbreviations that function as single-letter prefixes.",
+    "Observed pattern": "The outputs are consistently word fragments or terms that combine with the input to form common proper nouns, technical terms, or well-known phrases.",
+    "example": "F -> ruary"
+  },
+  "prefix_suffix_completion": {
+    "Reasoning": "The input is a common two-letter English prefix (like 'st'). The outputs are consistently fragments that, when appended to the input, form recognizable English words, often completing a well-known term where the input acts as the starting component.",
+    "Input strings": "These inputs are common two-letter English prefixes.",
+    "Observed pattern": "The outputs are typically the concluding parts of longer English words that start with the given input prefix.",
+    "example": "st -> ggle"
+  }
+}

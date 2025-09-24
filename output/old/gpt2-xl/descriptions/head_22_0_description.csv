@@ -1,0 +1,23 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are primarily common English verbs (various forms, often participles), prepositions, and adverbs related to location, movement, or state (e.g., 'overlooking', 'follow', 'guarded', 'along', 'cleaning', 'renovated', 'disbanded', 'protecting', 'guarding', 'unsuspecting', 'outside', 'through', 'under'). There is also a word fragment ('renov'). A key textual observation is the presence of inputs that are identical except for casing (e.g., 'under' vs 'Under'), which consistently leads to slightly different output lists, highlighting the function's sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **semantic association with direct objects, locations, or related entities** that typically follow the input word:
+
+1.  **Verbs/Participles of Location/Observation:** Inputs like `overlooking`, `guarded`, `guarding`, `unsuspecting` consistently map to direct objects or places that would be observed/guarded or be unsuspected.
+    *   `overlooking`: `entrances`, `halls`, `courthouse`, `doorway`.
+    *   `guarded`/`guarding`: `temples`, `entrances`, `junction`, `Headquarters`, `embassies`, `treasure`.
+    *   `unsuspecting`: `passers`, `listeners`, `viewers`, `shoppers` (types of people).
+
+2.  **Verbs/Participles of Action/Change:** Inputs like `cleaning`, `renovated`, `disbanded`, `protecting` map to direct objects or entities that undergo these actions.
+    *   `cleaning`: `walls`, `notebooks`, `windshield`, `rails`, `container`.
+    *   `renovated`/`renov`: `buildings`, `rooms`, `factories`, `temples`, `chambers`, `headquarters`, `mosques` (types of structures).
+    *   `disbanded`: `clans`, `ranks`, `corps`, `Group`, `group` (types of organizations/groups).
+    *   `protecting`: `assets`, `toes`, `treasures`, `crops`.
+
+3.  **Prepositions/Adverbs of Location/Passage:** Inputs like `along`, `outside`, `through`, `under` consistently map to nouns that describe paths, boundaries, or states.
+    *   `along`: `pathways`, `corridors`, `fronts`, `aisle`.
+    *   `outside`: `confines`, `timeframe`, `vicinity`, `bounds`, `headquarters`.
+    *   `through`: `lens`, `portals`, `doorway`, `haze`, `Window`.
+    *   `under`/`Under`: `guise`, `ausp`, `heading`, `circumstances`, `constraints`.
+
+This is an exceptionally clear and consistently applied pattern across almost all inputs. The function appears to act as a highly specialized phrase completer, providing typical direct objects or contextual nouns that logically follow the input verb, participle, or preposition, with sensitivity to casing.","The input strings are short, comprising common English verbs (various forms, often participles), prepositions, and adverbs related to location, movement, or state, along with one word fragment, with variations in casing.","The function consistently maps each input verb, participle, or preposition to a list of typical direct objects, locations, or contextual nouns that logically follow it, serving as a phrase completer, and demonstrates sensitivity to the input's casing."

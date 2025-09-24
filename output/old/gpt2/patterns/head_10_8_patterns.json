@@ -1,0 +1,14 @@
+{
+  "word_form_and_case_variations": {
+    "Reasoning": "Input strings are common English words (conjunctions, prepositions, adverbs). The observed pattern is that the outputs are consistently the same word, but with different capitalization (upper, lower, title case) or occasional direct linguistic antonyms that maintain a similar part of speech (e.g., 'both' to 'neither').",
+    "Input strings": "Common English function words or simple adverbs.",
+    "Observed pattern": "Outputs are the exact input word in various casing, or a very closely related linguistic form, often an antonym of the same type.",
+    "example": "but -> BUT"
+  },
+  "symbol_and_punctuation_transformations": {
+    "Reasoning": "Input strings are punctuation marks or non-alphanumeric symbols. The observed pattern is that outputs are variations of the input symbol, combinations with other punctuation, or related special characters, often preserving visual similarity or functional context.",
+    "Input strings": "Punctuation marks or special symbols.",
+    "Observed pattern": "Outputs are visually or functionally similar punctuation marks or symbols, frequently including the input itself or variations thereof.",
+    "example": "– -> —"
+  }
+}

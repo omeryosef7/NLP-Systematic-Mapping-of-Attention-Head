@@ -1,0 +1,23 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively proper nouns, primarily common English given names (e.g., 'Nora', 'Bonnie', 'Pete', 'Kat', 'Nic', 'Danny', 'Coco', 'Tanner', 'Bender', 'Blake', 'Norm', 'Tommy', 'Jason', 'Randy'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Kat' vs 'Kat', 'Norm' vs 'Norm') or are related short forms/nicknames (e.g., 'Nic' for 'Nicholas', 'Kat' for 'Katherine', 'Norm' for 'Norman'), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct morphological and lexical variation within the family of proper names, with strong self-reference and related names**:
+
+1.  **Direct Self-Reference and Morphological Variants:** For *every single input string*, the output list overwhelmingly consists of direct morphological variations (e.g., shorter/longer forms, different casings) of the input name, or very closely associated common given names. The input name itself, or a variant of it, is almost always present multiple times in the output list.
+    *   `Nora`: `Nora`, `Ren`, `Ren`, `Bonnie`, `Penny` (direct variant, and other common names).
+    *   `Bonnie`: `Bonnie`, `Bon`, `bob`, `Ronnie`, `Jackie` (direct variants and related names).
+    *   `Pete`: `Pete`, `Peter`, `Peter`, `PET`, `Vic` (direct variants, related name, abbreviation).
+    *   `Kat`/`Kat`: `Kat`, `Kat`, `kat`, `Katy`, `Kate` (direct variants).
+    *   `Nic`: `Nic`, `Nic`, `nic`, `nic`, `Nickel` (direct variants, related).
+    *   `Danny`: `Danny`, `Danny`, `Tommy`, `Jake`, `Jake` (direct variants, other common names).
+    *   `Coco`: `Coco`, `Joey`, `Velvet`, `Penny`, `Roc` (direct variant, other common names).
+    *   `Tanner`: `Tanner`, `Tan`, `Megan`, `Kyle`, `Dylan` (direct variants, other common names).
+    *   `Bender`: `Bot`, `Bot`, `Bender`, `Beth`, `Feb` (direct variant, abbreviations, other names).
+    *   `Blake`: `Blake`, `Blake`, `Ren`, `Weiss`, `Jaune` (direct variants, other names).
+    *   `Norm`: `Norm`, `Norm`, `norm`, `Norman`, `norm` (direct variants).
+    *   `Tommy`: `Tommy`, `tom`, `Danny`, `Tom`, `Marty` (direct variants, other common names).
+    *   `Jason`: `Jason`, `Jason`, `Jar`, `hex`, `Jar` (direct variants, fragments).
+    *   `Randy`: `Randy`, `Jason`, `RON`, `Jason`, `andy` (direct variants, other common names).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized lexical knowledge base for given names and nicknames, providing various morphological and casing forms, as well as lists of other closely associated or phonetically similar proper names, demonstrating extreme sensitivity to exact input string form.
+","The input strings are short, comprising exclusively common English given names or their shortened forms, with variations in casing.","The function consistently maps each input given name or nickname to a list of its direct morphological variants (e.g., shortened forms, different casings), or other closely associated or phonetically similar common given names, often including the input name itself multiple times, acting as a specialized name thesaurus."

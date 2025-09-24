@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English adjectives or nouns, all semantically related to **sequence, order, or time** (e.g., 'final', 'next', 'last', 'future', 'fourth'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'final' vs 'Final' vs 'FINAL', 'next' vs 'Next' vs 'NEXT', 'last' vs 'last') or morphological variations (e.g., 'final' vs 'finale'), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness and morphological/casing variation, with overwhelming self-reference**:
+
+1.  **Dominant Recurrence of Input Word/Variants:** For *every single input string*, the output list overwhelmingly consists of different casings of the input word itself, or very close morphological variants (e.g., noun form for adjective, or vice-versa). The input word itself is almost always present multiple times in the output list.
+    *   `final`/`Final`/`finale`/`Final`/`FINAL`: All map extensively to `final`, `final`, `Final`, `Final`, `FINAL`.
+    *   `next`/`next`/`NEXT`/`Next`/`Next`: All map extensively to `next`, `next`, `Next`, `NEXT`, `Next`.
+    *   `last`/`last`: `last`, `last`, `LAST`, `Last`, `Last`.
+
+2.  **Semantic Grouping:** Inputs semantically related to 'end' or 'next' map to various forms of those words. Inputs denoting ordinal position map to other ordinal positions.
+    *   `future`: `future`, `future`, `Future`, `Future`, `next` (related temporal term).
+    *   `fourth`: `fourth`, `fifth`, `sixth`, `third`, `seventh` (other ordinal numbers).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized lexical knowledge base focused on words describing sequence, order, or time, and demonstrates extreme sensitivity to exact input string form (including casing and minor morphological variations).
+","The input strings are short, comprising common English adjectives or nouns exclusively related to sequence, order, or time, with significant variations in casing and morphology.","The function consistently maps each input string to a list of its direct morphological variants (e.g., different casings, noun/adjective forms) or very closely related terms indicating sequence or order, often including the input word itself multiple times, acting as a specialized lexical variation generator."

@@ -1,0 +1,34 @@
+============================================================
+MATRIX_A VALIDATION ANALYSIS SUMMARY
+============================================================
+
+BASIC STATISTICS:
+  Matrix type: MATRIX_A (token coverage)
+  Score threshold: 0.2
+  Total attention heads: 365
+  Heads with good clusters: 148
+  Heads with no good clusters: 217
+  Max clusters per head: 12
+
+TOP 10 PERFORMING HEADS:
+   1. L 2H24 - 12 clusters, avg score: 0.2638
+   2. L26H23 - 10 clusters, avg score: 0.3055
+   3. L 3H20 - 10 clusters, avg score: 0.2539
+   4. L23H16 - 10 clusters, avg score: 0.2527
+   5. L 2H17 -  9 clusters, avg score: 0.3163
+   6. L26H18 -  9 clusters, avg score: 0.2443
+   7. L35H 5 -  8 clusters, avg score: 0.3005
+   8. L 3H 2 -  8 clusters, avg score: 0.3005
+   9. L 9H18 -  8 clusters, avg score: 0.3005
+  10. L 3H13 -  8 clusters, avg score: 0.2551
+
+METHOD PERFORMANCE:
+  threshold__overlap_false__thr_0.50: 17 clusters, avg score: 0.1552
+  threshold__overlap_true__thr_0.50: 28 clusters, avg score: 0.1290
+  threshold__overlap_true__thr_0.25: 88 clusters, avg score: 0.1159
+  threshold__overlap_false__thr_0.35: 25 clusters, avg score: 0.0612
+  threshold__overlap_false__thr_0.25: 23 clusters, avg score: 0.0387
+  threshold__overlap_true__thr_0.35: 0 clusters, avg score: 0.0000
+
+SPECIALIZATION BY CATEGORY:
+  Punctuation: 148 specialized heads

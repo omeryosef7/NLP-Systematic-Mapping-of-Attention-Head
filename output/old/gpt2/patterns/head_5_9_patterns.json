@@ -1,0 +1,14 @@
+{
+  "information_access_or_impact": {
+    "Reasoning": "Inputs are verbs or concepts related to how information is received, processed, or influences. The outputs are terms consistently associated with sources of information, research, or technological platforms for knowledge dissemination.",
+    "Input strings": "Verbs or nouns indicating reception, communication, or influence of information.",
+    "Observed pattern": "Outputs are terms related to information sources (e.g., 'Reviewer', 'cyclopedia', 'Wiki') or technology platforms (e.g., 'linux', 'earch').",
+    "example": "influences -> Wiki"
+  },
+  "fragmented_id_mapping": {
+    "Reasoning": "A broad range of input words, often verbs of perception or adverbs of manner, consistently includes a specific set of short, often non-English-sounding, fragmented strings (e.g., 'rican', 'kees', 'rious', 'ogun') among their outputs. These outputs appear to function as arbitrary identifiers or internal tags.",
+    "Input strings": "Verbs or adverbs associated with perception, thought, or suddenness.",
+    "Observed pattern": "Outputs repeatedly feature distinctive, fragmented, and seemingly arbitrary strings, suggesting an underlying system of internal IDs or labels.",
+    "example": "guessing -> kees"
+  }
+}

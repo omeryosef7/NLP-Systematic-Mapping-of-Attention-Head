@@ -1,0 +1,8 @@
+{
+  "numerical_variations_mapping": {
+    "Reasoning": "All input strings are integers. The outputs for each input are consistently a list of other integers that are numerically close to the input, often including the input number itself and values within a small range of deviation.",
+    "Input strings": "Integers representing numerical values.",
+    "Observed pattern": "Outputs are other integers that are numerically proximate to the input, frequently including the input itself or values with small increments/decrements, or variations preserving some digits.",
+    "example": "45 -> 44"
+  }
+}

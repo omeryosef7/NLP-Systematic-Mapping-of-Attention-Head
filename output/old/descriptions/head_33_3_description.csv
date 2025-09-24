@@ -1,0 +1,10 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively various punctuation marks and their combinations, primarily dashes, exclamation marks, and some quote marks. There are numerous instances of duplicates and slight stylistic variations (e.g., '-', '–', '—').
+
+Analyzing the mappings reveals two dominant and highly distinct patterns:
+
+1.  **Exclamation Marks to Other Exclamation Marks (Dominant Pattern)**: All inputs that are exclamation marks or combinations thereof (e.g., '!', '!!', '!)', '!!!', '!,', '!', '!,') consistently map to lists composed exclusively of other exclamation marks or their combinations, often including quotation marks or parentheses. This is a very strong and direct character-level transformation focusing on expressing emphasis or surprise.
+
+2.  **Dashes to Abstract/Arbitrary Terms (Dominant Pattern)**: All inputs that are dashes or hyphens (e.g., '-', '–', '--', '—', ' –', ' --', '—') consistently map to lists of seemingly arbitrary words, word fragments, and sometimes numbers, that bear no clear semantic or direct textual relationship to the dash itself. Examples include 'advertisement', 'Photograph', 'ghazi', 'aple', 'TBA', 'Meanwhile', 'ット', 'i-oxide', 'iterranean', 'oshop'. This suggests a placeholder or a rule for these specific characters that is non-semantic.
+
+3.  **Consistency Across Duplicates/Variants**: While inputs that are identical (e.g., '!' vs ' !') or nearly identical ('–' vs ' –') share outputs, the overall set of output words for dashes is distinct from that for exclamation marks. This indicates distinct mapping rules based on the primary character type of the input.","The input strings are exclusively various punctuation marks and their combinations, primarily dashes and exclamation marks, with duplicates and stylistic variations.","The function consistently maps exclamation mark inputs to other exclamation marks or their combinations, while inputs that are dashes or hyphens consistently map to arbitrary sets of words, word fragments, and numbers that bear no clear semantic relationship to the dash itself."

@@ -1,0 +1,1930 @@
+{
+  "word_to_diverse_identifiers": [
+    [
+      "label",
+      "GHS07"
+    ],
+    [
+      "identity",
+      "RSA-2048"
+    ],
+    [
+      "alias",
+      "Zephyr"
+    ],
+    [
+      "code",
+      "HTTP/3"
+    ],
+    [
+      "mark",
+      "®"
+    ],
+    [
+      "tag",
+      "JPEG"
+    ],
+    [
+      "signature",
+      "PGP-Key"
+    ],
+    [
+      "key",
+      "API-Key"
+    ],
+    [
+      "id",
+      "UUID"
+    ],
+    [
+      "designation",
+      "Project Chimera"
+    ],
+    [
+      "symbol",
+      "Ω"
+    ],
+    [
+      "token",
+      "OAuth2"
+    ],
+    [
+      "attribute",
+      "IPv6"
+    ],
+    [
+      "descriptor",
+      "CSS Selector"
+    ],
+    [
+      "specimen",
+      "Type-A"
+    ],
+    [
+      "concept",
+      "NULL"
+    ],
+    [
+      "category",
+      "Category: A"
+    ],
+    [
+      "type",
+      "JSON"
+    ],
+    [
+      "moniker",
+      "Codename: Phoenix"
+    ],
+    [
+      "appellation",
+      "Pseudonym X"
+    ],
+    [
+      "name",
+      "Diesel"
+    ],
+    [
+      "designation",
+      "Project Aurora"
+    ],
+    [
+      "alias",
+      "Ghost"
+    ],
+    [
+      "code",
+      "ASCII 10"
+    ],
+    [
+      "mark",
+      "™"
+    ],
+    [
+      "tag",
+      "HTML Div"
+    ],
+    [
+      "signature",
+      "MD5SUM"
+    ],
+    [
+      "key",
+      "AES-256"
+    ],
+    [
+      "id",
+      "MAC Address"
+    ],
+    [
+      "symbol",
+      "§"
+    ],
+    [
+      "token",
+      "JWT"
+    ],
+    [
+      "attribute",
+      "URL Parameter"
+    ],
+    [
+      "descriptor",
+      "Regex Pattern"
+    ],
+    [
+      "specimen",
+      "Sample Beta"
+    ],
+    [
+      "concept",
+      "UNDEFINED"
+    ],
+    [
+      "category",
+      "Tier 3"
+    ],
+    [
+      "type",
+      "XML"
+    ],
+    [
+      "moniker",
+      "Unit 731"
+    ],
+    [
+      "appellation",
+      "Alias Smith"
+    ],
+    [
+      "label",
+      "Barcode 128"
+    ],
+    [
+      "identity",
+      "SSH Fingerprint"
+    ],
+    [
+      "alias",
+      "Shadow"
+    ],
+    [
+      "code",
+      "Error 404"
+    ],
+    [
+      "mark",
+      "©"
+    ],
+    [
+      "tag",
+      "CSS Class"
+    ],
+    [
+      "signature",
+      "Blockchain Hash"
+    ],
+    [
+      "key",
+      "Public Key"
+    ],
+    [
+      "id",
+      "Device ID"
+    ],
+    [
+      "symbol",
+      "∞"
+    ],
+    [
+      "token",
+      "API Token"
+    ],
+    [
+      "attribute",
+      "HTTP Header"
+    ],
+    [
+      "descriptor",
+      "JSON Schema"
+    ],
+    [
+      "specimen",
+      "Group Charlie"
+    ],
+    [
+      "concept",
+      "NaN"
+    ],
+    [
+      "category",
+      "Alpha Class"
+    ],
+    [
+      "type",
+      "CSV"
+    ],
+    [
+      "moniker",
+      "Project X-Ray"
+    ],
+    [
+      "appellation",
+      "Nom de Guerre"
+    ],
+    [
+      "label",
+      "ISBN 978"
+    ],
+    [
+      "identity",
+      "OAuth ID"
+    ],
+    [
+      "alias",
+      "Viper"
+    ],
+    [
+      "code",
+      "Hex #FF00FF"
+    ],
+    [
+      "mark",
+      "€"
+    ],
+    [
+      "tag",
+      "XML Element"
+    ],
+    [
+      "signature",
+      "Digital Cert"
+    ],
+    [
+      "key",
+      "Private Key"
+    ],
+    [
+      "id",
+      "Network ID"
+    ],
+    [
+      "symbol",
+      "π"
+    ],
+    [
+      "token",
+      "Session ID"
+    ],
+    [
+      "attribute",
+      "Meta Tag"
+    ],
+    [
+      "descriptor",
+      "GraphQL Query"
+    ],
+    [
+      "specimen",
+      "Case Delta"
+    ],
+    [
+      "concept",
+      "NIL"
+    ],
+    [
+      "category",
+      "Beta Group"
+    ],
+    [
+      "type",
+      "PDF"
+    ],
+    [
+      "moniker",
+      "Unit Omega"
+    ],
+    [
+      "appellation",
+      "Moniker 7"
+    ],
+    [
+      "label",
+      "EAN-13"
+    ],
+    [
+      "identity",
+      "Client ID"
+    ],
+    [
+      "alias",
+      "Phantom"
+    ],
+    [
+      "code",
+      "QR Code"
+    ],
+    [
+      "mark",
+      "₤"
+    ],
+    [
+      "tag",
+      "SQL Table"
+    ],
+    [
+      "signature",
+      "GPG Key"
+    ],
+    [
+      "key",
+      "Master Key"
+    ],
+    [
+      "id",
+      "Process ID"
+    ],
+    [
+      "symbol",
+      "∆"
+    ],
+    [
+      "token",
+      "CSRF Token"
+    ],
+    [
+      "attribute",
+      "Cookie Value"
+    ],
+    [
+      "descriptor",
+      "XPath Query"
+    ],
+    [
+      "specimen",
+      "Lot Epsilon"
+    ],
+    [
+      "concept",
+      "VOID"
+    ],
+    [
+      "category",
+      "Gamma Unit"
+    ],
+    [
+      "type",
+      "GIF"
+    ],
+    [
+      "moniker",
+      "Ghost Protocol"
+    ],
+    [
+      "appellation",
+      "Incognito"
+    ],
+    [
+      "label",
+      "SKU 456"
+    ],
+    [
+      "identity",
+      "API Secret"
+    ],
+    [
+      "alias",
+      "Specter"
+    ],
+    [
+      "code",
+      "IP Address"
+    ],
+    [
+      "mark",
+      "¥"
+    ],
+    [
+      "tag",
+      "REST Endpoint"
+    ],
+    [
+      "signature",
+      "JWT Signature"
+    ],
+    [
+      "key",
+      "Encryption Key"
+    ],
+    [
+      "id",
+      "Session ID"
+    ],
+    [
+      "symbol",
+      "Σ"
+    ],
+    [
+      "token",
+      "Access Token"
+    ],
+    [
+      "attribute",
+      "User Agent"
+    ],
+    [
+      "descriptor",
+      "WSDL Definition"
+    ],
+    [
+      "specimen",
+      "Batch Zeta"
+    ],
+    [
+      "concept",
+      "[REDACTED]"
+    ],
+    [
+      "category",
+      "Delta Team"
+    ],
+    [
+      "type",
+      "MP3"
+    ],
+    [
+      "moniker",
+      "Operation Sentinel"
+    ],
+    [
+      "appellation",
+      "Handle Cobra"
+    ],
+    [
+      "label",
+      "UPC A"
+    ],
+    [
+      "identity",
+      "Device Cert"
+    ],
+    [
+      "alias",
+      "Wraith"
+    ],
+    [
+      "code",
+      "Checksum"
+    ],
+    [
+      "mark",
+      "¿"
+    ],
+    [
+      "tag",
+      "SOAP Action"
+    ],
+    [
+      "signature",
+      "SHA-256"
+    ],
+    [
+      "key",
+      "Decryption Key"
+    ],
+    [
+      "id",
+      "Trans ID"
+    ],
+    [
+      "symbol",
+      "∞"
+    ],
+    [
+      "token",
+      "Refresh Token"
+    ],
+    [
+      "attribute",
+      "Referrer URL"
+    ],
+    [
+      "descriptor",
+      "RFC Spec"
+    ],
+    [
+      "specimen",
+      "Unit Eta"
+    ],
+    [
+      "concept",
+      "N/A"
+    ],
+    [
+      "category",
+      "Epsilon Squad"
+    ],
+    [
+      "type",
+      "MP4"
+    ],
+    [
+      "moniker",
+      "Project Manticore"
+    ],
+    [
+      "appellation",
+      "The Chameleon"
+    ],
+    [
+      "label",
+      "VIN Decoder"
+    ],
+    [
+      "identity",
+      "SSN"
+    ],
+    [
+      "alias",
+      "Nomad"
+    ],
+    [
+      "code",
+      "MD5 Hash"
+    ],
+    [
+      "mark",
+      "¡"
+    ],
+    [
+      "tag",
+      "HTML Meta"
+    ],
+    [
+      "signature",
+      "Digital Signature"
+    ],
+    [
+      "key",
+      "Symmetric Key"
+    ],
+    [
+      "id",
+      "Request ID"
+    ],
+    [
+      "symbol",
+      "℗"
+    ],
+    [
+      "token",
+      "Authorization Code"
+    ],
+    [
+      "attribute",
+      "Content Type"
+    ],
+    [
+      "descriptor",
+      "Swagger Def"
+    ],
+    [
+      "specimen",
+      "Group Theta"
+    ],
+    [
+      "concept",
+      "ERROR"
+    ],
+    [
+      "category",
+      "Zeta Force"
+    ],
+    [
+      "type",
+      "WAV"
+    ],
+    [
+      "moniker",
+      "Op. Condor"
+    ],
+    [
+      "appellation",
+      "Mr. X"
+    ],
+    [
+      "label",
+      "GTIN"
+    ],
+    [
+      "identity",
+      "DID (Decentralized ID)"
+    ],
+    [
+      "alias",
+      "The Whisperer"
+    ],
+    [
+      "code",
+      "HTTP Method"
+    ],
+    [
+      "mark",
+      "℗"
+    ],
+    [
+      "tag",
+      "JSON Property"
+    ],
+    [
+      "signature",
+      "ECC Signature"
+    ],
+    [
+      "key",
+      "HMAC Key"
+    ],
+    [
+      "id",
+      "Correlation ID"
+    ],
+    [
+      "symbol",
+      "₯"
+    ],
+    [
+      "token",
+      "Nonce"
+    ],
+    [
+      "attribute",
+      "Query String"
+    ],
+    [
+      "descriptor",
+      "API Contract"
+    ],
+    [
+      "specimen",
+      "Batch Iota"
+    ],
+    [
+      "concept",
+      "MISSING"
+    ],
+    [
+      "category",
+      "Lambda Team"
+    ],
+    [
+      "type",
+      "FLAC"
+    ],
+    [
+      "moniker",
+      "Project Hydra"
+    ],
+    [
+      "appellation",
+      "The Phantom"
+    ],
+    [
+      "label",
+      "LOT Number"
+    ],
+    [
+      "identity",
+      "Fingerprint Hash"
+    ],
+    [
+      "alias",
+      "Ghost"
+    ],
+    [
+      "code",
+      "Port 8080"
+    ],
+    [
+      "mark",
+      "™"
+    ],
+    [
+      "tag",
+      "CSS Pseudo-class"
+    ],
+    [
+      "signature",
+      "X.509 Cert"
+    ],
+    [
+      "key",
+      "Derived Key"
+    ],
+    [
+      "id",
+      "Workflow ID"
+    ],
+    [
+      "symbol",
+      "∆"
+    ],
+    [
+      "token",
+      "CAPTCHA"
+    ],
+    [
+      "attribute",
+      "Response Code"
+    ],
+    [
+      "descriptor",
+      "OpenAPI Spec"
+    ],
+    [
+      "specimen",
+      "Unit Kappa"
+    ],
+    [
+      "concept",
+      "UNKNOWN"
+    ],
+    [
+      "category",
+      "Mu Squad"
+    ],
+    [
+      "type",
+      "TXT"
+    ],
+    [
+      "moniker",
+      "Mission Nightingale"
+    ],
+    [
+      "appellation",
+      "The Seeker"
+    ],
+    [
+      "label",
+      "Asset ID"
+    ],
+    [
+      "identity",
+      "Biometric ID"
+    ],
+    [
+      "alias",
+      "Cipher"
+    ],
+    [
+      "code",
+      "Regex Anchor"
+    ],
+    [
+      "mark",
+      "©"
+    ],
+    [
+      "tag",
+      "URL Segment"
+    ],
+    [
+      "signature",
+      "Merkle Tree Hash"
+    ],
+    [
+      "key",
+      "Session Key"
+    ],
+    [
+      "id",
+      "Transaction Hash"
+    ],
+    [
+      "symbol",
+      "Ω"
+    ],
+    [
+      "token",
+      "Verification Code"
+    ],
+    [
+      "attribute",
+      "Request Body"
+    ],
+    [
+      "descriptor",
+      "Data Model"
+    ],
+    [
+      "specimen",
+      "Group Lambda"
+    ],
+    [
+      "concept",
+      "PENDING"
+    ],
+    [
+      "category",
+      "Nu Division"
+    ],
+    [
+      "type",
+      "HTML"
+    ],
+    [
+      "moniker",
+      "Project Overlord"
+    ],
+    [
+      "appellation",
+      "The Watcher"
+    ],
+    [
+      "label",
+      "Part Number"
+    ],
+    [
+      "identity",
+      "Device Fingerprint"
+    ],
+    [
+      "alias",
+      "Prowler"
+    ],
+    [
+      "code",
+      "Subnet Mask"
+    ],
+    [
+      "mark",
+      "®"
+    ],
+    [
+      "tag",
+      "Route Name"
+    ],
+    [
+      "signature",
+      "File Hash"
+    ],
+    [
+      "key",
+      "Recovery Key"
+    ],
+    [
+      "id",
+      "Block Hash"
+    ],
+    [
+      "symbol",
+      "§"
+    ],
+    [
+      "token",
+      "Secret Key"
+    ],
+    [
+      "attribute",
+      "User ID"
+    ],
+    [
+      "descriptor",
+      "Schema Def"
+    ],
+    [
+      "specimen",
+      "Unit Mu"
+    ],
+    [
+      "concept",
+      "INVALID"
+    ],
+    [
+      "category",
+      "Xi Group"
+    ],
+    [
+      "type",
+      "CSS"
+    ],
+    [
+      "moniker",
+      "Task Force 141"
+    ],
+    [
+      "appellation",
+      "Agent 007"
+    ]
+  ],
+  "word_to_specific_acronyms_and_names": [
+    [
+      "analyze",
+      "CERN"
+    ],
+    [
+      "observe",
+      "Hubble"
+    ],
+    [
+      "evaluate",
+      "ISO 9001"
+    ],
+    [
+      "assess",
+      "Moody's"
+    ],
+    [
+      "report",
+      "UN Report"
+    ],
+    [
+      "study",
+      "FermiLab"
+    ],
+    [
+      "examine",
+      "FDA"
+    ],
+    [
+      "check",
+      "Interpol"
+    ],
+    [
+      "inspect",
+      "OSHA"
+    ],
+    [
+      "verify",
+      "Blockchain"
+    ],
+    [
+      "confirm",
+      "NATO"
+    ],
+    [
+      "process",
+      "AWS Lambda"
+    ],
+    [
+      "develop",
+      "Google X"
+    ],
+    [
+      "create",
+      "Project Manhattan"
+    ],
+    [
+      "manage",
+      "PMI"
+    ],
+    [
+      "control",
+      "NASA Mission Control"
+    ],
+    [
+      "guide",
+      "GPS"
+    ],
+    [
+      "monitor",
+      "NSA PRISM"
+    ],
+    [
+      "produce",
+      "Boeing"
+    ],
+    [
+      "launch",
+      "SpaceX Falcon"
+    ],
+    [
+      "deploy",
+      "Kubernetes"
+    ],
+    [
+      "project",
+      "Project Gemini"
+    ],
+    [
+      "mission",
+      "Apollo 11"
+    ],
+    [
+      "operation",
+      "Operation Overlord"
+    ],
+    [
+      "initiative",
+      "Belt and Road"
+    ],
+    [
+      "program",
+      "SETI"
+    ],
+    [
+      "plan",
+      "Five-Year Plan"
+    ],
+    [
+      "strategy",
+      "Sun Tzu"
+    ],
+    [
+      "research",
+      "MIT Lab"
+    ],
+    [
+      "discovery",
+      "Higgs Boson"
+    ],
+    [
+      "finding",
+      "Rosetta Stone"
+    ],
+    [
+      "outcome",
+      "Kyoto Protocol"
+    ],
+    [
+      "result",
+      "Treaty of Versailles"
+    ],
+    [
+      "conclusion",
+      "Magna Carta"
+    ],
+    [
+      "summary",
+      "Executive Order"
+    ],
+    [
+      "review",
+      "NSA"
+    ],
+    [
+      "action",
+      "UN Security Council"
+    ],
+    [
+      "advice",
+      "WHO Guidance"
+    ],
+    [
+      "audit",
+      "Deloitte"
+    ],
+    [
+      "brief",
+      "Pentagon Briefing"
+    ],
+    [
+      "campaign",
+      "Project Blue Book"
+    ],
+    [
+      "checkup",
+      "Mayo Clinic"
+    ],
+    [
+      "conduct",
+      "FBI Investigation"
+    ],
+    [
+      "decision",
+      "Supreme Court"
+    ],
+    [
+      "dialogue",
+      "Davos Forum"
+    ],
+    [
+      "direction",
+      "White House"
+    ],
+    [
+      "directive",
+      "EU Directive"
+    ],
+    [
+      "disseminate",
+      "Reuters"
+    ],
+    [
+      "drive",
+      "Tesla"
+    ],
+    [
+      "execute",
+      "DARPA"
+    ],
+    [
+      "expedition",
+      "Voyager 1"
+    ],
+    [
+      "experiment",
+      "LHC"
+    ],
+    [
+      "forum",
+      "World Economic Forum"
+    ],
+    [
+      "guidance",
+      "CDC"
+    ],
+    [
+      "implement",
+      "Microsoft Azure"
+    ],
+    [
+      "improve",
+      "Lean Six Sigma"
+    ],
+    [
+      "initiate",
+      "Apollo Program"
+    ],
+    [
+      "investigate",
+      "Scotland Yard"
+    ],
+    [
+      "judgment",
+      "International Court of Justice"
+    ],
+    [
+      "lead",
+      "General Motors"
+    ],
+    [
+      "mandate",
+      "UN Resolution"
+    ],
+    [
+      "meet",
+      "G7 Summit"
+    ],
+    [
+      "negotiate",
+      "WTO"
+    ],
+    [
+      "observe",
+      "ESA Rosetta"
+    ],
+    [
+      "oversight",
+      "GAO"
+    ],
+    [
+      "perform",
+      "Cirque du Soleil"
+    ],
+    [
+      "plan",
+      "Manhattan Project"
+    ],
+    [
+      "prepare",
+      "FEMA"
+    ],
+    [
+      "preside",
+      "UN General Assembly"
+    ],
+    [
+      "proceed",
+      "Court of Arbitration for Sport"
+    ],
+    [
+      "progress",
+      "Silicon Valley"
+    ],
+    [
+      "promote",
+      "UNESCO"
+    ],
+    [
+      "protect",
+      "Greenpeace"
+    ],
+    [
+      "provide",
+      "Red Cross"
+    ],
+    [
+      "publish",
+      "Nature Journal"
+    ],
+    [
+      "pursue",
+      "NASA Artemis"
+    ],
+    [
+      "question",
+      "Wikileaks"
+    ],
+    [
+      "report",
+      "IMF Report"
+    ],
+    [
+      "resolve",
+      "Doha Round"
+    ],
+    [
+      "respond",
+      "FEMA"
+    ],
+    [
+      "restructure",
+      "IBM"
+    ],
+    [
+      "reveal",
+      "Panama Papers"
+    ],
+    [
+      "sanction",
+      "UN Sanctions"
+    ],
+    [
+      "schedule",
+      "ISS Crew Schedule"
+    ],
+    [
+      "search",
+      "Google"
+    ],
+    [
+      "secure",
+      "NATO Command"
+    ],
+    [
+      "select",
+      "Nobel Committee"
+    ],
+    [
+      "send",
+      "DHL"
+    ],
+    [
+      "settle",
+      "World Bank"
+    ],
+    [
+      "shape",
+      " Davos"
+    ],
+    [
+      "show",
+      "Sistine Chapel"
+    ],
+    [
+      "steer",
+      "Federal Reserve"
+    ],
+    [
+      "supervise",
+      "SEC"
+    ],
+    [
+      "support",
+      "UNICEF"
+    ],
+    [
+      "target",
+      "Mars Rover"
+    ],
+    [
+      "task",
+      "Task Force 77"
+    ],
+    [
+      "test",
+      "CERN LHC"
+    ],
+    [
+      "track",
+      "Google Analytics"
+    ],
+    [
+      "transform",
+      "Digital Revolution"
+    ],
+    [
+      "undertake",
+      "Project Starlink"
+    ],
+    [
+      "unveil",
+      "Apple Event"
+    ],
+    [
+      "update",
+      "Windows Update"
+    ],
+    [
+      "validate",
+      "Turing Test"
+    ],
+    [
+      "view",
+      "Google Maps"
+    ],
+    [
+      "visit",
+      "White House"
+    ],
+    [
+      "watch",
+      "NORAD"
+    ],
+    [
+      "work",
+      "Boeing Plant"
+    ],
+    [
+      "write",
+      "Oxford Dictionary"
+    ],
+    [
+      "yield",
+      "Harvest Moon"
+    ],
+    [
+      "zone",
+      "Area 51"
+    ],
+    [
+      "drive",
+      "FORD"
+    ],
+    [
+      "fly",
+      "Airbus"
+    ],
+    [
+      "sail",
+      "Titanic"
+    ],
+    [
+      "explore",
+      "Columbus"
+    ],
+    [
+      "build",
+      "Eiffel Tower"
+    ],
+    [
+      "defend",
+      "Pentagon"
+    ],
+    [
+      "educate",
+      "Harvard"
+    ],
+    [
+      "discover",
+      "DNA"
+    ],
+    [
+      "treat",
+      "Pfizer"
+    ],
+    [
+      "govern",
+      "Capitol Hill"
+    ],
+    [
+      "innovate",
+      "SpaceX"
+    ],
+    [
+      "invent",
+      "Edison"
+    ],
+    [
+      "lead",
+      "IBM"
+    ],
+    [
+      "research",
+      "Bell Labs"
+    ],
+    [
+      "secure",
+      "Fort Knox"
+    ],
+    [
+      "trade",
+      "Wall Street"
+    ],
+    [
+      "communicate",
+      "Skype"
+    ],
+    [
+      "connect",
+      "Facebook"
+    ],
+    [
+      "shop",
+      "Amazon"
+    ],
+    [
+      "stream",
+      "Netflix"
+    ],
+    [
+      "listen",
+      "Spotify"
+    ],
+    [
+      "search",
+      "Google"
+    ],
+    [
+      "navigate",
+      "Waze"
+    ],
+    [
+      "pay",
+      "PayPal"
+    ],
+    [
+      "design",
+      "Autodesk"
+    ],
+    [
+      "analyze",
+      "Palantir"
+    ],
+    [
+      "train",
+      "NFL Combine"
+    ],
+    [
+      "compete",
+      "Olympics"
+    ],
+    [
+      "produce",
+      "Disney Studios"
+    ],
+    [
+      "distribute",
+      "Coca-Cola"
+    ],
+    [
+      "regulate",
+      "EPA"
+    ],
+    [
+      "advise",
+      "McKinsey"
+    ],
+    [
+      "consult",
+      "Accenture"
+    ],
+    [
+      "protect",
+      "UNHCR"
+    ],
+    [
+      "aid",
+      "UNICEF"
+    ],
+    [
+      "sustain",
+      "Greenpeace"
+    ],
+    [
+      "operate",
+      "Trans-Siberian Railway"
+    ],
+    [
+      "transport",
+      "Panama Canal"
+    ],
+    [
+      "mine",
+      "Bingham Canyon"
+    ],
+    [
+      "farm",
+      "Iowa Corn Belt"
+    ],
+    [
+      "construct",
+      "Burj Khalifa"
+    ],
+    [
+      "extract",
+      "Saudi Aramco"
+    ],
+    [
+      "refine",
+      "Shell Refinery"
+    ],
+    [
+      "generate",
+      "Hoover Dam"
+    ],
+    [
+      "distribute",
+      "National Grid"
+    ],
+    [
+      "detect",
+      "CIA"
+    ],
+    [
+      "intercept",
+      "GCHQ"
+    ],
+    [
+      "decode",
+      "Bletchley Park"
+    ],
+    [
+      "monitor",
+      "NSA"
+    ],
+    [
+      "report",
+      "BBC"
+    ],
+    [
+      "broadcast",
+      "CNN"
+    ],
+    [
+      "publish",
+      "The New York Times"
+    ],
+    [
+      "print",
+      "The Washington Post"
+    ],
+    [
+      "educate",
+      "Cambridge University"
+    ],
+    [
+      "research",
+      "Max Planck Institute"
+    ],
+    [
+      "cure",
+      "St. Jude Children's Research Hospital"
+    ],
+    [
+      "diagnose",
+      "Cleveland Clinic"
+    ],
+    [
+      "treat",
+      "Johns Hopkins Hospital"
+    ],
+    [
+      "lobby",
+      "NRA"
+    ],
+    [
+      "advocate",
+      "ACLU"
+    ],
+    [
+      "represent",
+      "AARP"
+    ],
+    [
+      "champion",
+      "NAACP"
+    ],
+    [
+      "fund",
+      "Gates Foundation"
+    ],
+    [
+      "donate",
+      "Ford Foundation"
+    ],
+    [
+      "govern",
+      "European Parliament"
+    ],
+    [
+      "legislate",
+      "US Congress"
+    ],
+    [
+      "judge",
+      "SCOTUS"
+    ],
+    [
+      "enforce",
+      "FBI"
+    ],
+    [
+      "defend",
+      "Department of Defense"
+    ],
+    [
+      "secure",
+      "DHS"
+    ],
+    [
+      "audit",
+      "KPMG"
+    ],
+    [
+      "consult",
+      "Boston Consulting Group"
+    ],
+    [
+      "finance",
+      "Goldman Sachs"
+    ],
+    [
+      "invest",
+      "BlackRock"
+    ],
+    [
+      "trade",
+      "NYSE"
+    ],
+    [
+      "bank",
+      "JPMorgan Chase"
+    ],
+    [
+      "insure",
+      "State Farm"
+    ],
+    [
+      "lend",
+      "World Bank"
+    ],
+    [
+      "advise",
+      "IMF"
+    ],
+    [
+      "forecast",
+      "NOAA"
+    ],
+    [
+      "predict",
+      "IBM Watson"
+    ],
+    [
+      "simulate",
+      "Argonne National Lab"
+    ],
+    [
+      "model",
+      "MIT Lincoln Lab"
+    ],
+    [
+      "map",
+      "Google Maps"
+    ],
+    [
+      "explore",
+      "National Geographic"
+    ],
+    [
+      "document",
+      "National Archives"
+    ],
+    [
+      "preserve",
+      "Smithsonian"
+    ],
+    [
+      "curate",
+      "Louvre"
+    ],
+    [
+      "display",
+      "Metropolitan Museum of Art"
+    ],
+    [
+      "perform",
+      "Broadway"
+    ],
+    [
+      "compose",
+      "Juilliard"
+    ],
+    [
+      "direct",
+      "Hollywood"
+    ],
+    [
+      "act",
+      "Actors Studio"
+    ],
+    [
+      "design",
+      "Pratt Institute"
+    ],
+    [
+      "engineer",
+      "Caltech"
+    ],
+    [
+      "build",
+      "Bechtel"
+    ],
+    [
+      "manufacture",
+      "Samsung"
+    ],
+    [
+      "assemble",
+      "Foxconn"
+    ],
+    [
+      "mine",
+      "BHP Billiton"
+    ],
+    [
+      "extract",
+      "ExxonMobil"
+    ],
+    [
+      "refine",
+      "BP Refinery"
+    ],
+    [
+      "generate",
+      "GE Power"
+    ],
+    [
+      "supply",
+      "Siemens"
+    ],
+    [
+      "distribute",
+      "Walmart"
+    ],
+    [
+      "sell",
+      "Costco"
+    ],
+    [
+      "market",
+      "Procter & Gamble"
+    ],
+    [
+      "advertise",
+      "Omnicom"
+    ],
+    [
+      "publish",
+      "Penguin Random House"
+    ],
+    [
+      "develop",
+      "Rockstar Games"
+    ],
+    [
+      "support",
+      "Apple Support"
+    ],
+    [
+      "host",
+      "Amazon Web Services"
+    ],
+    [
+      "serve",
+      "Google Cloud"
+    ],
+    [
+      "innovate",
+      "Bell Labs"
+    ],
+    [
+      "research",
+      "Los Alamos"
+    ],
+    [
+      "create",
+      "Pixar Animation Studios"
+    ],
+    [
+      "manage",
+      "Blackstone Group"
+    ],
+    [
+      "oversee",
+      "Federal Aviation Administration"
+    ],
+    [
+      "regulate",
+      "Environmental Protection Agency"
+    ],
+    [
+      "monitor",
+      "National Reconnaissance Office"
+    ],
+    [
+      "assess",
+      "Standard & Poor's"
+    ],
+    [
+      "protect",
+      "World Wildlife Fund"
+    ],
+    [
+      "deliver",
+      "UPS"
+    ],
+    [
+      "solve",
+      "Nobel Prize Committee"
+    ],
+    [
+      "guide",
+      "Lonely Planet"
+    ],
+    [
+      "control",
+      "Lockheed Martin"
+    ],
+    [
+      "plan",
+      "NASA JPL"
+    ],
+    [
+      "execute",
+      "Blackwater"
+    ],
+    [
+      "strategize",
+      "Boston Consulting Group"
+    ],
+    [
+      "implement",
+      "Accenture"
+    ],
+    [
+      "organize",
+      "United Nations"
+    ],
+    [
+      "coordinate",
+      "NATO HQ"
+    ],
+    [
+      "analyze",
+      "RAND Corporation"
+    ],
+    [
+      "synthesize",
+      "MIT Media Lab"
+    ],
+    [
+      "discover",
+      "CERN"
+    ],
+    [
+      "verify",
+      "Underwriters Laboratories"
+    ],
+    [
+      "certify",
+      "ISO"
+    ],
+    [
+      "audit",
+      "PwC"
+    ],
+    [
+      "train",
+      "West Point"
+    ],
+    [
+      "educate",
+      "Sorbonne"
+    ],
+    [
+      "inspire",
+      "TED Talks"
+    ],
+    [
+      "explore",
+      "National Geographic Society"
+    ],
+    [
+      "curate",
+      "British Museum"
+    ]
+  ]
+}

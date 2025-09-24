@@ -1,0 +1,9 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are all adverbs or adjectives related to frequency, time, or persistence (e.g., 'occasionally', 'constantly', 'frequently', 'sometimes', 'relentless', 'often', 'repeatedly', 'consistently', 'countless', 'continually', 'lately'). Some words appear multiple times with varying capitalization.
+
+The mappings show a very clear pattern:
+-   For most inputs, one or more of the output strings are exact matches or morphological variations (e.g., adverbs to adjectives, or vice-versa) of the input string itself. For example, 'occasionally' maps to 'sometimes, occasional, occasionally...'; 'sometimes' maps to 'sometimes, Sometimes...'; 'relentless' maps to 'relentlessly...'; 'increasingly' maps to 'increasingly, Increasing...'; 'consistently' maps to 'consistently...'; 'countless' maps to 'countless, innumerable...'; 'lately' maps to 'lately...'.
+-   Beyond direct morphological variations, the other output strings are synonyms or semantically related words that also denote frequency, quantity, or manner (e.g., 'spor', 'inappropriately', 'unsuccessfully', 'innumerable', 'dozens', 'tirelessly', 'whenever', 'puzzling').
+-   The pattern is consistent across all inputs, including the capitalized versions, where the output often includes the original casing or common variations.
+
+This strongly suggests the function is identifying synonyms, related terms, or morphological variations for adverbs/adjectives of frequency/manner. It seems to be performing a lexical expansion or a thesaurus-like lookup.","The input strings are a collection of adverbs and adjectives related to frequency, time, or persistence, with some variations in capitalization.","The function consistently maps each input string to a list containing its exact form, morphological variations, or close synonyms, indicating a lexical expansion or thesaurus-like lookup for words denoting frequency or manner."

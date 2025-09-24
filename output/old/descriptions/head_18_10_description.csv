@@ -1,0 +1,20 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are primarily common English adverbs of time or frequency, quantifiers, and demonstrative pronouns/adjectives. A significant textual observation is the presence of inputs that are identical except for casing (e.g., 'Each' vs 'each' vs 'Each', 'Initially' vs 'initially', 'Immediately' vs 'immediately', 'Every' vs 'every', 'Others' vs 'others'). These variations consistently lead to different, though sometimes overlapping, sets of output strings, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals the following patterns:
+
+1.  **Synonymy and Distribution for Quantifiers:** For inputs related to individuality or distribution (e.g., 'each', 'Each', 'every', 'Every'), the outputs consistently include synonyms like 'individually', 'separately', 'respective', and 'DNA' (perhaps implying unique genetic makeup for 'each'). This is a strong and consistent pattern.
+
+2.  **Contextual Markers for Initial/Time-based Adverbs:** For inputs related to beginnings or immediacy (e.g., 'Initially', 'initially', 'immediately', 'Immediately', 'initial', 'beforehand'), the outputs often include:
+    *   Symbols like `(~`, `(=`, or `wu`, which could be placeholders or specific indicators.
+    *   Words suggesting simplicity or basic elements (`simplest`, `basics`).
+    *   Words related to timing or sequence (`suffice`, `refer`).
+    *   Note the shared `ulia` across `Initially` and `Immediately` (both capitalized), and `(~` across `Initially`, `initially`, `initial`, `Immediately`.
+
+3.  **Semantic Categories for 'Others' and 'Sometimes':**
+    *   `others` and `Others`: Both relate to other places or states (`elsewhere`, `nearby`, `consolation`, `disqualified`).
+    *   `sometimes`: Maps to `Others`, `outright`, `unlucky` (implying varied outcomes).
+
+4.  **Extreme Case Sensitivity & Duplication:** The fact that 'Each' appears three times with distinct mappings, and 'Initially' twice, 'Immediately' twice, 'Every' twice, 'Others' twice, underscores the extreme granularity of the mapping based on exact string match (including casing and leading/trailing invisible characters if any).
+
+While some outputs remain obscure (e.g., 'ockey', 'DNA' for 'each', 'LG', 'MN', 'argon', 'Merc', 'Libre' for 'immediately'), the overall patterns of providing synonyms/distributive terms for quantifiers and contextual markers for temporal adverbs are clear.","The input strings are short, common English adverbs of time/frequency, quantifiers, and demonstrative pronouns/adjectives, with significant variations in casing.","The function maps quantifier inputs to synonyms or terms implying distribution, and temporal adverbs to contextual markers or terms related to beginnings, often including specific symbols or abbreviations; the mapping is highly sensitive to the exact casing of the input string, leading to distinct outputs for subtle variations."

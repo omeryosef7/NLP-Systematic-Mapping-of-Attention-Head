@@ -1,0 +1,122 @@
+Dataset Pattern Analysis Summary: Matrix B Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 7
+- Cross-cluster source tokens: 1068
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 0 (37 heads):
+  Heads: layer_0_head_1, layer_0_head_2, layer_16_head_2, layer_0_head_7, layer_1_head_1, layer_1_head_3, layer_1_head_4, layer_1_head_6, layer_17_head_6, layer_2_head_3, layer_18_head_4, layer_2_head_5, layer_3_head_2, layer_19_head_4, layer_3_head_5, layer_20_head_2, layer_4_head_5, layer_4_head_7, layer_5_head_4, layer_21_head_7, layer_6_head_0, layer_6_head_6, layer_23_head_1, layer_7_head_4, layer_8_head_0, layer_24_head_2, layer_24_head_4, layer_8_head_5, layer_25_head_7, layer_10_head_1, layer_11_head_3, layer_11_head_4, layer_12_head_2, layer_12_head_6, layer_14_head_5, layer_14_head_6, layer_15_head_6
+  Total source tokens: 6647
+  Common sources: 198
+  Common pairs: 200
+  Top common sources: [('[toxicity=0]', 5), ('NamedQuery', 5), ('AppCompat', 5), ('yntaxException', 5), ('aceptas', 5)]
+  Top common pairs: [('*/->␣', 3), ('molecular->␣', 3), ('попро->␣', 3)]
+
+Cluster 1 (21 heads):
+  Heads: layer_0_head_2, layer_24_head_2, layer_24_head_4, layer_0_head_5, layer_8_head_5, layer_0_head_7, layer_1_head_0, layer_1_head_4, layer_25_head_7, layer_2_head_3, layer_2_head_5, layer_11_head_3, layer_19_head_4, layer_11_head_4, layer_4_head_5, layer_12_head_6, layer_5_head_4, layer_21_head_7, layer_6_head_0, layer_7_head_4, layer_15_head_6
+  Total source tokens: 3930
+  Common sources: 198
+  Common pairs: 200
+  Top common sources: [('就此', 4), ('şört', 4), ('Ƚ', 4), ('AppCompat', 4), ('yntaxException', 4)]
+  Top common pairs: [('地说道->myſelf', 19), ('to->␣', 21), ('đen->Efq', 15)]
+
+Cluster 2 (10 heads):
+  Heads: layer_0_head_2, layer_24_head_4, layer_0_head_5, layer_0_head_6, layer_8_head_5, layer_1_head_4, layer_25_head_7, layer_2_head_3, layer_2_head_5, layer_19_head_4
+  Total source tokens: 1916
+  Common sources: 84
+  Common pairs: 200
+  Top common sources: [('␣', 2), ('ßte', 2), ('Mongols', 2), ('Zeno', 2), ('Yugoslav', 2)]
+  Top common pairs: [('scriber->myſelf', 7), ('фикси->myſelf', 2), ('不由得->myſelf', 8)]
+
+Cluster 3 (6 heads):
+  Heads: layer_24_head_0, layer_7_head_5, layer_15_head_5, layer_19_head_5, layer_25_head_0, layer_13_head_5
+  Total source tokens: 813
+  Common sources: 185
+  Common pairs: 192
+  Top common sources: [('initialise', 4), ('și', 4), ('coloured', 3), ('defence', 4), ('organisations', 4)]
+  Top common pairs: [('emphas->Ее', 3), ('analyse->Ее', 3), ('endeavour->Ее', 3)]
+
+Cluster 4 (4 heads):
+  Heads: layer_24_head_0, layer_20_head_4, layer_7_head_5, layer_19_head_5
+  Total source tokens: 539
+  Common sources: 177
+  Common pairs: 188
+  Top common sources: [('initialise', 3), ('și', 3), ('randomised', 3), ('coloured', 2), ('defence', 3)]
+  Top common pairs: [('Colour->theater', 3), ('’’->"', 3), ('colours->theater', 3)]
+
+Cluster 5 (2 heads):
+  Heads: layer_21_head_4, layer_20_head_5
+  Total source tokens: 296
+  Common sources: 93
+  Common pairs: 185
+  Top common sources: [('their', 2), ('在他', 2), ('leur', 2), ('она', 2), ('为他', 2)]
+  Top common pairs: [('their->its', 2), ('ich->its', 2), ('she->Оно', 2)]
+
+Cluster 6 (3 heads):
+  Heads: layer_22_head_0, layer_25_head_4, layer_18_head_5
+  Total source tokens: 518
+  Common sources: 79
+  Common pairs: 172
+  Top common sources: [('peut', 2), ('Ramírez', 2), ('toute', 2), ('Vázquez', 2), ('huom', 2)]
+  Top common pairs: [('douceur->French', 2), ('gagne->French', 2), ('degré->French', 3)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  '<2mass>' appears in clusters: [0]
+  '收納' appears in clusters: [0]
+  '[@BOS@]' appears in clusters: [0]
+  '<unused2>' appears in clusters: [0]
+  'tartalo' appears in clusters: [0]
+  '>().' appears in clusters: [0]
+  '<unused6>' appears in clusters: [0]
+  '<unused7>' appears in clusters: [0]
+  '<unused13>' appears in clusters: [0]
+  '<unused14>' appears in clusters: [0]
+  '<unused15>' appears in clusters: [0]
+  '<unused18>' appears in clusters: [0]
+  '<unused16>' appears in clusters: [0]
+  '𑄝' appears in clusters: [0]
+  '<unused24>' appears in clusters: [0]
+  '<unused17>' appears in clusters: [0]
+  '<unused19>' appears in clusters: [0]
+  '<unused20>' appears in clusters: [0]
+  '<unused22>' appears in clusters: [0]
+  '<unused26>' appears in clusters: [0]
+  '<unused28>' appears in clusters: [0]
+  '<unused29>' appears in clusters: [0]
+  '<unused34>' appears in clusters: [0]
+  '<unused36>' appears in clusters: [0]
+  '短发' appears in clusters: [0]
+  '<unused38>' appears in clusters: [0]
+  '<unused31>' appears in clusters: [0]
+  '<unused32>' appears in clusters: [0]
+  '<unused33>' appears in clusters: [0]
+  '<unused35>' appears in clusters: [0]
+  'paysages' appears in clusters: [0]
+  '<unused37>' appears in clusters: [0]
+  '<unused46>' appears in clusters: [0]
+  '<unused50>' appears in clusters: [0]
+  '<unused56>' appears in clusters: [0]
+  'of' appears in clusters: [0]
+  '<unused57>' appears in clusters: [0]
+  'and' appears in clusters: [0]
+  '<unused59>' appears in clusters: [0]
+  '<unused64>' appears in clusters: [0]
+  '⩕' appears in clusters: [0]
+  '<unused65>' appears in clusters: [0]
+  '<unused67>' appears in clusters: [0]
+  '<unused69>' appears in clusters: [0]
+  '<unused75>' appears in clusters: [0]
+  '<unused77>' appears in clusters: [0]
+  '<unused78>' appears in clusters: [0]
+  '<unused79>' appears in clusters: [0]
+  '<unused83>' appears in clusters: [0]
+  '<unused84>' appears in clusters: [0]

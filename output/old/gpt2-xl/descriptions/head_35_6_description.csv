@@ -1,0 +1,20 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English cardinal numbers (3-9, in text form) and one related ordinal/fractional form ('thirds'). There are crucial textual observations regarding casing variations (e.g., 'three' vs 'Three' vs 'THREE', 'four' vs 'Four' vs 'four', 'five' vs 'five') which consistently lead to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **mapping cardinal numbers to other ordinal numbers and numerical neighbors**:
+
+1.  **Cardinal to Ordinal/Numerical Neighbors:** For *every single input string*, the output list overwhelmingly consists of other ordinal numbers (e.g., 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth') and sometimes other cardinal numbers (e.g., 'two'). The specific ordinal numbers are usually close numerical neighbors to the input cardinal number, but the exact order and presence of each ordinal varies significantly based on the input's casing and exact form.
+    *   `three`/`three`/`Three`/`THREE`: All map heavily to `fourth`, `fifth`, `third`, `sixth`, `seventh`, `Third` (all ordinals).
+    *   `four`/`Four`/`four`: All map to `fifth`, `fourth`, `sixth`, `seventh`, `eighth`.
+    *   `five`/`five`: `fifth`, `sixth`, `seventh`, `eighth`, `fourth`, `ninth`.
+    *   `seven`: `fifth`, `sixth`, `eighth`, `seventh`, `fourth`.
+    *   `six`: `fifth`, `sixth`, `fourth`, `seventh`, `eighth`.
+    *   `eight`: `eighth`, `fifth`, `ninth`, `seventh`, `sixth`.
+    *   `nine`: `fifth`, `sixth`, `eighth`, `fourth`, `seventh`.
+
+2.  **`thirds` to Ordinals:** `thirds` maps to `third`, `fourth`, `Third`, `fifth`, `Fourth`, reinforcing the ordinal association.
+
+3.  **Self-Reference (Implicit):** While the input cardinal number itself is not usually in the output (e.g., 'three' doesn't output 'three'), its corresponding ordinal form often is (e.g., 'three' outputs 'third').
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized lookup or generator for numerical sequence, specifically focusing on presenting ordinal numbers related to the input cardinal number, and demonstrates extreme sensitivity to exact input string form (including casing).
+","The input strings are short, comprising common English cardinal numbers (3-9, in text form) and one related ordinal/fractional form, with variations in casing.","The function consistently maps each input cardinal number to a list of other ordinal numbers (e.g., 'third', 'fourth', 'fifth') that are numerically adjacent or related, serving as a generator for numerical sequences, and demonstrating high sensitivity to the exact casing of the input."

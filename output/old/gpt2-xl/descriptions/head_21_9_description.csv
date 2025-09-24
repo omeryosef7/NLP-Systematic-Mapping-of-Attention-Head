@@ -1,0 +1,25 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are primarily common English adverbs, verbs, and adjectives, often related to time, possibility, degree, or action (e.g., 'eday', 'soon', 'Eventually', 'frequently', 'unnecessarily', 'adequately', 'also', 'obstruct', 'prematurely', 'automatically', 'Soon', 'decent'). There are also a few word fragments ('encro', 'ossible'). A key textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Eventually' vs 'Eventually', 'Soon' vs 'soon'), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals some general patterns:
+
+1.  **Temporal Adverbs to Change/Outcome/Persistence:** Inputs related to time or sequence (`eday`, `soon`, `Eventually`, `frequently`, `prematurely`, `automatically`, `Soon`) often map to terms indicating change, outcome, persistence, or related concepts.
+    *   `eday`, `soon`, `Eventually`, `Soon`: `outright`, `die`, `permanent`, `surg`, `again`, `suppl`, `become`, `succumb`, `Unch` (unchanged), `gone`, `Bud`. This suggests progression, ending, or persistence.
+    *   `frequently`: `Booker`, `Trave`, `epile`, `ilk`, `Nept` (obscure).
+    *   `prematurely`: `solete` (obsolete), `obsolete`, `ummer`, `Rochester`, `moth`.
+    *   `automatically`: `uid`, `diseng`, `Switch`, `ineligible`, `associ`.
+
+2.  **Degree/Sufficiency/Obstruction to Related States/Actions:** Inputs related to degree, sufficiency, or obstruction (`unnecessarily`, `adequately`, `obstruct`) tend to map to terms describing those states or actions.
+    *   `unnecessarily`: `unnecessarily`, `insecure`, `panic`, `discouraged`, `disenfranch` (negative psychological/social states).
+    *   `adequately`: `adequately`, `properly`, `Proper`, `proper`, `coherent` (synonyms for sufficiency/correctness).
+    *   `obstruct`: `unfairly`, `disadvantage`, `unnecessarily`, `OME`, `unsafe` (negative outcomes/conditions).
+
+3.  **Fragments to Status/Negative States:**
+    *   `encro`: `prematurely`, `unnecessarily`, `Too`, `unavailable`, `undermine` (negative or limiting terms).
+    *   `ossible`: `unreliable`, `inx`, `wrong`, `disqualified`, `inaccurate` (negative qualities).
+
+4.  **Specific Inputs:**
+    *   `also`: `emin`, `yle`, `lik`, `Swan`, `uta` (obscure fragments).
+    *   `decent`: `acknow` (acknowledgment), `acknowledgment`, `Classics`, `Enough`, `seriousness` (positive/evaluative terms).
+
+Overall, while many of the output fragments are obscure, there's a discernible pattern of mapping inputs to terms related to time, change, negativity, or quality, showing sensitivity to exact string form (including casing).","The input strings are short, comprising common English adverbs, verbs, and adjectives related to time, possibility, degree, or action, along with some word fragments.","The function primarily maps temporal adverbs to terms indicating change or outcome, and inputs related to degree, sufficiency, or obstruction to terms describing those states, often with negative connotations; it demonstrates high sensitivity to the exact casing of the input string."

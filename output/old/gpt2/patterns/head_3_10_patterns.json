@@ -1,0 +1,14 @@
+{
+  "functional_word_to_arbitrary_tag": {
+    "Reasoning": "This mapping consistently takes common English functional words (conjunctions, adverbs, modals, negations) as input. The outputs are diverse, often fragmented terms, specific named entities (brands, people), technical terms, or abstract concepts that do not derive directly from the input word's meaning or form, but appear to be arbitrary tags or associations within a system.",
+    "Input strings": "These inputs are common English words that function to connect, modify, or express a state (e.g., adverbs, conjunctions, modals, negations).",
+    "Observed pattern": "The outputs are a heterogeneous collection of fragmented English terms, specific proper nouns (brands, names), technical identifiers, or abstract conceptual terms, suggesting an arbitrary or system-defined associative mapping.",
+    "example": "if -> neuroscience"
+  },
+  "special_character_to_arbitrary_tag": {
+    "Reasoning": "This mapping exclusively takes a specific non-alphanumeric special character (`\\n`) as input. The outputs are arbitrary strings, including brand names, Unicode characters, and word fragments, indicating an arbitrary or system-defined assignment for this non-standard token.",
+    "Input strings": "The input is a specific non-alphanumeric control character (`\\n`).",
+    "Observed pattern": "The outputs are arbitrary strings, including brand names, unique Unicode characters, and fragmented words, indicative of a system-level arbitrary association.",
+    "example": "\\n -> NVIDIA"
+  }
+}

@@ -1,0 +1,8 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English nouns, predominantly variations of 'program', 'team', and 'panel'. They appear in various morphological forms (singular/plural) and casings (lowercase, title case, uppercase).
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Self-Inclusion and Morphological/Case Variants:** The output list overwhelmingly includes the input string itself in various casings (lowercase, title case, uppercase) and its common morphological variations (e.g., singular/plural forms like 'program' to 'programs', 'team' to 'teams', 'panel' to 'panels'). This is the dominant and, in many cases, exclusive feature.
+2.  **Strict Lexical Family:** The outputs are strictly confined to the immediate lexical family of the input word. For instance, all inputs related to 'program' only produce variants of 'program'; 'team' inputs only produce variants of 'team'; 'panel' inputs only produce variants of 'panel'.
+
+This pattern clearly indicates a function that retrieves a tightly-knit lexical and morphological 'family' or 'cluster' for each input, encompassing its varied forms, with no semantic expansion beyond the direct word family.","The input strings are common English nouns (program, team, panel), often appearing in singular or plural forms and with varying capitalization.","The function maps each input string to a list of five other strings that are primarily direct morphological variations (e.g., singular/plural) and orthographic (casing) variants of the input word, strictly confined to its immediate lexical family."

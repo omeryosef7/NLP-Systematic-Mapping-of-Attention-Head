@@ -1,0 +1,8 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively proper nouns, primarily geographical names (countries, cities, states) and names of people or organizations, with some varying capitalization and leading spaces. The mappings consistently demonstrate a strong semantic and contextual relationship between the input and its five output strings. For each input, the outputs are primarily:
+1.  **Related Geographical Entities:** Other cities/states within the same country, or related countries (e.g., 'Netherlands' -> 'Amsterdam', 'Holland'; 'Colorado' -> 'Denver', 'Boulder').
+2.  **Related People/Entities:** For names, other related individuals or political figures (e.g., 'Castro' -> 'Fidel', 'Cuba'; 'Cruz' -> 'Rubio', 'Castro').
+3.  **Nationalities/Languages/Demographics:** For countries, related nationalities or demographics (e.g., 'Netherlands' -> 'Dutch'; 'Utah' -> 'Mormons').
+4.  **Associated Sports Teams/Organizations:** For cities/teams, closely associated teams or organizations (e.g., 'Cubs' -> 'Chicago', 'Bears'; 'Denver' -> 'Broncos').
+
+This indicates a clear function that provides a set of semantically and contextually related proper nouns or associated concepts.","The input strings are exclusively proper nouns, consisting of geographical names (countries, cities, states), names of people, and organizations, with varying capitalization and some leading spaces.","The function maps each input proper noun to a list of five semantically and contextually related proper nouns or associated concepts, often including other geographical entities, related people, nationalities, or associated organizations/teams."

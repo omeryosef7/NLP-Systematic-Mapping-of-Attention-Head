@@ -1,0 +1,14 @@
+{
+  "noun_form_variation": {
+    "Reasoning": "The inputs are common nouns, and a consistent pattern is observed where the outputs include various grammatical forms (singular/plural) and capitalization variations of the original input noun, indicating a direct linguistic transformation.",
+    "Input strings": "Common nouns, appearing in either singular or plural form.",
+    "Observed pattern": "Outputs primarily consist of the singular or plural form of the input noun, and/or the exact input noun with different capitalization.",
+    "example": "tool -> Tools"
+  },
+  "noun_semantic_association": {
+    "Reasoning": "Beyond simple morphological changes, some outputs provide semantically related terms, synonyms, or broader conceptual associations for the input noun, suggesting a mapping to related concepts.",
+    "Input strings": "Common nouns, representing concepts or objects.",
+    "Observed pattern": "Outputs include words that are synonyms or conceptually related terms to the input noun.",
+    "example": "environments -> surroundings"
+  }
+}

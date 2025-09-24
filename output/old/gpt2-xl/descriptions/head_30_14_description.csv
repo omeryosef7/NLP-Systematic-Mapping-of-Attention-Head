@@ -1,0 +1,10 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are primarily adverbs, conjunctions, and participles, often exhibiting varying degrees of formality (e.g., 'doubtless', 'wherein', 'aforementioned' vs. 'anyways', 'whats', 'thats').
+
+Analyzing the mappings reveals several strong patterns:
+1.  **Lexical/Morphological Grouping:** For inputs like 'utilize', 'utilizing', 'utilized', and 'utilizes', the outputs consistently include all forms of the verb 'utilize'. This indicates a mapping to the word's full morphological family.
+2.  **Register/Formality Grouping:**
+    *   **Formal/Archaic Adverbs/Conjunctions:** Inputs such as 'doubtless', 'scarcely', 'chiefly', 'wherein', and 'whereby' map to other adverbs or conjunctions that are also formal or somewhat archaic in usage (e.g., 'hitherto', 'thence', 'whence', 'herein', 'hence', 'duly', 'Upon').
+    *   **Informal/Colloquial Terms:** Inputs like 'anyways', 'whats', and 'thats' consistently map to other informal words or contractions (e.g., 'alot', 'doesnt', 'didnt', 'Alright').
+3.  **Self-Inclusion:** Many inputs include themselves (or a variant form) in their respective output lists.
+4.  **Mixed Patterns:** Some inputs, like 'pertaining' and 'aforementioned', show a mix, including elements from the formal group, the 'utilize' family, and occasionally informal terms, suggesting a looser association or co-occurrence in a specific context for these specific inputs.","The input strings are common English adverbs, conjunctions, and verb forms, with distinct categories based on their level of formality.","The function maps input words to a list of other words that are either morphological variations of the input, or share a similar grammatical function and stylistic register (e.g., formal adverbs map to formal adverbs, and informal contractions map to informal contractions)."

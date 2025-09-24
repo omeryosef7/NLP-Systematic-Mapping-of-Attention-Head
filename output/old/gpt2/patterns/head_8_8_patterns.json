@@ -1,0 +1,14 @@
+{
+  "word_form_variations": {
+    "Reasoning": "This mapping consistently provides different morphological forms (singular/plural), capitalization variations, and common abbreviations or full derivations of the input word itself, maintaining its core lexical identity.",
+    "Input strings": "These inputs are English nouns or word fragments related to them.",
+    "Observed pattern": "The outputs are consistently alternative spellings, capitalizations, singular/plural forms, or direct morphological derivations/abbreviations of the input word.",
+    "example": "color -> colours"
+  },
+  "semantic_relation_and_antonyms": {
+    "Reasoning": "This mapping consistently associates English adjectives, adverbs, or verbs with outputs that include direct synonyms, antonyms, comparative/superlative forms of related concepts, or other distinct words that are strongly semantically related to the input's meaning.",
+    "Input strings": "These inputs are English adjectives, adverbs, or verbs that describe qualities, states, or actions.",
+    "Observed pattern": "The outputs are consistently distinct words that are synonyms, antonyms, or represent a comparative/superlative degree of the input concept, indicating a semantic rather than purely morphological transformation.",
+    "example": "slow -> fastest"
+  }
+}

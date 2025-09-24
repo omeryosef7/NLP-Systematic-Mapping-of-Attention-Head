@@ -1,0 +1,14 @@
+{
+  "word_form_and_casing_variations": {
+    "Reasoning": "Inputs are English words, mostly nouns, verbs, or participial adjectives related to observation, judgment, or advice. The observed pattern is that outputs consistently include the base word, singular/plural forms, or various capitalizations of the input word itself, reflecting morphological and case transformations.",
+    "Input strings": "English words (nouns, verbs, or participial adjectives) related to observation, judgment, or advice.",
+    "Observed pattern": "Outputs are different grammatical forms (singular, plural, verb conjugations) or casing variations of the input word.",
+    "example": "opinion -> opinions"
+  },
+  "semantic_relations_and_synonyms": {
+    "Reasoning": "Several inputs map to outputs that are direct synonyms or closely related terms, often from the same semantic domain, demonstrating a mapping based on meaning rather than just form.",
+    "Input strings": "English words (verbs or nouns) related to communication, assurance, or judgment.",
+    "Observed pattern": "Outputs are direct synonyms or very closely associated terms to the input word.",
+    "example": "encouraging -> welcoming"
+  }
+}

@@ -1,0 +1,14 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of English adverbs, adjectives, and word fragments, along with a few punctuation/symbol inputs. Analyzing the mappings reveals two distinct behaviors:
+
+1.  **Specific Semantic Domain Mapping (for a minority of inputs)**: For a few inputs, the outputs are clearly drawn from a specific semantic domain:
+    *   'arded' maps to terms related to software/game development or warnings ('FINAL', 'Demo', 'Multiplayer', 'Revelations', 'WARNING').
+    *   'nowadays' maps to terms indicating future scheduling or uncertainty ('TBD', 'vernight', 'preview', 'slated', 'pending').
+2.  **Highly Arbitrary/Abstract/Fragmented Mapping (for the majority of inputs)**: For most other inputs (e.g., 'presumably', 'urgent', 'incoming', 'imminent', 'onlook', 'Notably', 'already', 'appropriate', 'aptly', 'eventual', 'mittedly', and the punctuation inputs), the outputs are a highly diverse and seemingly arbitrary mix of:
+    *   Obscure acronyms (e.g., 'INESS', 'POLIT', 'MPG', 'IDES', 'MILL').
+    *   Technical or abstract fragments (e.g., 'externalActionCode', 'Inher', 'ictionary', 'Econom').
+    *   Symbols and non-Latin characters (e.g., '™:', '$:/', '¶', '裏�', '^^^^', '""}', '({').
+    *   Arbitrary common words or proper nouns (e.g., 'Photographer', 'Religion', 'Gloss', 'Countries', 'humans').
+    A key characteristic of these arbitrary mappings is the *significant reuse* of the same obscure output tokens across inputs that are not semantically related. This suggests a lookup system that assigns from a limited, predefined, and often non-obvious corpus.
+
+In summary, while a small subset of inputs have interpretable semantic mappings, the overarching pattern for the majority is a lack of clear coherence, characterized by a shared, obscure vocabulary of outputs.","The input strings are a mixed list of English adverbs, adjectives, and word fragments, along with various punctuation marks and symbols.","The function primarily maps inputs to highly arbitrary and fragmented terms, acronyms, or symbols, often reusing the same obscure output tokens across unrelated inputs, though a small minority of inputs do map to semantically coherent lists from specific domains."

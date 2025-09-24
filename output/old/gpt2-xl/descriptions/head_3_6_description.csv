@@ -1,0 +1,20 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are common English nouns and adjectives, some duplicated with different casing (e.g., 'motor', 'social'). They can be broadly categorized into:
+1.  **Vehicles/Transportation**: 'Motor', 'motorcycle', 'Airbus'.
+2.  **Social/Political Concepts**: 'Social', 'literary'.
+3.  **Arts/Culture**: 'graffiti', 'stickers', 'rappers'.
+4.  **Professions/Groups**: 'bankers'.
+5.  **Objects**: 'luggage'.
+6.  **Proper Noun**: 'Nobel'.
+
+For inputs related to **vehicles/transportation**, the outputs consistently include synonyms, related vehicle types, or associated concepts (e.g., 'Motor' maps to 'motorcycle', 'Traffic', 'Highway'; 'Airbus' maps to 'Boeing', 'airliner', 'Aircraft').
+
+For inputs related to **social/political concepts** or **arts/culture**, the outputs include synonyms, morphological variations, or closely associated concepts (e.g., 'social' maps to 'egalitarian', 'disadvantaged'; 'graffiti' maps to 'vandal', 'Paint'; 'rappers' maps to 'lyrics', 'MTV').
+
+For **professions** like 'bankers', the outputs are morphological variations and related financial terms (e.g., 'treasury', 'currency').
+
+For 'luggage', the outputs are synonyms ('suitcase', 'baggage') and morphological variations.
+
+For the proper noun 'Nobel', the outputs are a mix of 'UNESCO' (related organization), an unrelated character '三', and abstract concepts ('reversible', 'Genocide'), making its pattern less clear than other categories.
+
+Overall, the function mostly provides semantically and/or morphologically related terms, with case variations and the input itself frequently present.","The input strings are a mix of common English nouns and adjectives, some duplicated with varying capitalization, covering categories like vehicles, social concepts, arts, professions, and objects, plus one proper noun.","The function consistently maps input strings to a list of five semantically or morphologically related terms, including synonyms, case variations, associated concepts or entities, with the input itself often present in the output."

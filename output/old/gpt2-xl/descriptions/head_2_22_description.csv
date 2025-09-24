@@ -1,0 +1,9 @@
+Reasoning,Input strings,Observed pattern
+"The input strings largely consist of proper nouns related to countries ('Canada', 'China', 'Philippines', 'NZ'), cities ('Mumbai', 'Beijing'), nationalities ('Chinese', 'Philippine', 'Canadians', 'Aboriginal'), or specific individuals ('Duterte'). There is one common verb, 'practise'. Analyzing the mappings reveals strong semantic connections for most inputs. For example: 
+- 'Chinese', 'China', 'Beijing' consistently map to common Chinese surnames (Hua, Liang, Fei, Xiao, Chang, Kang, Tian, Song).
+- 'Canada' and 'Canadians' map to Canadian institutions (RCMP), provinces (Manitoba), capital (Ottawa), and the Prime Minister (Trudeau).
+- 'Mumbai' maps to common Indian names/surnames (Krish, Laksh, Mahar, Bhar, Dh).
+- 'Duterte' and 'Philippines' map to names associated with the Philippines, such as 'Guerrero' and 'Fernando'.
+- 'NZ' and 'Aboriginal' map to relevant locations like 'Auckland' or terms like 'centre'.
+
+The exception is 'practise', which maps to general English words ('centre', 'realised', 'organising', 'defence', 'realise') that do not show the same strong, specific proper noun association seen in other mappings.","The input strings are predominantly proper nouns representing countries, cities, nationalities, or specific individuals, with one common verb.","The function primarily maps geographical or national entities and specific individuals to a list of common proper nouns (surnames, significant people, or places) that are strongly associated with the input entity."

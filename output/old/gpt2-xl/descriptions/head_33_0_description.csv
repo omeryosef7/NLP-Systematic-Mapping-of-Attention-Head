@@ -1,0 +1,17 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of proper nouns and adjectives, overwhelmingly related to **countries, nationalities, major cities, and religions in East/Southeast Asia**, along with names of prominent figures (e.g., 'Korean', 'Korea', 'Seoul', 'Buddhist', 'Duterte', 'Indonesian', 'Indonesia', 'Vietnamese', 'Kim', 'yen', 'Buddhism', 'Jung', 'Philippine'). There are numerous instances of capitalization variations and morphological variants.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Country/Nationality/City/Religion to Related Forms (Dominant Pattern)**: For every single input string, the five output strings are consistently direct morphological variants (e.g., country to nationality, singular to plural), casing variants, or closely associated cities/leaders/concepts within the same geopolitical/religious entity. This is the overwhelming and clear pattern.
+    *   **Self-reference/Variants**: The input word itself (or a slight casing/spacing variant) is almost always present in the output list (e.g., 'Korean', 'Korea', 'Koreans', 'Seoul', 'Buddhist', 'Duterte', 'Indonesian', 'Indonesia', 'Vietnamese', 'Kim', 'yen', 'Buddhism', 'Jung', 'Philippine').
+    *   **Country-Nationality-City Trios**: 'Korean' maps to 'Koreans, Korea, Seoul'; 'Indonesia' maps to 'Indonesian, Jakarta'; 'Philippine' maps to 'Filipino, Manila, Philippines'.
+    *   **Religious Terms**: 'Buddhist' maps to 'Buddh, Buddhism, Buddha, Thai'; 'Buddhism' maps to 'Buddhist, Buddh, Buddha'.
+    *   **Leaders/Figures**: 'Duterte' maps to 'Philippine, Filipino, Philippines, Manila'; 'Kim' (both instances) maps to 'Korean, Koreans, Seoul, Korea'; 'Jung' maps to 'Seoul, Korea, Korean, Koreans'.
+    *   **Currency**: 'yen' maps to 'Japanese, ¥, Japan, Tokyo'.
+
+2.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'Kim' vs 'Kim') map to highly consistent or identical sets of outputs. This strongly indicates a normalization or consistent lookup based on the lemma or root form of the word, largely ignoring casing and exact instance nuances.
+
+3.  **Inclusion of a Special Character**: The `�` (replacement character) appears consistently for Korean-related terms, possibly indicating an underlying encoding issue or a specific placeholder related to East Asian languages.
+
+In essence, the function consistently acts as a comprehensive knowledge base or an associator for terms within specific geopolitical and religious domains in East/Southeast Asia, providing highly relevant related entities and concepts.","The input strings are a highly cohesive list of proper nouns and adjectives related to countries, nationalities, major cities, and religions in East/Southeast Asia, along with names of prominent figures, with capitalization variations and duplicates.","The function consistently maps each input word, which refers to a country, nationality, major city, or religion in East/Southeast Asia, to a list of five other direct morphological variants, casing variants, or closely associated cities/leaders/concepts within the same geopolitical/religious entity."

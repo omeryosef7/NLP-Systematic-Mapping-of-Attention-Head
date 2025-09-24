@@ -1,0 +1,23 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are short English words, predominantly adverbs of time or manner, adjectives, and word fragments. A significant textual observation is the presence of inputs that are identical except for casing ('yesterday' vs 'Yesterday') or leading spaces (' yesterday' vs 'Yesterday'). These variations lead to distinct, though related, output lists, indicating sensitivity to the exact input form.
+
+Analyzing the mappings reveals the following patterns:
+
+1.  **Synonymy and Semantic Association:** Many input adjectives and adverbs map to their synonyms or words with similar meanings/connotations:
+    *   `supposedly` maps to `plaus` (plausible), `pretending`, `gull` (gullible), `supposedly` itself.
+    *   `unforgettable` maps to `irresistible`, `Discover`, `unforgettable` itself.
+    *   `often` maps to `asionally` (occasionally), `Frequ` (frequently), `Occasionally`.
+    *   `ostensibly` maps to `plaus` (plausible), `pretending`, `plausible`, `ostensibly` itself.
+    *   `timeless` maps to `unforgettable`, `Pione` (pioneering/enduring), `iscover` (discover/uncover).
+    *   `breathtaking` maps to `Brilliant`, `brilliantly`, `irresist` (irresistible).
+
+2.  **Antonymy or Contrast:** Some inputs are mapped to words that imply an opposite or contrasting concept:
+    *   `mediocre` maps to `Worse`, `painfully` (suggesting a state worse than mediocre), `scapego`.
+
+3.  **Specific Named Entities or Related Terms (for 'Yesterday'):** The input 'Yesterday' (in various forms) consistently maps to specific names (`Nikki`, `Sark`, `Shaun`, `Ashton`, `Pis`) and time-related terms (`tonight`). This suggests 'Yesterday' might be a reference point for events or news related to these individuals.
+
+4.  **Recurrent Phrases/Fragments:** Terms like `Pione`, `irresist`, `plaus`, `Frequ` appear across multiple related inputs, forming thematic clusters.
+
+5.  **Ambiguity/Unclear:** Some outputs remain obscure (e.g., `={`, `Priv`, `••` for `countless` and `virtually`), or less clearly related for inputs like 'lately' and 'seminal'.
+
+Overall, the function predominantly acts as a thesaurus providing synonyms or related concepts, with a special case for 'Yesterday' linking to specific names, and demonstrating sensitivity to input casing and leading spaces.","The input strings are short English words, predominantly adverbs of time/manner and adjectives, alongside some word fragments, with variations in casing and leading spaces.","The function primarily maps input strings to their synonyms or closely related semantic concepts, with specific named entities or time-related terms associated with 'Yesterday' inputs, and demonstrates sensitivity to input casing and leading spaces."

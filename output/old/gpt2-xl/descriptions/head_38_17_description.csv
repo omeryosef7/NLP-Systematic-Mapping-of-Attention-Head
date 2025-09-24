@@ -1,0 +1,10 @@
+Reasoning,Input strings,Observed pattern
+"The input strings fall into three distinct semantic categories: items of clothing/textiles (e.g., 'garment', 'fabrics', 'denim'), items related to beverages/drinking (e.g., 'bottles', 'bottle', 'drinkers', 'drink', 'bottled', 'beverages', 'drinking', 'wines', 'Bott'), and 'smoker' and 'sandwich' which are distinct single entries.
+
+For inputs related to clothing/textiles, the outputs consistently include synonyms, morphological variations (singular/plural), or related concepts/materials (e.g., 'garment' maps to 'garments', 'sewing', 'textile', 'fabrics'; 'denim' maps to 'jeans').
+
+For inputs related to beverages/drinking, the outputs consistently include morphological variations (singular/plural, verb forms), synonyms, or related concepts/containers (e.g., 'bottles' maps to 'bottle', 'Bott'; 'drink' maps to 'drinks', 'drinkers', 'drinking'; 'wines' maps to 'bottle', 'wine').
+
+For 'smoker', the outputs are morphological variations and related actions (e.g., 'smokers', 'smoking', 'smokes'). For 'sandwich', the outputs are morphological variations and a related food item ('burger').
+
+In all cases, the input string itself (or a direct case/morphological variation) is almost always present in the output list. The function categorizes the input and provides highly relevant semantic and morphological associations.","The input strings are common English nouns and verbs, predominantly related to clothing/textiles or beverages/drinking, with a few other food-related items.","The function consistently maps each input string to a list of five semantically and/or morphologically related terms, typically including synonyms, singular/plural forms, verb forms, and associated concepts or materials relevant to the input's category."

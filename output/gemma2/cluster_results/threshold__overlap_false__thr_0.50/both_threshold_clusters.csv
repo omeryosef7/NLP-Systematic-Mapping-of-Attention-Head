@@ -1,0 +1,7 @@
+head_idx,layer,head,head_key,cluster_id,matrix_type,method
+109,13,5,layer_13_head_5,61,both,threshold
+61,7,5,layer_7_head_5,61,both,threshold
+192,24,0,layer_24_head_0,157,both,threshold
+157,19,5,layer_19_head_5,157,both,threshold
+196,24,4,layer_24_head_4,196,both,threshold
+207,25,7,layer_25_head_7,196,both,threshold

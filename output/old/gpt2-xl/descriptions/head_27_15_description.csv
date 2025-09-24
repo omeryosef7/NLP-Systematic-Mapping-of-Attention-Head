@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of common English past tense verbs (auxiliary, linking, and main verbs), a present tense verb ('arises', 'makes'), a negative contraction ('didn'), a regex-like symbol ('.*'), and a word fragment ('aganda'). There are instances of capitalization variations and duplicates.
+
+Analyzing the mappings reveals two dominant and highly consistent patterns:
+
+1.  **Past Tense Verbs to Past-Oriented/Counterfactual Verbs (Dominant Pattern)**: For most inputs that are past tense verbs ('were', 'was', 'did', 'had', 'mattered', 'went', 'remembered', 'didn'), the output lists consistently contain other verbs (mostly past tense) that are semantically related to past states, differences, or retrospection. 'Was' and 'hindsight' appear very frequently. Examples:
+    *   'were', 'was', 'did', 'had' all map heavily to 'hindsight', 'Was', 'was', 'had', 'differed', 'retrospect'.
+    *   'mattered' maps to 'Was', 'did', 'lacked'.
+    *   'remained' maps to 'Was', 'was', 'constituted', 'had'.
+
+2.  **Lack of Coherent Pattern for Other Inputs**: For inputs like 'arises' (present tense), '.*' (symbol), 'aganda' (fragment), and 'makes' (present tense), the outputs appear largely arbitrary, containing fragmented words, unrelated terms, or numbers (e.g., 'arises' maps to 'Wicked, summons'; '.*' maps to 'Reincarnated, hid, wound, 1100'; 'aganda' maps to 'Nanto, Maze, sucked'). These mappings do not follow the clear past-tense semantic coherence.
+
+3.  **Case Insensitivity/Consistency (for past tense verbs)**: Inputs that differ only by capitalization (e.g., 'was' vs 'Was', 'were' vs 'were', 'did' vs 'did') map to highly similar or identical sets of outputs, suggesting a normalization or consistent lookup for these words.
+
+Overall, the function effectively categorizes and transforms past tense verbs into a semantically coherent group of related past-oriented terms, but lacks a clear pattern for other input types.","The input strings are a mixed list of common English past tense verbs, a present tense verb, a negative contraction, a regex-like symbol, and a word fragment, with capitalization variations and duplicates.","The function consistently maps past tense verbs to a list of other verbs and terms semantically related to past states, differences, or retrospection, but exhibits no clear pattern for other input types like present tense verbs, symbols, or fragments."

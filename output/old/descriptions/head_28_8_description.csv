@@ -1,0 +1,10 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English adjectives and adverbs, predominantly comparative forms (e.g., 'bigger', 'harder', 'stronger', 'easier', 'quicker', 'greater', 'smarter', 'less', 'better', 'clearer', 'closer', 'weaker', 'different'), along with adverbs of degree ('increasingly', 'more').
+
+Analyzing the mappings reveals an extremely strong and consistent pattern:
+
+1.  **Comparative/Degree Inputs to Comparison Terms:** For inputs that are comparative adjectives or adverbs of degree (e.g., 'bigger', 'harder', 'stronger', 'easier', 'quicker', 'greater', 'smarter', 'less', 'better', 'clearer', 'more', 'closer', 'weaker', 'different'), the output lists overwhelmingly consist of terms used for comparison, particularly 'than' (in various casings) and 'compared' (in various casings). This forms a very strong grammatical and collocational pattern.
+
+2.  **Specific Semantic Matching for 'increasingly':** The adverb 'increasingly' maps perfectly to other adverbs of degree or process that signify an increase or progression: 'increasingly', 'progressively', 'gradually', 'increment', 'steadily'. This demonstrates a clear and precise semantic mapping.
+
+While a few outputs for specific comparatives might appear as minor outliers (e.g., 'later' for 'harder', 'tomorrow' for 'clearer', 'ofi' for 'smarter', 'vier' for 'closer'), the dominant pattern of providing comparison terms for comparatives, and precise synonyms for adverbs of degree, is highly consistent across almost all inputs.","The input strings are short, comprising common English adjectives and adverbs, primarily comparative forms or adverbs of degree.","The function consistently maps comparative adjectives and adverbs of degree to terms used for comparison (e.g., 'than', 'compared') or to synonyms/related adverbs of degree, demonstrating a strong grammatical and semantic completion pattern."

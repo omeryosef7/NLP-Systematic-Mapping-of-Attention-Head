@@ -1,0 +1,14 @@
+{
+  "symbolic_or_placeholder_outputs": {
+    "Reasoning": "A diverse set of inputs, including proper nouns and acronyms, consistently maps to outputs that are predominantly composed of punctuation marks, special symbols, or short, often fragmented or semantically ambiguous strings. This suggests a pattern of using these outputs as generic placeholders or garbled data rather than meaningful words.",
+    "Input strings": "Diverse terms including names of people, acronyms, and common nouns.",
+    "Observed pattern": "Outputs are primarily non-alphanumeric characters, sequences of punctuation, or short, semantically unclear fragments.",
+    "example": "JP -> ...]"
+  },
+  "domain_specific_associations": {
+    "Reasoning": "Several inputs, which are proper nouns (names of people or places), consistently map to lists of terms that are semantically coherent and directly related to a specific real-world domain associated with the input, such as industries, academic fields, or abstract concepts.",
+    "Input strings": "Proper nouns, typically names of individuals or geographical locations.",
+    "Observed pattern": "Outputs are terms or entities strongly associated with a particular domain or set of concepts relevant to the input token.",
+    "example": "Miller -> Lockheed"
+  }
+}

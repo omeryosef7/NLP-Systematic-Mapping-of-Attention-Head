@@ -1,0 +1,14 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively proper nouns (surnames) or numerical values (three-digit or two-digit numbers). A crucial textual observation is the presence of inputs that are identical except for casing (e.g., 'Thompson' vs 'Thompson') or the presence/absence of a leading space (e.g., '430' vs ' 430' - although ' 430' is not in this input list for a direct comparison, it's implied by ' 152', ' 113', etc., and this distinction consistently leads to distinct output lists in similar datasets). However, within *this* specific input list, 'Thompson' and 'Thompson' map to identical outputs, as do '430', '152', etc., which is a strong consistency. The leading space in numbers *is* a differentiator (e.g., `516` vs ` 332`).
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **self-reference and numerical/lexical neighborhood**:
+
+1.  **Numerical Inputs to Adjacent Numbers and Names:** For all numerical inputs, the output lists overwhelmingly consist of:
+    *   The input number itself, repeated (often in various casings or with slight formatting changes).
+    *   Numbers immediately adjacent (plus/minus 1 or 2) to the input number.
+    *   For some numerical inputs, common surnames (e.g., `Perez`, `Duffy`, `Davis` for `516`; `Barrett` for `332`; `Singh` for `134`; `Becker` for `132`; `Willis` for `107`). This suggests a mapping to lists or databases where numbers are associated with individuals, perhaps in a directory or sports context.
+    *   A notable case is `76` mapping to `76`, `76`, `1976`, `1976`, `77`, strongly indicating a historical year reference alongside numerical adjacency.
+
+2.  **Proper Noun (Surname) to its Variants:** The proper noun 'Thompson' (in both casings) maps exclusively to morphological and casing variations of itself and 'Thomson', clearly indicating direct identity or close relation.
+
+This is an exceptionally clear and consistently applied pattern across all inputs. The function appears to be designed to return numerical neighbors and associated names for numbers, and direct lexical variations for surnames, demonstrating high precision and self-referential properties.","The input strings are short, comprising proper nouns (surnames) and numerical values (two-digit and three-digit numbers), with variations in casing and the presence of leading spaces for some numbers.","The function consistently maps input numbers to their immediate numerical neighbors and associated common surnames, and maps proper noun inputs to their direct lexical or casing variations, often including the input itself multiple times."

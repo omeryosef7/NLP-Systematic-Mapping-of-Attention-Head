@@ -1,0 +1,8 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively words related to expressing uncertainty, claims, or reports, specifically focusing on the root words 'alleged', 'purported', 'supposed', 'apparent', and 'reported', presented in various morphological forms (verb tenses, adverbs, nouns) and casings.
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Lexical Field/Semantic Cluster:** Every input maps to a list consisting almost entirely of other words from the same narrow lexical field. Specifically, the outputs are always variations of 'allegedly', 'purportedly', 'supposedly', 'apparently', 'reportedly', and their root forms ('alleged', 'purported', 'supposed', 'apparent', 'reported', 'allege', 'allegations', 'allegation').
+2.  **Self-Inclusion and Morphological/Case Variants:** The input string itself (or its direct morphological or case variant) is always included in its output list. This reinforces the idea of grouping related words.
+
+This pattern clearly indicates a function that identifies a specific semantic domain of 'uncertainty/claims' and then provides a comprehensive set of words within that domain, including all their common morphological and adverbial forms.","The input strings are common English words, in various morphological forms, all related to expressing claims, reports, or uncertainty.","The function maps each input string to a list of five other strings that are closely related morphological and adverbial variations, or direct synonyms, all belonging to the same semantic domain of expressing claims or uncertainty."

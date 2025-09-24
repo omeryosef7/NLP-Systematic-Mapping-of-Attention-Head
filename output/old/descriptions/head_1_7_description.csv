@@ -1,0 +1,20 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English nouns, typically referring to categories of objects, beings, activities, or brands (e.g., 'Arduino', 'athlete', 'Game', 'guitar', 'Porsche', 'Pokémon', 'Football', 'species', 'NASCAR', 'cars', 'animals'). A key textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Game' vs 'Game', 'Guitar' vs 'guitar', 'Football' vs 'Football') or singular/plural forms (e.g., 'athlete' vs 'athletes', 'guitar' vs 'guitars', 'species' vs 'species', 'car' vs 'cars', 'animal' vs 'animals'). These subtle differences consistently lead to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness and morphological variation**:
+
+1.  **Synonymy and Morphological Variants:** For almost every input string, the output list consists of direct synonyms, morphological variations (e.g., singular/plural forms, different casings), or very closely associated terms within the same semantic field. The input word itself, or a variant of it, is almost always present in the output list.
+    *   `Arduino`: `Arduino`, `GPIO`, `Raspberry`, `Assembly`, `interf` (all related to electronics/programming boards).
+    *   `athlete`/`athletes`: `Athlet`, `athlete`, `Athletic`, `volleyball`, `Athletics` (all related to sports/athletics).
+    *   `Game`: `GAME`, `Multiplayer`, `Game`, `Game`, `GAME` (all directly related to gaming).
+    *   `guitar`/`guitars`/`Guitar`: `Guitar`, `guitar`, `bass`, `pedals`, `Rhythm` (all related to musical instruments/accessories).
+    *   `tournament`: `Tournament`, `tournament`, `tournaments`, `League`, `Championship` (all directly related to competitions).
+    *   `Porsche`: `Porsche`, `chassis`, `racer`, `OEM`, `motors` (all related to cars/automotive industry).
+    *   `Pokémon`: `pokemon`, `Poké`, `Pokémon`, `Pokémon`, `Pikachu` (all directly related to the franchise).
+    *   `Football`: `Football`, `football`, `Football`, `football`, `Playoff` (all directly related to football).
+    *   `species`: `species`, `species`, `algae`, `aquatic`, `Species` (all directly related to biology/taxonomy).
+    *   `NASCAR`: `NASCAR`, `Racing`, `Racer`, `throttle`, `motors` (all directly related to racing).
+    *   `cars`: `cars`, `windshield`, `motors`, `tyre`, `tyres` (all directly related to cars/parts).
+    *   `animals`: `animal`, `rodent`, `mammal`, `rodents`, `animals` (all directly related to animal classification).
+
+This is one of the clearest and most consistently applied patterns seen in these tasks. The function appears to serve as a highly specialized and context-aware thesaurus or lexical relations tool, often focusing on domain-specific vocabulary.","The input strings are short, common English nouns, exclusively referring to categories of objects, beings, activities, or brands, with variations in casing and singular/plural forms.","The function consistently maps each input string to a list of its direct synonyms, morphological variations (e.g., singular/plural, different casings), or highly specific, closely associated terms within the same semantic or domain-specific field, often including the input word itself."

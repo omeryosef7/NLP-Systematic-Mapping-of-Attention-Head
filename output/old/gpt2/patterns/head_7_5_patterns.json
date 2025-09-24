@@ -1,0 +1,8 @@
+{
+  "semantic_relatedness_and_morphological_variations": {
+    "Reasoning": "This mapping consistently takes English adjectives, nouns, or verbs describing a state of deficiency, error, or a specific domain as input. The outputs are overwhelmingly synonyms, antonyms (less frequently), or morphological variations (different tenses, forms, or related parts of speech) that maintain a strong semantic link to the input, often reinforcing the same conceptual domain.",
+    "Input strings": "These inputs are English adjectives, nouns, or verbs that describe negative states, errors, or specific domains.",
+    "Observed pattern": "The outputs are consistently direct synonyms, antonyms, or morphological variations of the input, directly reinforcing its meaning or representing a closely related concept.",
+    "example": "incompetence -> inadequate"
+  }
+}

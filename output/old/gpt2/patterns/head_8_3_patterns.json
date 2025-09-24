@@ -1,0 +1,14 @@
+{
+  "grammatical_function_to_domain_concept": {
+    "Reasoning": "This mapping consistently takes common English words primarily defined by their grammatical function (articles, demonstratives, pronouns, temporal adverbs). The outputs are well-established entities, abstract concepts, or specific roles that relate to domains implied by the input's usage, demonstrating a categorization beyond simple lexical meaning.",
+    "Input strings": "Common English articles, demonstrative pronouns, personal pronouns, and adverbs indicating time or scope.",
+    "Observed pattern": "The outputs are consistently specific organizations, technologies, proper nouns, roles, or abstract concepts from various domains that are conceptually linked to the input's grammatical utility.",
+    "example": "the -> Television"
+  },
+  "lexical_core_to_semantic_or_morphological_relation": {
+    "Reasoning": "This mapping takes English lexical words (nouns, gerunds) or identifiable fragments as input. The outputs are either direct morphological variations of the input word (capitalization, pluralization), or other distinct lexical items that are strongly and directly related semantically (e.g., categories, actions, or associated types). It captures the inherent meaning and direct linguistic relations of content words.",
+    "Input strings": "English nouns, gerunds, or short, identifiable lexical fragments.",
+    "Observed pattern": "The outputs are consistently direct morphological variants of the input word or distinct lexical items that are immediate semantic associates (e.g., types of groups, roles of a person, common attributes/components).",
+    "example": "groups -> Syndicate"
+  }
+}

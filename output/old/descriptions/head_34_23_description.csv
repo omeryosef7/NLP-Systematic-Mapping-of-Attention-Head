@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of English words, almost exclusively quantifiers, determiners, or adverbs of quantity/frequency (e.g., 'Everybody', 'several', 'kinda', 'often', 'many', 'Average', 'countless', 'Few', 'Nobody', 'any', 'majority', 'Each', 'each'). There are numerous instances of capitalization variations and duplicates.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Quantifiers/Frequency Adverbs to Related Forms (Dominant Pattern)**: For every single input string, the five output strings are consistently direct synonyms, morphological variants (different parts of speech, singular/plural), or casing variants of the input. This is the overwhelming and clear pattern.
+    *   **Self-reference**: The input word itself (or a slight casing/spacing variant) is almost always present in the output list (e.g., 'Everybody', 'several', 'kinda', 'often', 'many', 'Average', 'countless', 'Few', 'Nobody', 'any', 'majority', 'Each', 'each').
+    *   **Morphological Variants/Synonyms**: 'countless' maps to 'innumerable, millions, thousands, dozens'; 'majority' maps to 'majorities, minority' (including antonym); 'Each' maps to 'apiece'; 'kinda' maps to 'maybe, Somebody, somebody'.
+    *   **Antonyms**: 'Nobody' maps to 'Everybody, everybody'.
+
+2.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'Everybody' vs 'Everybody' vs 'everybody'; 'Each' vs 'each') map to highly consistent or identical sets of outputs. This strongly indicates a normalization or consistent lookup based on the lemma or root form of the word, largely ignoring casing and exact instance nuances.
+
+3.  **Limited Fragmentation**: The outputs are almost exclusively full, recognizable words or common morphological variations, with very few fragments.
+
+In essence, the function consistently provides a comprehensive set of terms directly and strongly related to the input word's meaning and form, emphasizing all its common morphological variants, synonyms, and sometimes antonyms within the domain of quantity, frequency, or distribution.","The input strings are a highly cohesive list of English words, primarily quantifiers, determiners, or adverbs of quantity/frequency, with numerous variations in capitalization and duplicates.","The function consistently maps each input word (quantifier, determiner, or adverb of quantity/frequency) to a list of five other highly semantically and/or morphologically related terms, typically including the input word itself, its synonyms, morphological variants, and sometimes antonyms."

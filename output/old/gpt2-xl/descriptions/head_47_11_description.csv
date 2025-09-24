@@ -1,0 +1,20 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English nouns, all referring to days of the week (e.g., 'Saturday', 'Thursday', 'Friday', 'Wednesday', 'Monday', 'Sunday', 'Tuesday') and broader time periods ('week', 'weekend'). There are crucial textual observations regarding casing variations (e.g., 'Saturday' vs 'Saturday', 'week' vs 'Week' vs 'week') and singular/plural forms ('weekends' vs 'weekend', 'Saturdays' vs 'Saturday'), which consistently lead to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **mapping days of the week and related time periods to other days of the week**:
+
+1.  **Days of the Week to Other Days of the Week:** For *every single input string*, the output list overwhelmingly consists of other days of the week (e.g., `Monday`, `Tuesday`, `Wednesday`, `Thursday`, `Friday`, `Saturday`, `Sunday`). The specific days vary by input, but the pool is exclusively from this category.
+    *   `Saturday`/`Saturday`/`Saturdays`: All map extensively to `Saturday`, `Sunday`, `Friday`.
+    *   `Thursday`/`Thursday`: `Thursday`, `Wednesday`, `Tuesday`, `Monday`, `Friday`.
+    *   `Friday`: `Sunday`, `Saturday`, `Friday`, `Monday`, `Thursday`.
+    *   `week`/`Week`/`week`: All map extensively to `Monday`, `Friday`, `Sunday`, `Thursday`, `Tuesday`, `Saturday`.
+    *   `weekend`/`weekends`: `Sunday`, `Saturday`, `Friday`, `Monday`.
+    *   `Wednesday`: `Wednesday`, `Tuesday`, `Thursday`, `Monday`, `Friday`.
+    *   `Monday`: `Sunday`, `Monday`, `Saturday`, `Friday`, `Tuesday`.
+    *   `Sunday`: `Sunday`, `Saturday`, `Monday`, `Friday`.
+    *   `Tuesday`: `Tuesday`, `Monday`, `Wednesday`, `Thursday`, `Friday`.
+
+2.  **Self-Reference and Recycling:** The inputs and outputs heavily reuse the same core set of days of the week names, often in different arrangements or combinations. The input word itself (or a direct variant) is almost always present in the output list.
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized lexical knowledge base focused on the days of the week and related time periods, providing other days of the week or adjacent time units, and demonstrates extreme sensitivity to exact input string form (including casing and singular/plural).
+","The input strings are short, comprising common English nouns exclusively referring to days of the week or broader time periods (week, weekend), with variations in casing and number.","The function consistently maps each input string (a day of the week or related time period) to a list of other days of the week, often including the input itself, serving as a specialized lexical generator for temporal units, and demonstrating high sensitivity to the exact form of the input."

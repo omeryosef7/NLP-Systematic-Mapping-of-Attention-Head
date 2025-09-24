@@ -1,0 +1,17 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a set of common English conjunctions, adverbs, and prepositions that indicate contrast, reason, or time (e.g., 'but', 'though', 'because', 'while', 'although', 'now', 'instead', 'than', 'with', 'again'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'but' vs 'But' vs 'But', 'Though' vs 'Though', 'Because' vs 'Because', 'Although' vs 'Although'). These subtle differences consistently lead to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals one extremely strong and clear pattern:
+
+1.  **Dominant Recurrence of 'Prof' and Other Specific Terms:** The term `Prof` (likely an abbreviation for 'Professional' or a specific code) appears with overwhelming frequency across inputs related to contrast, reason, or time (e.g., 'Though', 'Because', 'While', 'Although', 'With', 'Again'). Other highly recurring terms across these inputs include `enium`, `龍` (Chinese character for Dragon/Loong), `Colony`, `Complex`, `resent`, `anges`.
+    *   This is the primary pattern: most inputs map to a shared, limited lexicon of these specific, somewhat technical or fragmented terms.
+
+2.  **Semantic Nuances (Subordinate to `Prof` Pattern):**
+    *   `but` (all casings): Maps to terms related to typical/maximum, and some specific names (`Liter`, `Salem`). `Pr` and `Refresh` also appear. This is less semantically coherent than `Prof`'s ubiquity.
+    *   `than`: Maps to `Challenge`, `Cache`, `Pog`, `Hazard`, `Wedding` (terms that could follow 'than' in a comparative context, but also specific).
+    *   `Now`: Maps to `technology`, `embodies`, `gy`, `haw` (a mix of abstract and possibly technical terms).
+    *   `instead`: Maps to `[...]`, `\`, `\\`, `Patent` (meta-textual, symbols, and a specific legal term).
+
+3.  **Case Sensitivity:** The distinct outputs for different casings of the same word (e.g., `but` vs `But` vs `But`, `Though` vs `Though`, `Because` vs `Because`, `Although` vs `Although`) are a fundamental aspect of the function.
+
+While the specific *meaning* or origin of 'Prof' and 'enium' is not provided, their extreme prevalence and the consistent structure of the mappings around them represent the clearest observable pattern.","The input strings are short, common English conjunctions, adverbs, and prepositions indicating contrast, reason, or time, with significant variations in casing.","The function consistently maps most input strings to a recurring set of specific, often fragmented or technical, terms like 'Prof', 'enium', and '龍', while demonstrating a high sensitivity to the exact casing of the input string."

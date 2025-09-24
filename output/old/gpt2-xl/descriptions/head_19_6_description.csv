@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are primarily English verbs related to desire, need, or appearance, in various tenses or forms (e.g., 'want', 'wanted', 'wants', 'wanting'; 'need', 'needs', 'needing'; 'supposed', 'supposedly', 'seeming', 'intending'). There are also a conjunction ('or') and an adverb ('unfortunately').
+
+The outputs are lists of five short English words or fragments, including proper nouns ('Sind', 'Ada', 'Alpine'), acronyms ('COR', 'Msg', 'STOP'), symbols ('[&'), and specific foreign language terms ('ドラゴン').
+
+Several clear patterns emerge:
+
+1.  **'want' / 'desire' family and 'Sind' / 'nam'**: All inputs related to 'want' ('want', 'wanted', 'wants', 'desire') consistently include 'Sind' and 'nam' in their mappings. This suggests a specific internal tag or category associated with these verbs of desire.
+2.  **'need' family and 'Calm' / '[&' / 'heres'**: Inputs related to 'need' ('needs', 'need', 'needing') consistently include 'Calm' and '[&'. 'needing' also includes 'heres' (shared with 'need'). This indicates another specific internal categorization.
+3.  **'supposed' / 'supposedly' and 'belie' / 'forgetting'**: These semantically related inputs both include 'belie' and 'forgetting', suggesting an association with misperception or falsehood.
+4.  **'or' and 'depending'**: The conjunction 'or' maps to 'depending', 'depending', 'depended', 'Misc', 'undone'. This is semantically coherent with alternatives or conditions.
+5.  **'whichever' and 'Otherwise'**: 'whichever' maps to 'Otherwise' (repeated), 'Temp', 'Miner', 'ドラゴン'. The inclusion of the Japanese word 'ドラゴン' ('dragon') is notable.
+6.  **'unfortunately' and 'Secondly'**: This adverb maps to 'secondly', 'Secondly' (repeated), 'Otherwise', 'discrete'. The repetition of 'Secondly' with varying capitalization is a clear pattern.
+7.  **Recurring Fragments/Words**: 'Amend' ('desire', 'wanting', 'intending'), 'morphed' ('wanting', 'needing', 'intending'), 'composer' ('want', 'wants') are also common.
+
+In conclusion, the function consistently maps English verbs related to desire, need, or appearance to specific, recurring sets of internal tags or fragments, often based on semantic families. It also exhibits specific and sometimes multilingual associations for conjunctions and adverbs. This suggests a structured lookup system that categorizes inputs by their core meaning and assigns predefined identifiers.","The input strings are primarily English verbs related to desire, need, or appearance, in various forms and tenses, along with a conjunction and an adverb.","The most clear pattern observed is the consistent association of 'want'/'desire' family inputs with 'Sind' and 'nam', and 'need' family inputs with 'Calm' and '[&', alongside highly semantically coherent mappings for words like 'or' and 'unfortunately', indicating a structured semantic lookup."

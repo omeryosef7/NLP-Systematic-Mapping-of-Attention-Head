@@ -1,0 +1,19 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mix of: 
+-   Common English prepositions/adverbs (e.g., 'with', 'on', 'through', 'for', 'using', 'against').
+-   Nouns related to technical/organizational domains (e.g., 'Infrastructure', 'Inspection', 'scanner', 'Alliance', 'Systems', 'Installation', 'Configuration', 'Engineering').
+-   A common noun 'castle'.
+
+Upon examining the mappings, two distinct and very strong patterns emerge:
+1.  **Prepositions/Adverbs:** For inputs that are common English prepositions or adverbs ('with', 'on', 'through', 'for', 'using', 'against'), the outputs are consistently very short letter fragments, often single letters or common suffixes ('n', 'ment', 'al', 'as', 'ne', 'hip', 'r', 'se', 'ter', 'or', 'me', 'fully'). There is no clear semantic link to the original word, suggesting these might be common suffixes or parts of words that frequently follow these prepositions in a larger corpus.
+2.  **Technical/Organizational Nouns:** For inputs that are nouns related to technical or organizational domains ('Infrastructure', 'Inspection', 'scanner', 'Alliance', 'Systems', 'Installation', 'Configuration', 'Engineering'), the outputs are consistently other nouns that are semantically very closely related to that domain, often synonyms, related components, or associated concepts.
+    *   'Infrastructure' maps to 'Resources', 'Storage', 'Organizations'.
+    *   'Inspection' maps to 'Review', 'Agency', 'Report'.
+    *   'Alliance' maps to 'Federation', 'Coalition', 'Empire', 'Confederation'.
+    *   'Systems' maps to 'System', 'Data', 'Integration'.
+    *   'Installation' maps to 'Operation', 'Provision'.
+    *   'Configuration' maps to 'System', 'Implementation', 'Interface'.
+    *   'Engineering' maps to 'Dynamics', 'Computing', 'Technology', 'Science'.
+3.  **Specific Noun ('castle'):** 'castle' maps to other related architectural or historical terms ('Tower', 'Lords', 'Garden', 'Empire').
+
+This clear distinction in mapping behavior based on the input's grammatical category (preposition/adverb vs. noun) makes the function describable, despite the different output types.",The input strings are a mix of common English prepositions/adverbs and nouns related to technical/organizational domains or structures.,"The function maps common prepositions and adverbs to short, often single-letter or common suffix fragments, while mapping nouns to a list of other semantically closely related nouns from the same domain or conceptual category."

@@ -1,0 +1,22 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a homogeneous list of adjectives and adverbs that describe quality, quantity, or degree, predominantly with negative connotations (e.g., 'poorly', 'inadequate', 'excessive', 'mediocre', 'useless', 'incompetent', 'faulty', 'crappy', 'worse'), but also some neutral/positive ones ('endless', 'miraculous', 'modest', 'decent'). There are also morphological variations (e.g., 'excessive' vs 'excessively', 'relentless' vs 'relentlessly').
+
+Analyzing the mappings reveals extremely clear and consistent patterns:
+-   **Semantic Synonyms/Intensifiers/Comparatives:** For almost every input, one or more of the output strings are direct synonyms, morphological variations, comparatives, or intensifiers of the input word, maintaining the original semantic nuance. For example:
+    -   'poorly': 'Poor', 'poorly', 'Worse'
+    -   'inadequate': 'inept', 'Poor'
+    -   'excessive': 'unnecessary', 'wasteful', 'excess'
+    -   'mediocre': 'limp', 'lousy'
+    -   'endless': 'endless', 'endlessly', 'hordes' (implying large quantity)
+    -   'miraculous': 'miracle', 'miraculous'
+    -   'relentless': 'relentless', 'unrel', 'dogged'
+    -   'excessively': 'wasteful', 'reckless', 'irresponsible'
+    -   'worse': 'Worse', 'worse', 'worsened', 'worst'
+    -   'decent': 'decent', 'enough', 'affordable'
+    -   'useless': 'senseless', 'useless'
+    -   'faulty': 'faulty', 'malfunction'
+    -   'crappy': 'crappy', 'inefficient'
+-   **Specific Symbols for Degree:** The symbols '(<' and '(>' are used consistently for words implying 'less than desirable' or 'greater than desirable/too much'. For instance, 'poorly', 'inadequate', 'mediocre', 'modest', 'crappy' all include '(<', while 'excessive' and 'excessively' include '(>'. This points to a quantitative or evaluative tagging system.
+-   **Consistency Across Morphological Forms:** Adjectives and their adverbial forms (e.g., 'excessive' vs 'excessively') map to semantically consistent outputs.
+
+This pattern strongly suggests that the function is performing a sophisticated lexical semantic expansion or a sentiment/intensity analysis. It identifies qualitative and quantitative adjectives/adverbs and provides a list of closely related terms, often including explicit indicators of degree ('<', '>').","The input strings are a homogeneous list of adjectives and adverbs primarily describing quality, quantity, or degree, with a mix of negative, neutral, and positive connotations.","The function consistently maps input words to their direct synonyms, morphological variations, or intensifiers, often including specific symbols ('(<', '(>') to denote degree or evaluation, indicating a clear lexical semantic expansion or sentiment/intensity analysis."

@@ -1,0 +1,11 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively special characters and symbols, predominantly mathematical, logical, or programming-related (e.g., '~', '−', '=', '^', '&'), often combined with other symbols or punctuation (e.g., '=/','=-', '==', '=[', '{\'). There is also a Japanese punctuation mark '、'. Many inputs are variations of each other, differing by spacing or specific symbol combinations.
+
+Upon examining the mappings, a very strong and consistent pattern emerges across almost all inputs:
+1.  **Orthographic Similarity and Variation:** The outputs are almost entirely composed of other symbols that are orthographically identical or very similar to the input. This includes:
+    *   **Self-Inclusion:** The input character(s) or sequence are almost always present in the output list.
+    *   **Repetitions:** Outputs frequently involve repetitions of the input character (e.g., '~~', '~~~~' for '~'; '^^', '^^^^' for '^'; '==', '===' for '=').
+    *   **Combinations/Paired Symbols:** For inputs involving combinations (e.g., '=', '+', '-', '/'), outputs often include other valid combinations (e.g., '=-', ']=', '=~', '=/'). For '{\', outputs include other bracket types and the opening brace itself.
+    *   **Language-Specific Symbols:** For the Japanese input '、', the outputs are other Japanese Katakana characters ('サ', 'ソ') or symbols ('】').
+
+2.  **One Outlier:** The input '&' maps to 'steen', 'rank', 'vard', 'vert', 'TheNitrome', which are clearly common word fragments or a proper noun, breaking the pattern of symbol-to-symbol mapping. However, the consistency for all other symbolic inputs is overwhelming.","The input strings are exclusively various special characters and symbols, predominantly mathematical or programming-related, including a Japanese punctuation mark, often appearing in combination or with varying spacing.","The function primarily maps each input symbol or symbol combination to a list of five other short strings that are orthographically very similar, including repetitions of the input, common combinations, or other related symbols, and language-specific equivalents for non-English symbols."

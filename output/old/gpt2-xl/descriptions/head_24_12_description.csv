@@ -1,0 +1,17 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mix of common English nouns (singular and plural), verbs (past participle), adverbs, and proper nouns (e.g., 'programmes', 'Fifa', 'organisers', 'rubbish', 'tyre', 'organisation', 'statewide', 'Whilst'). There is also a currency symbol '£'. A crucial textual observation is the frequent presence of inputs that are identical except for singular/plural forms (e.g., 'programme' vs 'programmes', 'tyre' vs 'tyres') or casing/semantic variants (e.g., 'Fifa' vs 'Fifa', 'organisers' vs 'organisation'), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness, morphological variation, and a highly dominant recurring set of terms**:
+
+1.  **Overwhelming Dominance of 'organise/recognise/realise' Variants:** For nearly all inputs, the output lists are overwhelmingly populated by variations of `organising`, `organised`, `recognised`, `recognise`, `realise`, `realised`, `emphas` (emphasize), `maths`, `£`, and `centre`.
+    *   `programmes`/`programme`: Features `programmes`, `programme`, `organising`, `recognised`, `organised`.
+    *   `Fifa`/`organisers`/`rubbish`/`recognised`/`ageing`/`tyre`/`£`/`practise`/`learnt`/`tyres`/`organisation`: All heavily feature the `organising`/`organised`/`recognised`/`realise`/`realised` cluster, along with `maths`, `£`, `centre`, `emphas`.
+
+2.  **Self-Reference and Morphological Variants:** The input word itself, or a variant of it (e.g., singular/plural, different casing), is almost always present in the output list. This reinforces the direct semantic relationship.
+
+3.  **Specific Semantic Link for 'statewide':** `statewide` maps to `statewide`, `Legislature`, `Wisconsin`, `Illinois`, `Prairie`, which are all geographically or politically relevant terms for 'statewide'.
+
+4.  **Recurrence of British English Spellings:** The presence of `organising`, `recognised`, `realise`, `practise`, `maths`, `centre`, and the `£` symbol strongly suggests that the underlying data set emphasizes or originates from British English spelling conventions.
+
+This is one of the clearest and most consistently applied patterns seen in these tasks. The function appears to specialize in providing various forms of a core set of verbs and related terms, often with a British English bias, for a wide range of inputs, demonstrating extreme sensitivity to exact input string form.
+","The input strings are short, comprising common English nouns (singular and plural), verbs (past participle), adverbs, and proper nouns, along with a currency symbol, with variations in number.","The function consistently maps nearly all input strings to a recurring set of specific terms, predominantly morphological variations of 'organise', 'recognise', and 'realise' (often in British English spelling), along with 'maths' and '£', demonstrating high sensitivity to the exact form of the input string."

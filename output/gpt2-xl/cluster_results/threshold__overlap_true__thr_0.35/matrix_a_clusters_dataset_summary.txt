@@ -1,0 +1,952 @@
+Dataset Pattern Analysis Summary: Matrix A Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 111
+- Cross-cluster source tokens: 4740
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 0 (16 heads):
+  Heads: layer_2_head_17, layer_5_head_9, layer_2_head_24, layer_3_head_2, layer_3_head_9, layer_3_head_12, layer_11_head_21, layer_4_head_6, layer_24_head_20, layer_1_head_24, layer_4_head_16, layer_9_head_20, layer_2_head_5, layer_4_head_22, layer_15_head_6, layer_2_head_13
+  Total source tokens: 1102
+  Common sources: 148
+  Common pairs: 184
+  Top common sources: [('of', 7), ('in', 16), ('by', 16), ('from', 10), (',', 6)]
+  Top common pairs: [('also->\x01', 2), ('should->č', 2), ('Is->\x01', 2)]
+
+Cluster 1 (18 heads):
+  Heads: layer_17_head_24, layer_10_head_10, layer_5_head_12, layer_10_head_17, layer_3_head_12, layer_3_head_15, layer_3_head_17, layer_14_head_0, layer_4_head_0, layer_1_head_15, layer_4_head_6, layer_24_head_20, layer_17_head_4, layer_4_head_16, layer_2_head_5, layer_15_head_6, layer_7_head_15, layer_17_head_22
+  Total source tokens: 1250
+  Common sources: 142
+  Common pairs: 115
+  Top common sources: [('a', 16), ('This', 15), ('an', 15), ('That', 15), ('These', 11)]
+  Top common pairs: [('Any->Meadow', 2), ('any->Meadow', 2), ('rather->istered', 2)]
+
+Cluster 2 (20 heads):
+  Heads: layer_5_head_5, layer_7_head_23, layer_18_head_8, layer_5_head_14, layer_13_head_6, layer_3_head_1, layer_18_head_19, layer_21_head_13, layer_3_head_17, layer_3_head_20, layer_4_head_0, layer_6_head_15, layer_17_head_1, layer_24_head_20, layer_9_head_12, layer_19_head_21, layer_17_head_10, layer_4_head_16, layer_2_head_4, layer_4_head_22
+  Total source tokens: 1370
+  Common sources: 138
+  Common pairs: 193
+  Top common sources: [('If', 16), ('When', 17), ('Because', 16), ('The', 17), ('For', 15)]
+  Top common pairs: [('See->Pastebin', 2), ('What->?:', 3), ('having->intent', 2)]
+
+Cluster 3 (17 heads):
+  Heads: layer_2_head_16, layer_2_head_17, layer_5_head_5, layer_2_head_24, layer_13_head_6, layer_3_head_1, layer_18_head_19, layer_3_head_17, layer_6_head_12, layer_4_head_0, layer_24_head_20, layer_9_head_12, layer_17_head_10, layer_9_head_20, layer_2_head_5, layer_4_head_22, layer_15_head_6
+  Total source tokens: 1179
+  Common sources: 146
+  Common pairs: 192
+  Top common sources: [('With', 14), ('For', 15), ('When', 15), ('In', 15), ('To', 14)]
+  Top common pairs: [('Obama->?:', 2), ('relies->rum', 2), ('NBA->censored', 2)]
+
+Cluster 4 (14 heads):
+  Heads: layer_2_head_17, layer_10_head_10, layer_2_head_23, layer_24_head_20, layer_9_head_12, layer_17_head_4, layer_9_head_18, layer_4_head_16, layer_9_head_20, layer_2_head_5, layer_9_head_24, layer_4_head_22, layer_3_head_17, layer_15_head_6
+  Total source tokens: 930
+  Common sources: 146
+  Common pairs: 192
+  Top common sources: [('While', 11), ('When', 11), ('without', 8), ('and', 9), ('In', 9)]
+  Top common pairs: [('ON->�', 2), ('Having->ċ', 2), ('And->\x01', 2)]
+
+Cluster 5 (11 heads):
+  Heads: layer_7_head_20, layer_2_head_19, layer_5_head_14, layer_1_head_19, layer_23_head_16, layer_1_head_24, layer_3_head_9, layer_2_head_5, layer_1_head_3, layer_6_head_7, layer_3_head_20
+  Total source tokens: 924
+  Common sources: 162
+  Common pairs: 185
+  Top common sources: [(')', 5), ('-', 9), (';', 5), (':', 6), ('("', 4)]
+  Top common pairs: [('-->-)', 3), ('as->progresses', 2), ('not->anymore', 2)]
+
+Cluster 6 (15 heads):
+  Heads: layer_2_head_17, layer_12_head_24, layer_10_head_13, layer_11_head_21, layer_13_head_5, layer_24_head_20, layer_3_head_2, layer_9_head_12, layer_35_head_5, layer_3_head_9, layer_21_head_7, layer_3_head_12, layer_2_head_5, layer_12_head_14, layer_3_head_17
+  Total source tokens: 1055
+  Common sources: 139
+  Common pairs: 191
+  Top common sources: [('and', 11), ('with', 11), ('as', 6), ('or', 15), ('from', 12)]
+  Top common pairs: [('by->glers', 2), ('also->\x01', 2), ('should->č', 2)]
+
+Cluster 7 (20 heads):
+  Heads: layer_17_head_24, layer_5_head_5, layer_2_head_17, layer_10_head_10, layer_13_head_5, layer_13_head_6, layer_3_head_2, layer_6_head_3, layer_3_head_17, layer_4_head_0, layer_11_head_21, layer_24_head_20, layer_17_head_4, layer_9_head_12, layer_4_head_16, layer_9_head_20, layer_2_head_4, layer_2_head_5, layer_4_head_22, layer_15_head_6
+  Total source tokens: 1227
+  Common sources: 140
+  Common pairs: 131
+  Top common sources: [('While', 17), ('When', 17), ('Since', 17), ('If', 16), ('With', 17)]
+  Top common pairs: [('MY->regon', 2), ('Any->Meadow', 2), ('any->Meadow', 2)]
+
+Cluster 8 (31 heads):
+  Heads: layer_2_head_17, layer_10_head_10, layer_7_head_20, layer_5_head_9, layer_10_head_13, layer_13_head_5, layer_3_head_2, layer_21_head_7, layer_3_head_9, layer_3_head_12, layer_6_head_3, layer_6_head_6, layer_3_head_17, layer_6_head_12, layer_14_head_4, layer_4_head_22, layer_11_head_21, layer_17_head_0, layer_11_head_24, layer_24_head_20, layer_9_head_12, layer_27_head_11, layer_35_head_5, layer_9_head_18, layer_7_head_6, layer_2_head_4, layer_2_head_5, layer_9_head_20, layer_12_head_14, layer_10_head_1, layer_15_head_6
+  Total source tokens: 1716
+  Common sources: 139
+  Common pairs: 189
+  Top common sources: [('With', 24), ('when', 19), ('When', 24), ('with', 21), ('or', 27)]
+  Top common pairs: [('be->\x01', 4), ('Is->\x01', 2), ('including->\x01', 2)]
+
+Cluster 9 (25 heads):
+  Heads: layer_12_head_22, layer_2_head_17, layer_10_head_10, layer_7_head_20, layer_5_head_9, layer_12_head_24, layer_13_head_5, layer_3_head_2, layer_21_head_7, layer_3_head_9, layer_3_head_12, layer_6_head_3, layer_6_head_6, layer_3_head_17, layer_14_head_4, layer_11_head_21, layer_11_head_24, layer_24_head_20, layer_9_head_12, layer_27_head_11, layer_35_head_5, layer_9_head_18, layer_7_head_6, layer_2_head_4, layer_2_head_5
+  Total source tokens: 1549
+  Common sources: 133
+  Common pairs: 170
+  Top common sources: [('if', 11), ('when', 18), ('With', 19), ('When', 18), ('from', 18)]
+  Top common pairs: [('must->preferably', 2), ('IF->THEN', 2), ('Throughout->thereafter', 2)]
+
+Cluster 10 (25 heads):
+  Heads: layer_5_head_5, layer_2_head_17, layer_10_head_10, layer_7_head_23, layer_10_head_13, layer_13_head_5, layer_13_head_6, layer_18_head_8, layer_3_head_2, layer_21_head_7, layer_6_head_3, layer_3_head_17, layer_19_head_3, layer_6_head_12, layer_4_head_0, layer_11_head_21, layer_17_head_0, layer_24_head_20, layer_9_head_12, layer_4_head_16, layer_9_head_20, layer_2_head_4, layer_15_head_1, layer_4_head_22, layer_15_head_6
+  Total source tokens: 1429
+  Common sources: 143
+  Common pairs: 189
+  Top common sources: [('With', 22), ('When', 22), ('If', 22), ('While', 22), ('For', 21)]
+  Top common pairs: [('though->ラン', 2), ('Since->?:', 2), ('Vari->Published', 2)]
+
+Cluster 11 (25 heads):
+  Heads: layer_12_head_22, layer_2_head_17, layer_10_head_10, layer_13_head_5, layer_15_head_20, layer_13_head_6, layer_3_head_1, layer_3_head_2, layer_18_head_8, layer_6_head_3, layer_6_head_6, layer_3_head_17, layer_4_head_0, layer_11_head_21, layer_24_head_20, layer_9_head_12, layer_35_head_5, layer_17_head_10, layer_9_head_18, layer_9_head_20, layer_2_head_4, layer_17_head_14, layer_4_head_22, layer_15_head_6, layer_7_head_16
+  Total source tokens: 1473
+  Common sources: 134
+  Common pairs: 155
+  Top common sources: [('With', 24), ('For', 25), ('While', 23), ('When', 23), ('In', 21)]
+  Top common pairs: [('IF->THEN', 4), ('must->preferably', 3), ('requires->tm', 2)]
+
+Cluster 12 (15 heads):
+  Heads: layer_26_head_18, layer_2_head_17, layer_7_head_20, layer_16_head_21, layer_4_head_3, layer_11_head_21, layer_3_head_2, layer_23_head_16, layer_1_head_24, layer_3_head_9, layer_21_head_7, layer_2_head_5, layer_3_head_13, layer_1_head_3, layer_3_head_20
+  Total source tokens: 983
+  Common sources: 166
+  Common pairs: 183
+  Top common sources: [('(', 14), (',', 10), (';', 9), ('and', 6), (':', 9)]
+  Top common pairs: [(')->)', 3), (';->;', 3), (',->?,', 2)]
+
+Cluster 13 (22 heads):
+  Heads: layer_23_head_4, layer_7_head_22, layer_5_head_14, layer_23_head_16, layer_3_head_9, layer_3_head_13, layer_36_head_22, layer_26_head_18, layer_1_head_3, layer_3_head_20, layer_6_head_13, layer_4_head_0, layer_16_head_21, layer_4_head_3, layer_17_head_1, layer_9_head_9, layer_32_head_14, layer_1_head_24, layer_4_head_13, layer_32_head_20, layer_32_head_23, layer_33_head_5
+  Total source tokens: 1464
+  Common sources: 164
+  Common pairs: 123
+  Top common sources: [(');', 14), (').', 19), (':', 17), ('),', 19), ('):', 12)]
+  Top common pairs: [('aditional->Balt', 2), ('DeliveryDate->Balt', 2), ('","->realised', 2)]
+
+Cluster 14 (9 heads):
+  Heads: layer_14_head_0, layer_17_head_24, layer_1_head_15, layer_4_head_6, layer_13_head_8, layer_4_head_16, layer_2_head_5, layer_3_head_15, layer_7_head_15
+  Total source tokens: 889
+  Common sources: 143
+  Common pairs: 67
+  Top common sources: [('My', 8), ('my', 9), ('This', 9), ('Its', 5), ('a', 3)]
+  Top common pairs: [('That->Miko', 2), ('My->ë', 2), ('but->Engineers', 2)]
+
+Cluster 15 (15 heads):
+  Heads: layer_5_head_5, layer_2_head_17, layer_10_head_10, layer_13_head_5, layer_13_head_6, layer_24_head_20, layer_3_head_2, layer_9_head_12, layer_17_head_4, layer_4_head_16, layer_9_head_20, layer_2_head_4, layer_15_head_1, layer_3_head_17, layer_15_head_6
+  Total source tokens: 972
+  Common sources: 137
+  Common pairs: 189
+  Top common sources: [('When', 14), ('While', 14), ('In', 12), ('If', 13), ('Since', 13)]
+  Top common pairs: [('See->Pastebin', 2), ('though->ラン', 2), ('Rather->Pastebin', 2)]
+
+Cluster 16 (11 heads):
+  Heads: layer_2_head_17, layer_10_head_10, layer_7_head_23, layer_24_head_20, layer_9_head_12, layer_9_head_20, layer_2_head_5, layer_9_head_24, layer_4_head_22, layer_3_head_17, layer_15_head_6
+  Total source tokens: 835
+  Common sources: 142
+  Common pairs: 176
+  Top common sources: [('With', 9), ('not', 6), ('While', 9), ('For', 10), ('When', 9)]
+  Top common pairs: [('Of->\x01', 2), ('And->\x01', 2), ('Even->\x01', 2)]
+
+Cluster 17 (17 heads):
+  Heads: layer_23_head_4, layer_5_head_14, layer_23_head_16, layer_3_head_9, layer_3_head_13, layer_26_head_18, layer_1_head_3, layer_3_head_20, layer_29_head_12, layer_16_head_21, layer_4_head_3, layer_19_head_13, layer_17_head_1, layer_32_head_14, layer_1_head_24, layer_32_head_20, layer_33_head_5
+  Total source tokens: 1093
+  Common sources: 163
+  Common pairs: 104
+  Top common sources: [(':', 15), (';', 15), (',', 14), (');', 11), ('),', 14)]
+  Top common pairs: [('aditional->Balt', 2), ('DeliveryDate->Balt', 2), ('","->realised', 2)]
+
+Cluster 18 (14 heads):
+  Heads: layer_14_head_4, layer_2_head_17, layer_7_head_20, layer_11_head_21, layer_17_head_0, layer_18_head_8, layer_11_head_24, layer_3_head_2, layer_21_head_7, layer_3_head_9, layer_6_head_3, layer_10_head_1, layer_3_head_17, layer_19_head_3
+  Total source tokens: 1098
+  Common sources: 141
+  Common pairs: 94
+  Top common sources: [('than', 14), ('after', 6), ('because', 9), ('or', 14), ('although', 7)]
+  Top common pairs: [('while->etheless', 2), ('prior->viz', 2), ('goes->respective', 2)]
+
+Cluster 19 (6 heads):
+  Heads: layer_2_head_15, layer_4_head_16, layer_5_head_8, layer_6_head_1, layer_1_head_15, layer_4_head_6
+  Total source tokens: 670
+  Common sources: 141
+  Common pairs: 46
+  Top common sources: [('An', 5), ('A', 6), ('It', 5), ('a', 4), ('an', 6)]
+  Top common pairs: [('eventually->iHUD', 2), ('ultimately->iHUD', 2), ('pretending->reg', 2)]
+
+Cluster 20 (5 heads):
+  Heads: layer_6_head_12, layer_2_head_17, layer_4_head_22, layer_3_head_17, layer_17_head_4
+  Total source tokens: 563
+  Common sources: 160
+  Common pairs: 164
+  Top common sources: [('so', 5), ('Since', 5), ('which', 4), ('When', 5), ('Because', 5)]
+  Top common pairs: [('can->\x01', 2), ('what->RandomRedditor', 2), ('makes->\x01', 2)]
+
+Cluster 21 (17 heads):
+  Heads: layer_10_head_7, layer_5_head_14, layer_23_head_16, layer_13_head_21, layer_26_head_18, layer_1_head_3, layer_6_head_7, layer_3_head_20, layer_32_head_0, layer_29_head_12, layer_4_head_0, layer_16_head_22, layer_1_head_18, layer_1_head_19, layer_32_head_14, layer_37_head_19, layer_1_head_24
+  Total source tokens: 1215
+  Common sources: 152
+  Common pairs: 78
+  Top common sources: [('(', 15), ('•', 9), ('-', 10), ('//', 7), ('("', 9)]
+  Top common pairs: [('->->vernment', 2), ('myself->[+', 2), ('the->vernment', 2)]
+
+Cluster 22 (18 heads):
+  Heads: layer_5_head_5, layer_10_head_10, layer_13_head_6, layer_3_head_1, layer_18_head_18, layer_18_head_19, layer_21_head_13, layer_3_head_17, layer_4_head_0, layer_6_head_15, layer_11_head_19, layer_24_head_20, layer_9_head_12, layer_19_head_21, layer_17_head_10, layer_2_head_4, layer_17_head_14, layer_4_head_22
+  Total source tokens: 1338
+  Common sources: 137
+  Common pairs: 190
+  Top common sources: [('When', 16), ('Although', 16), ('While', 15), ('This', 16), ('There', 14)]
+  Top common pairs: [('See->Pastebin', 2), ('What->?:', 3), ('having->intent', 2)]
+
+Cluster 23 (13 heads):
+  Heads: layer_2_head_17, layer_4_head_0, layer_10_head_10, layer_13_head_6, layer_3_head_1, layer_3_head_2, layer_6_head_24, layer_9_head_12, layer_24_head_20, layer_17_head_10, layer_2_head_4, layer_3_head_17, layer_7_head_16
+  Total source tokens: 963
+  Common sources: 135
+  Common pairs: 177
+  Top common sources: [('Since', 13), ('If', 13), ('With', 13), ('While', 13), ('For', 13)]
+  Top common pairs: [('that->\x01', 2), ('by->glers', 2), ('also->\x01', 2)]
+
+Cluster 24 (12 heads):
+  Heads: layer_14_head_3, layer_14_head_4, layer_2_head_17, layer_7_head_20, layer_13_head_5, layer_11_head_24, layer_3_head_2, layer_1_head_24, layer_3_head_9, layer_21_head_7, layer_3_head_12, layer_10_head_1
+  Total source tokens: 964
+  Common sources: 134
+  Common pairs: 188
+  Top common sources: [('when', 9), ('When', 10), ('without', 7), ('or', 12), ('because', 11)]
+  Top common pairs: [('than->elsewhere', 2), ('like->aspirin', 2), ('Since->)?', 2)]
+
+Cluster 25 (8 heads):
+  Heads: layer_6_head_12, layer_10_head_10, layer_5_head_12, layer_24_head_20, layer_17_head_4, layer_4_head_16, layer_15_head_6, layer_7_head_15
+  Total source tokens: 725
+  Common sources: 153
+  Common pairs: 132
+  Top common sources: [('when', 4), ('how', 8), ('a', 8), ('was', 8), ('if', 7)]
+  Top common pairs: [('Do->guiName', 3), ('isn->alright', 2), ('We->ourselves', 5)]
+
+Cluster 26 (13 heads):
+  Heads: layer_2_head_17, layer_7_head_20, layer_11_head_21, layer_5_head_12, layer_13_head_5, layer_3_head_2, layer_27_head_11, layer_35_head_5, layer_9_head_18, layer_4_head_16, layer_3_head_12, layer_2_head_5, layer_6_head_6
+  Total source tokens: 927
+  Common sources: 137
+  Common pairs: 179
+  Top common sources: [('when', 10), ('after', 8), ('Since', 11), ('if', 8), ('When', 9)]
+  Top common pairs: [('before->anchester', 2), ('by->glers', 2), ('should->č', 2)]
+
+Cluster 27 (2 heads):
+  Heads: layer_18_head_1, layer_19_head_2
+  Total source tokens: 305
+  Common sources: 78
+  Common pairs: 191
+  Top common sources: [('"', 2), ('.,', 2), (')', 2), ('Since', 2), ('."', 2)]
+  Top common pairs: [('In->Genie', 2), ('recommend->fortunately', 2), ('correctly->heartedly', 2)]
+
+Cluster 28 (7 heads):
+  Heads: layer_2_head_17, layer_21_head_7, layer_9_head_24, layer_17_head_0, layer_18_head_8, layer_21_head_14, layer_3_head_17
+  Total source tokens: 695
+  Common sources: 140
+  Common pairs: 180
+  Top common sources: [('although', 4), ('With', 6), ('While', 6), ('without', 6), ('but', 7)]
+  Top common pairs: [('ing->RandomRedditor', 2), ('.->\x01', 2), ('on->\x18', 2)]
+
+Cluster 29 (9 heads):
+  Heads: layer_17_head_24, layer_17_head_22, layer_4_head_6, layer_10_head_17, layer_11_head_0, layer_4_head_16, layer_3_head_15, layer_8_head_22, layer_1_head_6
+  Total source tokens: 837
+  Common sources: 145
+  Common pairs: 12
+  Top common sources: [('any', 9), ('a', 9), ('Some', 8), ('an', 9), ('A', 8)]
+  Top common pairs: [('With->pora', 2), ('there->subtract', 2), ('Having->estern', 2)]
+
+Cluster 30 (15 heads):
+  Heads: layer_6_head_13, layer_7_head_22, layer_16_head_21, layer_4_head_3, layer_1_head_16, layer_9_head_9, layer_23_head_16, layer_4_head_12, layer_3_head_9, layer_32_head_20, layer_3_head_13, layer_4_head_23, layer_26_head_18, layer_33_head_5, layer_3_head_20
+  Total source tokens: 1144
+  Common sources: 168
+  Common pairs: 197
+  Top common sources: [(').', 14), (')', 13), ('):', 8), ('"),', 14), ('?).', 14)]
+  Top common pairs: [('TO->frivol', 2), ('upon->Blazing', 2), ('insurg->ache', 2)]
+
+Cluster 31 (4 heads):
+  Heads: layer_4_head_12, layer_3_head_13, layer_8_head_20, layer_7_head_6
+  Total source tokens: 521
+  Common sources: 142
+  Common pairs: 179
+  Top common sources: [(',', 2), ('-', 2), ('Nitrome', 4), ('ÃÂÃÂÃÂÃÂ', 4), ('��士', 4)]
+  Top common pairs: [('to->ラン', 2), ('and->ラン', 2), (')->anchester', 2)]
+
+Cluster 32 (6 heads):
+  Heads: layer_4_head_12, layer_35_head_5, layer_2_head_17, layer_7_head_6, layer_8_head_20, layer_3_head_2
+  Total source tokens: 626
+  Common sources: 143
+  Common pairs: 166
+  Top common sources: [(',', 6), ('if', 4), ('to', 4), ('of', 4), ('in', 3)]
+  Top common pairs: [('areas->bu', 2), ('Orderable->aminer', 2), ('as->ラン', 2)]
+
+Cluster 33 (6 heads):
+  Heads: layer_9_head_20, layer_9_head_24, layer_2_head_23, layer_17_head_0, layer_15_head_6, layer_8_head_22
+  Total source tokens: 658
+  Common sources: 144
+  Common pairs: 23
+  Top common sources: [('both', 3), ('Not', 6), ('no', 3), ('not', 5), ('like', 5)]
+  Top common pairs: [('essentially->whis', 2), ('first->EVER', 3), ('height->accomp', 2)]
+
+Cluster 34 (5 heads):
+  Heads: layer_4_head_16, layer_3_head_12, layer_5_head_12, layer_10_head_1, layer_17_head_4
+  Total source tokens: 578
+  Common sources: 154
+  Common pairs: 177
+  Top common sources: [('Since', 4), ('if', 3), ('when', 4), ('When', 5), ('what', 4)]
+  Top common pairs: [('but->nonetheless', 4), ('/->alike', 3), ('and->alike', 3)]
+
+Cluster 35 (6 heads):
+  Heads: layer_2_head_17, layer_9_head_18, layer_5_head_8, layer_5_head_9, layer_2_head_5, layer_3_head_2
+  Total source tokens: 599
+  Common sources: 138
+  Common pairs: 181
+  Top common sources: [('With', 5), ('with', 6), ('or', 3), ('-', 3), ('On', 5)]
+  Top common pairs: [('Between->\x01', 2), ("'t->Catalog", 2), ('should->č', 2)]
+
+Cluster 36 (6 heads):
+  Heads: layer_1_head_24, layer_16_head_22, layer_6_head_19, layer_13_head_21, layer_5_head_14, layer_6_head_7
+  Total source tokens: 652
+  Common sources: 161
+  Common pairs: 189
+  Top common sources: [('(', 6), ('[[', 6), ('({', 5), ("('", 6), ('("', 6)]
+  Top common pairs: [('-"->"!', 3), ('."[->:]', 3), ('"…->"!', 3)]
+
+Cluster 37 (12 heads):
+  Heads: layer_14_head_4, layer_2_head_17, layer_42_head_10, layer_8_head_2, layer_13_head_5, layer_3_head_2, layer_9_head_12, layer_27_head_11, layer_35_head_5, layer_9_head_18, layer_3_head_12, layer_6_head_6
+  Total source tokens: 934
+  Common sources: 136
+  Common pairs: 70
+  Top common sources: [('from', 12), ('during', 6), ('By', 12), ('From', 12), ('through', 5)]
+  Top common pairs: [('although->nonetheless', 2), ('Once->revert', 2), ('comes->inks', 2)]
+
+Cluster 38 (5 heads):
+  Heads: layer_2_head_15, layer_5_head_8, layer_5_head_9, layer_6_head_1, layer_1_head_15
+  Total source tokens: 598
+  Common sources: 127
+  Common pairs: 53
+  Top common sources: [('1', 5), ('An', 4), ('A', 5), ('B', 5), ('C', 4)]
+  Top common pairs: [('eventually->iHUD', 2), ('ultimately->iHUD', 2), ('surely->baugh', 2)]
+
+Cluster 39 (13 heads):
+  Heads: layer_29_head_12, layer_23_head_4, layer_16_head_21, layer_33_head_3, layer_5_head_14, layer_41_head_10, layer_32_head_14, layer_23_head_16, layer_32_head_20, layer_32_head_23, layer_26_head_18, layer_33_head_5, layer_3_head_20
+  Total source tokens: 893
+  Common sources: 157
+  Common pairs: 188
+  Top common sources: [(';', 12), (',', 9), ('.:', 12), ('-', 7), (':', 11)]
+  Top common pairs: [('=->=', 5), ('``->``', 4), (':->:', 6)]
+
+Cluster 40 (16 heads):
+  Heads: layer_23_head_4, layer_5_head_14, layer_41_head_10, layer_23_head_16, layer_3_head_9, layer_3_head_13, layer_36_head_22, layer_26_head_18, layer_3_head_20, layer_16_head_21, layer_4_head_3, layer_17_head_1, layer_32_head_14, layer_32_head_20, layer_32_head_23, layer_33_head_5
+  Total source tokens: 1057
+  Common sources: 161
+  Common pairs: 95
+  Top common sources: [(':', 14), (';', 14), (');', 13), ('.:', 15), ('.)', 10)]
+  Top common pairs: [('aditional->Balt', 2), ('DeliveryDate->Balt', 2), ('","->realised', 2)]
+
+Cluster 41 (3 heads):
+  Heads: layer_2_head_4, layer_8_head_18, layer_6_head_24
+  Total source tokens: 451
+  Common sources: 95
+  Common pairs: 169
+  Top common sources: [('WITH', 3), ('OUR', 2), ('WE', 3), ('WHEN', 3), ('YOU', 3)]
+  Top common pairs: [('I->myself', 2), ('we->ourselves', 2), ('us->ourselves', 2)]
+
+Cluster 42 (11 heads):
+  Heads: layer_12_head_22, layer_2_head_17, layer_7_head_20, layer_14_head_4, layer_13_head_5, layer_11_head_24, layer_15_head_20, layer_3_head_2, layer_9_head_18, layer_21_head_7, layer_10_head_1
+  Total source tokens: 876
+  Common sources: 133
+  Common pairs: 151
+  Top common sources: [('although', 6), ('if', 7), ('when', 10), ('When', 10), ('After', 10)]
+  Top common pairs: [('must->preferably', 2), ('requires->tm', 2), ('IF->THEN', 2)]
+
+Cluster 43 (13 heads):
+  Heads: layer_14_head_4, layer_2_head_17, layer_7_head_20, layer_12_head_22, layer_13_head_5, layer_11_head_24, layer_3_head_2, layer_27_head_11, layer_35_head_5, layer_9_head_18, layer_21_head_7, layer_12_head_14, layer_6_head_6
+  Total source tokens: 975
+  Common sources: 136
+  Common pairs: 96
+  Top common sources: [('if', 8), ('when', 9), ('since', 10), ('After', 11), ('after', 11)]
+  Top common pairs: [('Once->revert', 2), ('despite->still', 2), ('although->still', 2)]
+
+Cluster 44 (6 heads):
+  Heads: layer_2_head_17, layer_7_head_20, layer_21_head_7, layer_5_head_12, layer_11_head_24, layer_10_head_1
+  Total source tokens: 651
+  Common sources: 141
+  Common pairs: 163
+  Top common sources: [('Since', 5), ('until', 5), ('if', 4), ('when', 6), ('When', 6)]
+  Top common pairs: [('before->anchester', 2), ('How->\x18', 2), ('to->\x01', 2)]
+
+Cluster 45 (7 heads):
+  Heads: layer_11_head_0, layer_4_head_16, layer_3_head_15, layer_10_head_17, layer_12_head_17, layer_8_head_22, layer_17_head_22
+  Total source tokens: 718
+  Common sources: 154
+  Common pairs: 184
+  Top common sources: [('one', 3), ('any', 7), ('three', 4), ('each', 4), ('some', 5)]
+  Top common pairs: [('2->4', 2), ('two->simultaneously', 2), ('three->consecut', 2)]
+
+Cluster 46 (8 heads):
+  Heads: layer_12_head_22, layer_14_head_4, layer_13_head_5, layer_11_head_24, layer_15_head_20, layer_9_head_12, layer_3_head_2, layer_7_head_16
+  Total source tokens: 723
+  Common sources: 132
+  Common pairs: 142
+  Top common sources: [('if', 5), ('when', 6), ('When', 7), ('Despite', 7), ('After', 8)]
+  Top common pairs: [('IF->THEN', 3), ('must->preferably', 2), ('requires->tm', 2)]
+
+Cluster 47 (6 heads):
+  Heads: layer_12_head_22, layer_2_head_4, layer_8_head_17, layer_15_head_20, layer_9_head_12, layer_7_head_16
+  Total source tokens: 673
+  Common sources: 123
+  Common pairs: 151
+  Top common sources: [('Since', 6), ('During', 6), ('With', 6), ('In', 6), ('While', 6)]
+  Top common pairs: [('IF->THEN', 5), ('must->preferably', 3), ('requires->tm', 2)]
+
+Cluster 48 (7 heads):
+  Heads: layer_11_head_0, layer_7_head_24, layer_3_head_15, layer_10_head_17, layer_12_head_17, layer_8_head_22, layer_1_head_6
+  Total source tokens: 720
+  Common sources: 153
+  Common pairs: 185
+  Top common sources: [('Three', 7), ('seven', 7), ('one', 5), ('any', 7), ('three', 6)]
+  Top common pairs: [('2->4', 2), ('three->consecut', 3), ('Fourth->iversary', 3)]
+
+Cluster 49 (7 heads):
+  Heads: layer_11_head_0, layer_7_head_24, layer_9_head_24, layer_3_head_15, layer_10_head_17, layer_8_head_22, layer_1_head_6
+  Total source tokens: 727
+  Common sources: 151
+  Common pairs: 185
+  Top common sources: [('one', 5), ('any', 7), ('three', 5), ('two', 6), ('several', 7)]
+  Top common pairs: [('fourth->iversary', 3), ('2->4', 2), ('four->consecut', 3)]
+
+Cluster 50 (11 heads):
+  Heads: layer_4_head_3, layer_6_head_8, layer_41_head_10, layer_32_head_14, layer_23_head_16, layer_32_head_20, layer_3_head_13, layer_4_head_23, layer_26_head_18, layer_33_head_5, layer_3_head_20
+  Total source tokens: 804
+  Common sources: 161
+  Common pairs: 110
+  Top common sources: [('):', 8), ('),', 9), ('!)', 11), (':', 9), (').', 10)]
+  Top common pairs: [('reception->."[', 2), (');->advertising', 2), (');->Description', 2)]
+
+Cluster 51 (5 heads):
+  Heads: layer_32_head_14, layer_29_head_12, layer_5_head_14, layer_35_head_3, layer_23_head_16
+  Total source tokens: 542
+  Common sources: 156
+  Common pairs: 192
+  Top common sources: [(',[', 5), ("',", 3), ('/', 4), ('>,', 5), (',-', 5)]
+  Top common pairs: [('–->–', 4), ('…->…', 4), (':"->:"', 4)]
+
+Cluster 52 (3 heads):
+  Heads: layer_9_head_1, layer_18_head_2, layer_13_head_7
+  Total source tokens: 441
+  Common sources: 99
+  Common pairs: 168
+  Top common sources: [('us', 3), ('myself', 3), ('their', 3), ('girl', 2), ('your', 3)]
+  Top common pairs: [('I->myself', 3), ('you->yourself', 3), ('we->ourselves', 3)]
+
+Cluster 53 (10 heads):
+  Heads: layer_32_head_0, layer_24_head_9, layer_29_head_12, layer_37_head_3, layer_33_head_11, layer_16_head_22, layer_35_head_3, layer_34_head_2, layer_41_head_24, layer_13_head_21
+  Total source tokens: 926
+  Common sources: 157
+  Common pairs: 187
+  Top common sources: [("('", 9), ('["', 8), ("'(", 10), ("['", 10), ('("', 9)]
+  Top common pairs: [('($->)"', 2), (').->(', 2), ('()->})', 2)]
+
+Cluster 54 (10 heads):
+  Heads: layer_14_head_4, layer_2_head_17, layer_13_head_5, layer_3_head_2, layer_27_head_11, layer_26_head_3, layer_35_head_5, layer_9_head_18, layer_3_head_12, layer_6_head_6
+  Total source tokens: 782
+  Common sources: 135
+  Common pairs: 67
+  Top common sources: [('from', 10), ('over', 4), ('during', 7), ('By', 10), ('under', 4)]
+  Top common pairs: [('although->nonetheless', 2), ('Once->revert', 2), ('comes->inks', 2)]
+
+Cluster 55 (3 heads):
+  Heads: layer_12_head_21, layer_14_head_12, layer_11_head_2
+  Total source tokens: 415
+  Common sources: 116
+  Common pairs: 195
+  Top common sources: [('On', 3), ('<', 3), ('=', 3), ('With', 3), ('�', 2)]
+  Top common pairs: [('|->terday', 3), ('�->]+', 3), ('�->Reloaded', 3)]
+
+Cluster 56 (6 heads):
+  Heads: layer_8_head_8, layer_12_head_23, layer_14_head_7, layer_7_head_8, layer_22_head_4, layer_5_head_2
+  Total source tokens: 654
+  Common sources: 181
+  Common pairs: 196
+  Top common sources: [('resulted', 6), ('were', 5), ('had', 5), ('became', 6), ('lasted', 6)]
+  Top common pairs: [('Create->cknow', 2), ('begins->begins', 2), ('accounted->Was', 2)]
+
+Cluster 57 (4 heads):
+  Heads: layer_22_head_15, layer_13_head_0, layer_10_head_3, layer_23_head_8
+  Total source tokens: 487
+  Common sources: 167
+  Common pairs: 200
+  Top common sources: [('about', 4), ('make', 4), ('almost', 4), ('who', 4), ('could', 4)]
+  Top common pairs: [('s->s', 3), (',->,', 3), ('how->how', 3)]
+
+Cluster 58 (10 heads):
+  Heads: layer_32_head_0, layer_10_head_7, layer_16_head_22, layer_6_head_19, layer_5_head_14, layer_35_head_3, layer_37_head_19, layer_11_head_3, layer_13_head_21, layer_6_head_7
+  Total source tokens: 934
+  Common sources: 154
+  Common pairs: 183
+  Top common sources: [('(', 10), ('[[', 6), ('<', 9), ('[', 10), ('(*', 7)]
+  Top common pairs: [(");->('", 2), ('].->[', 2), ('],->[', 2)]
+
+Cluster 59 (8 heads):
+  Heads: layer_32_head_0, layer_16_head_22, layer_6_head_19, layer_5_head_14, layer_35_head_3, layer_37_head_19, layer_3_head_10, layer_13_head_21
+  Total source tokens: 838
+  Common sources: 163
+  Common pairs: 183
+  Top common sources: [('(', 8), ('[[', 6), ('<', 7), ("('", 8), ('("', 8)]
+  Top common pairs: [('].->[', 2), (').->(', 2), ('];->[', 2)]
+
+Cluster 60 (6 heads):
+  Heads: layer_37_head_3, layer_38_head_10, layer_44_head_5, layer_33_head_11, layer_34_head_2, layer_35_head_3
+  Total source tokens: 666
+  Common sources: 164
+  Common pairs: 186
+  Top common sources: [('′', 6), ('—"', 6), ('�', 2), ('``', 6), ('"—', 6)]
+  Top common pairs: [('Sox->–', 3), ('oding->--', 2), ('Macron->--', 2)]
+
+Cluster 61 (11 heads):
+  Heads: layer_30_head_19, layer_9_head_1, layer_21_head_22, layer_27_head_4, layer_23_head_10, layer_5_head_13, layer_13_head_7, layer_14_head_16, layer_24_head_22, layer_8_head_19, layer_24_head_7
+  Total source tokens: 851
+  Common sources: 160
+  Common pairs: 169
+  Top common sources: [('heroine', 11), ('girl', 10), ('Woman', 10), ('her', 11), ('herself', 11)]
+  Top common pairs: [('male->him', 2), ('Lisa->herself', 7), ('Kathleen->herself', 7)]
+
+Cluster 62 (4 heads):
+  Heads: layer_16_head_17, layer_3_head_23, layer_26_head_23, layer_19_head_1
+  Total source tokens: 514
+  Common sources: 110
+  Common pairs: 7
+  Top common sources: [('30', 3), ('28', 4), ('17', 4), ('26', 3), ('36', 4)]
+  Top common pairs: [('142->bog', 2), ('177->roy', 2), ('-->BAD', 2)]
+
+Cluster 63 (7 heads):
+  Heads: layer_3_head_5, layer_28_head_22, layer_4_head_15, layer_5_head_8, layer_6_head_1, layer_1_head_15, layer_2_head_11
+  Total source tokens: 742
+  Common sources: 127
+  Common pairs: 187
+  Top common sources: [('B', 7), ('C', 7), ('D', 7), ('F', 7), ('L', 7)]
+  Top common pairs: [('S->hetti', 5), ('RE->actionDate', 4), ('L->Digest', 3)]
+
+Cluster 64 (3 heads):
+  Heads: layer_41_head_24, layer_42_head_2, layer_35_head_3
+  Total source tokens: 427
+  Common sources: 118
+  Common pairs: 164
+  Top common sources: [('[[', 3), ('>', 2), ('»', 2), ('『', 3), ("''.", 3)]
+  Top common pairs: [('``->``', 3), ('�->�', 3), ('|->|', 2)]
+
+Cluster 65 (5 heads):
+  Heads: layer_27_head_14, layer_7_head_21, layer_8_head_14, layer_24_head_2, layer_21_head_18
+  Total source tokens: 585
+  Common sources: 186
+  Common pairs: 197
+  Top common sources: [('bunch', 5), ('nice', 5), ('basically', 5), ('anyways', 5), ('EVERY', 5)]
+  Top common pairs: [('kinda->kinda', 4), ('goddamn->goddamn', 4), ('utilizing->utilizing', 3)]
+
+Cluster 66 (10 heads):
+  Heads: layer_11_head_13, layer_15_head_11, layer_7_head_21, layer_15_head_17, layer_27_head_14, layer_4_head_14, layer_11_head_5, layer_24_head_2, layer_28_head_2, layer_21_head_18
+  Total source tokens: 846
+  Common sources: 187
+  Common pairs: 188
+  Top common sources: [('Thankfully', 9), ('anyways', 10), ('scarcely', 9), ('alot', 9), ('Anyway', 6)]
+  Top common pairs: [('utilize->utilizing', 7), ('kinda->kinda', 7), ('utilized->utilizing', 7)]
+
+Cluster 67 (12 heads):
+  Heads: layer_30_head_19, layer_21_head_22, layer_27_head_4, layer_23_head_10, layer_5_head_13, layer_13_head_7, layer_14_head_16, layer_24_head_22, layer_36_head_16, layer_34_head_5, layer_8_head_19, layer_24_head_7
+  Total source tokens: 902
+  Common sources: 164
+  Common pairs: 171
+  Top common sources: [('Marie', 9), ('heroine', 12), ('Woman', 10), ('herself', 12), ('girls', 11)]
+  Top common pairs: [('sons->boys', 2), ('Boys->boys', 2), ('boy->boy', 2)]
+
+Cluster 68 (10 heads):
+  Heads: layer_9_head_0, layer_12_head_23, layer_14_head_7, layer_27_head_10, layer_8_head_8, layer_27_head_15, layer_7_head_5, layer_7_head_8, layer_28_head_0, layer_31_head_22
+  Total source tokens: 899
+  Common sources: 187
+  Common pairs: 155
+  Top common sources: [('were', 10), ('had', 10), ('looked', 10), ('was', 10), ('did', 8)]
+  Top common pairs: [('could->hindsight', 3), ('conquered->oried', 2), ('>->iken', 2)]
+
+Cluster 69 (5 heads):
+  Heads: layer_19_head_5, layer_15_head_11, layer_15_head_17, layer_30_head_14, layer_28_head_2
+  Total source tokens: 563
+  Common sources: 191
+  Common pairs: 191
+  Top common sources: [('doubtless', 5), ('approximately', 5), ('utilizing', 5), ('anyways', 5), ('scarcely', 5)]
+  Top common pairs: [('however->whilst', 4), ('alot->alot', 4), ('unsurprisingly->unsurprisingly', 4)]
+
+Cluster 70 (4 heads):
+  Heads: layer_4_head_12, layer_0_head_3, layer_8_head_20, layer_7_head_6
+  Total source tokens: 531
+  Common sources: 119
+  Common pairs: 102
+  Top common sources: [('externalToEVA', 4), ('-', 4), ('�', 2), ('ÃÂÃÂÃÂÃÂ', 4), ('embedreportprint', 4)]
+  Top common pairs: [('the->Skydragon', 2), ('areas->bu', 2), ('T->Skydragon', 2)]
+
+Cluster 71 (8 heads):
+  Heads: layer_11_head_13, layer_7_head_21, layer_15_head_17, layer_11_head_5, layer_2_head_9, layer_30_head_14, layer_28_head_2, layer_21_head_18
+  Total source tokens: 749
+  Common sources: 189
+  Common pairs: 182
+  Top common sources: [('doubtless', 8), ('utilizing', 8), ('anyways', 8), ('scarcely', 8), ('Additionally', 8)]
+  Top common pairs: [('regarding->utilizing', 4), ('approximately->utilizing', 4), ('Additionally->utilizing', 4)]
+
+Cluster 72 (8 heads):
+  Heads: layer_11_head_13, layer_15_head_11, layer_15_head_17, layer_21_head_18, layer_11_head_5, layer_30_head_14, layer_28_head_2, layer_6_head_9
+  Total source tokens: 758
+  Common sources: 189
+  Common pairs: 186
+  Top common sources: [('doubtless', 8), ('utilizing', 8), ('anyways', 8), ('scarcely', 8), ('regarding', 8)]
+  Top common pairs: [('approximately->utilizing', 4), ('constitute->hitherto', 4), ('utilize->utilizing', 4)]
+
+Cluster 73 (3 heads):
+  Heads: layer_41_head_24, layer_42_head_2, layer_38_head_8
+  Total source tokens: 433
+  Common sources: 98
+  Common pairs: 167
+  Top common sources: [('[[', 2), ('>', 2), ('........', 2), ('␣ÂłÂł', 3), ('}}}', 3)]
+  Top common pairs: [('\xad->\xad', 3), ('--->``', 2), ('``->``', 2)]
+
+Cluster 74 (6 heads):
+  Heads: layer_11_head_13, layer_19_head_5, layer_15_head_11, layer_15_head_17, layer_30_head_14, layer_21_head_18
+  Total source tokens: 629
+  Common sources: 188
+  Common pairs: 191
+  Top common sources: [('doubtless', 6), ('stating', 6), ('approximately', 6), ('utilizing', 6), ('anyways', 6)]
+  Top common pairs: [('constitute->hitherto', 4), ('thats->alot', 4), ('scarcely->hitherto', 4)]
+
+Cluster 75 (7 heads):
+  Heads: layer_27_head_14, layer_7_head_21, layer_27_head_2, layer_29_head_4, layer_24_head_2, layer_21_head_16, layer_21_head_18
+  Total source tokens: 733
+  Common sources: 186
+  Common pairs: 197
+  Top common sources: [('anyways', 7), ('thats', 7), ('freaking', 7), ('shitty', 7), ('crappy', 7)]
+  Top common pairs: [('utilizing->utilizing', 4), ('nowadays->nowadays', 4), ('profoundly->profoundly', 4)]
+
+Cluster 76 (8 heads):
+  Heads: layer_30_head_20, layer_29_head_14, layer_24_head_12, layer_46_head_14, layer_4_head_17, layer_35_head_14, layer_30_head_13, layer_5_head_1
+  Total source tokens: 655
+  Common sources: 195
+  Common pairs: 197
+  Top common sources: [('organisers', 8), ('metres', 8), ('organis', 8), ('Firstly', 8), ('organisations', 8)]
+  Top common pairs: [('cinem->organizational', 2), ('NYC->Defence', 2), (':-->longtime', 2)]
+
+Cluster 77 (4 heads):
+  Heads: layer_38_head_10, layer_44_head_5, layer_35_head_11, layer_37_head_3
+  Total source tokens: 538
+  Common sources: 123
+  Common pairs: 185
+  Top common sources: [('––', 4), ('…)', 4), ('−', 3), ('′', 4), ('…."', 4)]
+  Top common pairs: [('--->--', 3), ('..->..', 3), ('—->—', 3)]
+
+Cluster 78 (2 heads):
+  Heads: layer_32_head_17, layer_32_head_19
+  Total source tokens: 324
+  Common sources: 67
+  Common pairs: 0
+  Top common sources: [('Hindu', 2), ('Hyder', 2), ('Chinese', 2), ('Chennai', 2), ('India', 2)]
+
+Cluster 79 (4 heads):
+  Heads: layer_16_head_17, layer_1_head_9, layer_26_head_23, layer_19_head_1
+  Total source tokens: 504
+  Common sources: 120
+  Common pairs: 9
+  Top common sources: [('30', 3), ('28', 4), ('17', 4), ('26', 3), ('60', 4)]
+  Top common pairs: [('same->yard', 2), ('2008->Dres', 2), ('ri->kun', 2)]
+
+Cluster 80 (2 heads):
+  Heads: layer_25_head_1, layer_19_head_24
+  Total source tokens: 325
+  Common sources: 74
+  Common pairs: 198
+  Top common sources: [('outdated', 2), ('lack', 2), ('pointless', 2), ('desperation', 2), ('inappropriately', 2)]
+  Top common pairs: [('failing->Worse', 2), ('incapable->Worse', 2), ('fraudulent->sabotage', 2)]
+
+Cluster 81 (2 heads):
+  Heads: layer_16_head_4, layer_23_head_24
+  Total source tokens: 328
+  Common sources: 72
+  Common pairs: 198
+  Top common sources: [('outdated', 2), ('pointless', 2), ('decent', 2), ('pathetic', 2), ('typical', 2)]
+  Top common pairs: [('early->(<', 2), ('huge->(>', 2), ('immediately->aneously', 2)]
+
+Cluster 82 (2 heads):
+  Heads: layer_5_head_7, layer_29_head_9
+  Total source tokens: 330
+  Common sources: 56
+  Common pairs: 88
+  Top common sources: [('Maryland', 2), ('Tennessee', 2), ('Louisiana', 2), ('Boston', 2), ('Romanian', 2)]
+  Top common pairs: [('Tampa->Florida', 2), ('Iceland->Islanders', 2), ('Connecticut->icut', 2)]
+
+Cluster 83 (2 heads):
+  Heads: layer_16_head_24, layer_16_head_15
+  Total source tokens: 288
+  Common sources: 110
+  Common pairs: 0
+  Top common sources: [('endured', 2), ('complained', 2), ('chose', 2), ('fears', 2), ('said', 2)]
+
+Cluster 84 (5 heads):
+  Heads: layer_26_head_23, layer_1_head_9, layer_16_head_17, layer_35_head_24, layer_3_head_23
+  Total source tokens: 601
+  Common sources: 141
+  Common pairs: 152
+  Top common sources: [('28', 5), ('17', 4), ('37', 4), ('33', 2), ('25', 5)]
+  Top common pairs: [('9->9', 2), ('11->11', 2), ('18->18', 2)]
+
+Cluster 85 (3 heads):
+  Heads: layer_1_head_9, layer_19_head_1, layer_3_head_23
+  Total source tokens: 425
+  Common sources: 75
+  Common pairs: 2
+  Top common sources: [('3', 3), ('30', 3), ('1', 3), ('2', 3), ('28', 3)]
+  Top common pairs: [('John->Jr', 2), ('V->MQ', 2)]
+
+Cluster 86 (7 heads):
+  Heads: layer_30_head_20, layer_1_head_11, layer_21_head_10, layer_2_head_22, layer_30_head_11, layer_46_head_14, layer_24_head_4
+  Total source tokens: 712
+  Common sources: 176
+  Common pairs: 187
+  Top common sources: [('Canada', 7), ('Saskatchewan', 7), ('Edmonton', 7), ('Canadians', 7), ('Ottawa', 7)]
+  Top common pairs: [('Australian->Detroit', 2), ('NGO->NASCAR', 2), ('democratically->NASCAR', 2)]
+
+Cluster 87 (3 heads):
+  Heads: layer_35_head_16, layer_44_head_3, layer_37_head_10
+  Total source tokens: 453
+  Common sources: 64
+  Common pairs: 166
+  Top common sources: [('3', 3), ('four', 3), ('Three', 3), ('seven', 3), ('twenty', 3)]
+  Top common pairs: [('1->2', 3), ('9->2', 2), ('3->2', 3)]
+
+Cluster 88 (3 heads):
+  Heads: layer_12_head_5, layer_15_head_4, layer_10_head_4
+  Total source tokens: 391
+  Common sources: 130
+  Common pairs: 176
+  Top common sources: [('four', 3), ('3', 3), ('Three', 3), ('separated', 3), ('seven', 2)]
+  Top common pairs: [('splitting->versus', 3), ('two->twins', 3), ('both->Both', 2)]
+
+Cluster 89 (8 heads):
+  Heads: layer_1_head_11, layer_34_head_18, layer_2_head_22, layer_27_head_9, layer_42_head_24, layer_30_head_8, layer_21_head_10, layer_24_head_4
+  Total source tokens: 746
+  Common sources: 169
+  Common pairs: 180
+  Top common sources: [('Japan', 6), ('Italian', 7), ('Tokyo', 7), ('Lithuania', 7), ('Indonesian', 7)]
+  Top common pairs: [('Halifax->Halifax', 6), ('Indonesia->Mang', 2), ('ía->Colomb', 2)]
+
+Cluster 90 (2 heads):
+  Heads: layer_6_head_4, layer_16_head_12
+  Total source tokens: 328
+  Common sources: 70
+  Common pairs: 184
+  Top common sources: [('placed', 2), ('putting', 2), ('adds', 2), ('found', 2), ('gives', 2)]
+  Top common pairs: [('know->intimately', 2), ('see->firsthand', 2), ('set->abl', 2)]
+
+Cluster 91 (5 heads):
+  Heads: layer_42_head_24, layer_1_head_11, layer_21_head_10, layer_29_head_5, layer_24_head_4
+  Total source tokens: 531
+  Common sources: 169
+  Common pairs: 166
+  Top common sources: [('Montreal', 5), ('Indonesian', 5), ('Saskatchewan', 5), ('Manitoba', 5), ('Edmonton', 5)]
+  Top common pairs: [('Vancouver->Vancouver', 5), ('Nevada->Nevada', 5), ('Charleston->Charleston', 5)]
+
+Cluster 92 (8 heads):
+  Heads: layer_30_head_20, layer_29_head_14, layer_24_head_12, layer_2_head_22, layer_46_head_14, layer_35_head_14, layer_30_head_13, layer_5_head_1
+  Total source tokens: 668
+  Common sources: 192
+  Common pairs: 1
+  Top common sources: [('organisers', 8), ('emphas', 8), ('metres', 8), ('Firstly', 8), ('organisations', 8)]
+  Top common pairs: [('(=->Howell', 2)]
+
+Cluster 93 (2 heads):
+  Heads: layer_8_head_6, layer_7_head_0
+  Total source tokens: 319
+  Common sources: 80
+  Common pairs: 197
+  Top common sources: [('suggestions', 2), ('remarks', 2), ('insight', 2), ('restrictions', 2), ('clashes', 2)]
+  Top common pairs: [('questions->unanswered', 2), ('requirements->erous', 2), ('requirement->erous', 2)]
+
+Cluster 94 (4 heads):
+  Heads: layer_43_head_15, layer_1_head_11, layer_30_head_8, layer_24_head_4
+  Total source tokens: 473
+  Common sources: 171
+  Common pairs: 165
+  Top common sources: [('Tokyo', 4), ('Mexican', 4), ('Poland', 4), ('Denmark', 4), ('Swedish', 4)]
+  Top common pairs: [('Yemen->Yemeni', 4), ('Libya->Libyan', 4), ('Emir->Emir', 4)]
+
+Cluster 95 (2 heads):
+  Heads: layer_15_head_19, layer_16_head_5
+  Total source tokens: 325
+  Common sources: 66
+  Common pairs: 188
+  Top common sources: [('257', 2), ('248', 2), ('753', 2), ('686', 2), ('154', 2)]
+  Top common pairs: [('s->assetsadobe', 2), ('l->nant', 2), ('26->hner', 2)]
+
+Cluster 96 (8 heads):
+  Heads: layer_30_head_20, layer_29_head_14, layer_24_head_12, layer_46_head_14, layer_35_head_14, layer_33_head_1, layer_30_head_13, layer_5_head_1
+  Total source tokens: 655
+  Common sources: 194
+  Common pairs: 2
+  Top common sources: [('organisers', 8), ('metres', 8), ('organis', 8), ('organisations', 8), ('Firstly', 7)]
+  Top common pairs: [('keley->TRUMP', 2), ('(=->Howell', 2)]
+
+Cluster 97 (8 heads):
+  Heads: layer_30_head_18, layer_33_head_12, layer_38_head_19, layer_31_head_13, layer_4_head_18, layer_25_head_8, layer_28_head_1, layer_29_head_10
+  Total source tokens: 789
+  Common sources: 138
+  Common pairs: 133
+  Top common sources: [('1980', 5), ('1996', 6), ('1984', 5), ('2008', 7), ('1962', 8)]
+  Top common pairs: [('15->1916', 2), ('188->1988', 2), ('2006->2006', 5)]
+
+Cluster 98 (8 heads):
+  Heads: layer_30_head_20, layer_29_head_14, layer_24_head_12, layer_46_head_14, layer_31_head_14, layer_35_head_14, layer_30_head_13, layer_5_head_1
+  Total source tokens: 630
+  Common sources: 195
+  Common pairs: 1
+  Top common sources: [('organisers', 8), ('metres', 8), ('organis', 8), ('Firstly', 8), ('organisations', 8)]
+  Top common pairs: [('(=->Howell', 2)]
+
+Cluster 99 (9 heads):
+  Heads: layer_30_head_18, layer_38_head_19, layer_5_head_15, layer_23_head_14, layer_31_head_13, layer_4_head_18, layer_25_head_8, layer_28_head_1, layer_29_head_10
+  Total source tokens: 904
+  Common sources: 141
+  Common pairs: 143
+  Top common sources: [('1980', 5), ('1983', 3), ('1991', 7), ('1992', 5), ('1996', 6)]
+  Top common pairs: [('15->1916', 2), ('87->1987', 3), ('Active->Active', 2)]
+
+Cluster 100 (6 heads):
+  Heads: layer_25_head_16, layer_23_head_22, layer_26_head_13, layer_26_head_14, layer_22_head_20, layer_22_head_6
+  Total source tokens: 619
+  Common sources: 164
+  Common pairs: 165
+  Top common sources: [('372', 6), ('518', 6), ('142', 6), ('154', 4), ('82', 5)]
+  Top common pairs: [('55->55', 3), ('77->77', 3), ('78->78', 3)]
+
+Cluster 101 (4 heads):
+  Heads: layer_26_head_14, layer_22_head_20, layer_22_head_6, layer_32_head_13
+  Total source tokens: 469
+  Common sources: 161
+  Common pairs: 187
+  Top common sources: [('368', 4), ('154', 4), ('105', 4), ('136', 4), ('52', 3)]
+  Top common pairs: [('114->phthal', 3), ('calcium->ENG', 3), ('266->Barg', 3)]
+
+Cluster 102 (3 heads):
+  Heads: layer_26_head_23, layer_35_head_24, layer_31_head_7
+  Total source tokens: 433
+  Common sources: 100
+  Common pairs: 143
+  Top common sources: [('79', 3), ('49', 3), ('53', 3), ('81', 3), ('45', 3)]
+  Top common pairs: [('9->9', 3), ('4->4', 3), ('6->6', 3)]
+
+Cluster 103 (2 heads):
+  Heads: layer_23_head_5, layer_34_head_4
+  Total source tokens: 328
+  Common sources: 61
+  Common pairs: 149
+  Top common sources: [('parent', 2), ('daughters', 2), ('school', 2), ('School', 2), ('Family', 2)]
+  Top common pairs: [('child->Parents', 2), ('chool->Parents', 2), ('children->Parents', 2)]
+
+Cluster 104 (6 heads):
+  Heads: layer_25_head_15, layer_5_head_4, layer_29_head_0, layer_8_head_18, layer_6_head_24, layer_41_head_14
+  Total source tokens: 680
+  Common sources: 174
+  Common pairs: 195
+  Top common sources: [('WITH', 6), ('THEY', 6), ('THREE', 6), ('LOW', 6), ('WE', 2)]
+  Top common pairs: [('hassle->hassle', 2), ('OWN->EQU', 2), ('YES->BLACK', 3)]
+
+Cluster 105 (6 heads):
+  Heads: layer_25_head_15, layer_5_head_4, layer_29_head_0, layer_8_head_18, layer_43_head_12, layer_41_head_14
+  Total source tokens: 685
+  Common sources: 176
+  Common pairs: 192
+  Top common sources: [('WITH', 6), ('HAVE', 6), ('THEY', 6), ('LOW', 6), ('WE', 2)]
+  Top common pairs: [('hassle->hassle', 2), ('NEW->BLACK', 4), ('indirectly->indirectly', 2)]
+
+Cluster 106 (3 heads):
+  Heads: layer_25_head_16, layer_28_head_15, layer_22_head_6
+  Total source tokens: 408
+  Common sources: 125
+  Common pairs: 168
+  Top common sources: [('162', 3), ('271', 3), ('283', 3), ('68', 3), ('385', 3)]
+  Top common pairs: [('198->198', 2), ('77->77', 2), ('58->58', 2)]
+
+Cluster 107 (2 heads):
+  Heads: layer_40_head_8, layer_28_head_24
+  Total source tokens: 324
+  Common sources: 64
+  Common pairs: 161
+  Top common sources: [('heaviest', 2), ('miniature', 2), ('wide', 2), ('lighter', 2), ('giant', 2)]
+  Top common pairs: [('strong->strong', 2), ('wide->wide', 2), ('broad->broad', 2)]
+
+Cluster 108 (2 heads):
+  Heads: layer_34_head_8, layer_42_head_21
+  Total source tokens: 330
+  Common sources: 63
+  Common pairs: 178
+  Top common sources: [('Movie', 2), ('Artist', 2), ('Movies', 2), ('cinema', 2), ('photographer', 2)]
+  Top common pairs: [('sound->audio', 2), ('music->music', 2), ('camer->camer', 2)]
+
+Cluster 109 (4 heads):
+  Heads: layer_2_head_8, layer_30_head_23, layer_38_head_22, layer_29_head_23
+  Total source tokens: 512
+  Common sources: 170
+  Common pairs: 198
+  Top common sources: [('aviation', 4), ('airplanes', 4), ('sailed', 4), ('Aircraft', 4), ('Flight', 3)]
+  Top common pairs: [('sail->sail', 4), ('Trek->Trek', 3), ('Sherlock->Sherlock', 3)]
+
+Cluster 110 (2 heads):
+  Heads: layer_42_head_0, layer_38_head_17
+  Total source tokens: 326
+  Common sources: 71
+  Common pairs: 188
+  Top common sources: [('veggies', 2), ('drank', 2), ('cocoa', 2), ('breweries', 2), ('meals', 2)]
+  Top common pairs: [('oil->oil', 2), ('drink->drink', 2), ('cook->cook', 2)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  'although' appears in clusters: [2, 7, 8, 9, 10, 11, 15, 16, 18, 22, 23, 24, 28, 42, 43, 44, 46, 47, 57]
+  'But' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 28, 30, 32, 33, 35, 36, 37, 40, 42, 43, 44, 54]
+  'WITH' appears in clusters: [0, 2, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 17, 18, 21, 22, 23, 24, 26, 30, 32, 35, 37, 39, 40, 41, 42, 43, 44, 46, 54, 104, 105]
+  'against' appears in clusters: [0, 4, 6, 7, 8, 9, 10, 11, 12, 15, 18, 23, 24, 26, 32, 35, 37, 42, 43, 54, 57]
+  'about' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 28, 30, 32, 33, 35, 37, 42, 43, 46, 54]
+  '(' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40, 42, 43, 44, 50, 51, 53, 54, 58, 59, 60, 63, 64]
+  'Since' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 32, 34, 35, 37, 41, 42, 43, 44, 46, 47, 54]
+  '-' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 21, 22, 23, 24, 26, 28, 30, 31, 32, 35, 36, 37, 39, 40, 42, 43, 44, 46, 50, 51, 53, 54, 55, 58, 59, 64, 73, 77]
+  '.' appears in clusters: [0, 1, 2, 3, 5, 6, 7, 8, 9, 12, 13, 17, 21, 22, 30, 31, 39, 40, 50, 51, 57, 68]
+  'On' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 22, 23, 24, 25, 26, 28, 30, 32, 33, 35, 37, 38, 41, 42, 43, 44, 46, 47, 54, 63]
+  'What' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 30, 33, 34, 35, 37, 38, 39, 40, 42, 43, 44, 45, 46, 47, 54, 63]
+  ',' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 16, 17, 18, 21, 22, 23, 24, 26, 30, 31, 36, 39, 40, 50, 51, 53, 57, 60, 68, 77]
+  'so' appears in clusters: [8, 9, 18, 24, 42, 43, 44]
+  'who' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 32, 33, 34, 35, 36, 37, 42, 43, 44, 45, 46, 49, 54, 58]
+  'During' appears in clusters: [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 20, 22, 23, 24, 25, 26, 28, 30, 31, 32, 34, 35, 37, 40, 41, 42, 43, 44, 46, 47, 54, 58]
+  'If' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 46, 47, 50, 54, 56, 58, 70]
+  'until' appears in clusters: [0, 6, 7, 8, 9, 10, 11, 12, 15, 18, 23, 24, 26, 28, 32, 35, 37, 42, 43, 44, 46, 54]
+  'which' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 32, 33, 34, 35, 37, 39, 40, 42, 43, 44, 49, 50, 51, 54, 57]
+  'With' appears in clusters: [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 30, 32, 33, 35, 37, 38, 40, 41, 42, 43, 44, 46, 47, 54, 57, 63]
+  'ON' appears in clusters: [41, 104, 105]
+  'were' appears in clusters: [0, 6, 8, 21, 56, 57, 68]
+  'had' appears in clusters: [56, 68]
+  'In' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 18, 19, 20, 22, 23, 24, 25, 26, 28, 29, 30, 31, 32, 33, 34, 35, 37, 38, 41, 42, 43, 44, 46, 47, 54, 70]
+  'was' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 32, 34, 35, 36, 37, 39, 40, 42, 43, 44, 46, 54, 56, 68]
+  'While' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 18, 20, 22, 23, 24, 25, 26, 27, 28, 30, 31, 32, 33, 34, 35, 37, 41, 42, 43, 44, 46, 47, 54, 58, 70]
+  'would' appears in clusters: [37, 48, 49, 56, 57, 68]
+  'As' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 32, 34, 35, 37, 38, 42, 43, 44, 46, 47, 54]
+  'around' appears in clusters: [54, 57]
+  'Of' appears in clusters: [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 22, 23, 24, 25, 26, 28, 32, 33, 35, 37, 38, 40, 42, 43, 46, 47, 54, 63]
+  'because' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26, 28, 30, 32, 33, 34, 35, 36, 37, 39, 40, 42, 43, 44, 46, 47, 50, 54, 55, 58]
+  'been' appears in clusters: [0, 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 18, 20, 23, 24, 25, 26, 32, 34, 35, 37, 42, 43, 44, 46, 54, 56, 68]
+  'like' appears in clusters: [0, 4, 6, 7, 8, 9, 10, 11, 12, 15, 16, 18, 23, 24, 26, 28, 33, 37, 42, 43, 44, 46, 49, 54]
+  'Was' appears in clusters: [0, 6, 7, 8, 10, 11, 56, 68]
+  'from' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 32, 33, 34, 35, 37, 40, 42, 43, 44, 46, 47, 48, 49, 54]
+  's' appears in clusters: [0, 19, 35, 38, 63]
+  'Not' appears in clusters: [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 18, 21, 22, 23, 24, 25, 26, 28, 29, 30, 32, 33, 34, 35, 37, 42, 43, 44, 45, 48, 49, 54]
+  'For' appears in clusters: [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 22, 23, 24, 25, 26, 28, 30, 32, 33, 35, 37, 38, 40, 41, 42, 43, 44, 46, 47, 54]
+  'Unlike' appears in clusters: [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 15, 16, 18, 20, 22, 23, 28, 33, 42, 43, 46, 47, 49]
+  'At' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 18, 21, 22, 23, 24, 26, 32, 34, 35, 37, 38, 41, 42, 43, 44, 46, 47, 54]
+  'if' appears in clusters: [0, 1, 4, 6, 7, 8, 9, 10, 11, 12, 15, 18, 23, 24, 26, 32, 34, 35, 37, 42, 43, 44, 46, 47, 54]
+  'for' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 32, 33, 35, 37, 38, 40, 42, 43, 46, 47, 48, 49, 50, 54, 70]
+  'when' appears in clusters: [0, 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 15, 16, 18, 20, 22, 23, 24, 25, 26, 28, 32, 34, 35, 37, 42, 43, 44, 46, 47, 54, 57]
+  'before' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 23, 24, 25, 26, 28, 32, 34, 35, 37, 40, 42, 43, 44, 46, 47, 54]
+  'than' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 22, 23, 24, 25, 26, 28, 29, 30, 32, 33, 34, 35, 37, 42, 43, 44, 46, 54]
+  'When' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 30, 32, 33, 34, 35, 36, 37, 40, 41, 42, 43, 44, 46, 47, 54, 57, 58]
+  'over' appears in clusters: [8, 9, 11, 26, 35, 37, 42, 43, 54]
+  'during' appears in clusters: [0, 6, 7, 8, 9, 10, 11, 12, 15, 18, 23, 24, 26, 32, 35, 37, 42, 43, 44, 46, 54, 57]
+  'of' appears in clusters: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 29, 30, 31, 32, 33, 34, 35, 37, 38, 40, 42, 43, 46, 50, 54, 70]
+  'Is' appears in clusters: [0, 2, 3, 4, 7, 8, 10, 11, 15, 16, 22, 23, 56, 68]
+  'also' appears in clusters: [0, 1, 2, 3, 4, 7, 8, 9, 10, 11, 15, 16, 18, 22, 25, 28, 33, 57, 58]

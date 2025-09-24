@@ -1,0 +1,12 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English numbers written out in text form, specifically decades (e.g., 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety') and teens (e.g., 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'nineteen'). There is one instance of casing variation ('twenty' vs 'Twenty'), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **mapping numbers to other numbers within the same range (decades/teens)**:
+
+1.  **Numbers to Other Numbers in the Same Range:** For *every single input string*, the output list overwhelmingly consists of other English numbers written out in text form, specifically from the decades (forty, fifty, sixty, seventy, eighty, ninety) and sometimes the teens. The input number itself is rarely present, but other numbers from the 20-90 range are highly prevalent.
+    *   `fifty`, `twenty`, `thirteen`, `seventeen`, `twelve`, `sixteen`, `fifteen`, `fourteen`, `thirty`, `forty`: All map to `eighty`, `seventy`, `sixty`, `ninety`, `forty`.
+    *   `sixty`, `ninety`, `nineteen`, `seventy`: Also draw heavily from this pool, with slight variations (e.g., `thirty` appearing).
+
+2.  **Sensitivity to Casing:** The distinct output for 'twenty' vs 'Twenty' shows the strong case sensitivity, even though both lists are populated by numbers from the same overall pool.
+
+This is an exceptionally clear and consistently applied pattern. The function appears to specialize in generating a list of other numbers, primarily focusing on decades, from a given numerical input. It acts as a generator for a set of related numbers rather than providing semantic associations.","The input strings are short, comprising common English numbers written out in text form (decades and teens), with variations in casing.","The function consistently maps each input number (in text form) to a list of other English numbers (primarily decades and teens, such as 'eighty', 'seventy', 'sixty', 'ninety'), serving as a generator for related numerical values, and demonstrating high sensitivity to the exact casing of the input."

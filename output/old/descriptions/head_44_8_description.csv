@@ -1,0 +1,17 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English nouns (singular and plural) and verbs/adjectives (present participle, derived adjective), all semantically related to **maritime/coastal environments, transportation, or communities** (e.g., 'village', 'beach', 'island', 'sailing', 'ships', 'navy', 'sailors', 'subway', 'ocean'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'village' vs 'Village', 'beach' vs 'Beach', 'navy' vs 'Navy') or singular/plural forms, which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness, morphological variation, and self-reference within specific categories**:
+
+1.  **Direct Synonyms and Morphological Variants:** For *every single input string*, the output list overwhelmingly consists of direct morphological variations (e.g., singular/plural forms, different casings, noun/verb/adjective forms), synonyms, or very closely associated terms within the same semantic field. The input word itself, or a variant of it, is almost always present multiple times in the output list.
+    *   `village`/`Village`/`villagers`/`villages`: All map extensively to `village`, `Village`, `villages`, `villagers`, `Vill`.
+    *   `beach`: `beach`, `Beach`, `beaches`, `island`, `shore`.
+    *   `island`: `island`, `islands`, `Island`, `Islands`, `beach`.
+    *   `sailing`/`sailors`/`sailor`: `sailing`, `sail`, `sailor`, `Sail`, `maritime`, `sailors`.
+    *   `ships`: `ship`, `ships`, `Ship`, `naval`, `Ships`.
+    *   `navy`/`naval`/`Navy`: `navy`, `Navy`, `naval`, `Naval`, `sailor`.
+    *   `subway`: `subway`, `streetcar`, `Metro`, `Metro`, `metro` (related urban transport).
+    *   `ocean`: `ocean`, `Sea`, `sea`, `Ocean`, `Ocean`.
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized thesaurus or lexical relations tool focused on maritime, coastal, and community-related terminology, and demonstrates extreme sensitivity to exact input string form (including casing and singular/plural).
+","The input strings are short, comprising common English nouns (singular and plural) and verbs/adjectives (present participle, derived adjective) exclusively referring to categories of maritime/coastal environments, transportation, or communities, with variations in casing and number.","The function consistently maps each input noun, verb, or adjective to a list of its direct morphological variants (e.g., singular/plural, verb/noun/adjective forms), synonyms, or highly specific, closely associated terms within the same maritime, coastal, or community-related semantic field, often including the input word itself multiple times."

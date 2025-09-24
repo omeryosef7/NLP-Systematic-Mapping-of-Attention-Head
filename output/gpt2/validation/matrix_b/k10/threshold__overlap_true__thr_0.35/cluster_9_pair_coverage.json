@@ -1,0 +1,58 @@
+{
+  "cluster_id": "cluster_patterns/9",
+  "cluster_size": 3,
+  "pair_count": 25,
+  "cluster_heads": [
+    [
+      8,
+      8
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      11,
+      6
+    ]
+  ],
+  "sample_pairs": [
+    [
+      "table",
+      "Table"
+    ],
+    [
+      "hello",
+      "Hello"
+    ],
+    [
+      "123",
+      "123"
+    ],
+    [
+      "Brazil",
+      "Brazil"
+    ],
+    [
+      "fox",
+      "Fox"
+    ]
+  ],
+  "metrics": {
+    "within_cluster_avg": 0.0,
+    "outside_cluster_avg": 0.0,
+    "difference": 0.0,
+    "ratio": 1.0,
+    "percentage_improvement": 0.0,
+    "times_better": 1.0,
+    "absolute_improvement": 0.0,
+    "within_cluster_std": 0.0,
+    "outside_cluster_std": 0.0,
+    "within_cluster_min": 0.0,
+    "within_cluster_max": 0.0,
+    "outside_cluster_max": 0.0,
+    "outside_cluster_min": 0.0
+  },
+  "all_head_scores": {},
+  "early_terminated": true
+}

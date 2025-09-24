@@ -1,0 +1,14 @@
+{
+  "informal_internet_slang_association": {
+    "Reasoning": "Inputs are informal English words, contractions, or common internet slang. The observed pattern is a mapping to other commonly used internet slang, informal contractions, or popular digital platforms associated with such language, highlighting a distinct lexicon of online communication.",
+    "Input strings": "Informal English words, slang terms, or common digital communication abbreviations.",
+    "Observed pattern": "Outputs are other popular internet slang terms, informal contractions, or social media/video platforms where such language is prevalent.",
+    "example": "lol -> haha"
+  },
+  "political_geographic_entity_relations": {
+    "Reasoning": "Inputs are proper nouns related to political entities (parties, institutions), specific cities, or abbreviations for national organizations/currency. The observed pattern is a mapping to other politically, geographically, or nationally associated entities, including leaders, related organizations, or specific urban centers and national terms.",
+    "Input strings": "Proper nouns identifying political bodies, governmental agencies, specific cities, or national currency/entities.",
+    "Observed pattern": "Outputs are other proper nouns or terms denoting direct political, geographical, or national associations, such as leaders, related organizations, or relevant urban/national concepts.",
+    "example": "LAPD -> NYPD"
+  }
+}

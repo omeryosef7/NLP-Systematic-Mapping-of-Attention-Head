@@ -1,0 +1,14 @@
+{
+  "orthographic_and_minor_phonetic_variations": {
+    "Reasoning": "Each input string consistently maps to a list predominantly composed of the input string itself, but with different capitalization, or to closely related orthographic or phonetic forms of the original string.",
+    "Input strings": "Short English words or sub-word fragments, often appearing as proper nouns or abbreviations.",
+    "Observed pattern": "The outputs are variations of the input token's capitalization or minor orthographic/phonetic alterations, sometimes including abbreviations or very short, related terms.",
+    "example": "Ay -> ay"
+  },
+  "heterogeneous_associative_outputs": {
+    "Reasoning": "These mappings consistently associate short input strings with a diverse collection of outputs, including general nouns, specific technical identifiers, and fragmented or non-standard characters, without direct orthographic or phonetic self-reference.",
+    "Input strings": "Short English words, abbreviations, or proper noun fragments.",
+    "Observed pattern": "The outputs are a varied collection of general terms, specific technical identifiers, and fragmented or symbolic strings.",
+    "example": "Mord -> 龍"
+  }
+}

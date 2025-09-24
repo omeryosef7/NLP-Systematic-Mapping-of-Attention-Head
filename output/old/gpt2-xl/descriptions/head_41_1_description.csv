@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of proper nouns, specifically very common English male first names and surnames (e.g., 'Richard', 'William', 'Thomas', 'Steve', 'Michael', 'Brian', 'Peter', 'James', 'Davis', 'Harry', 'Bill', 'John', 'Mike'). There are numerous instances of capitalization variations and duplicates.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Common Male Names to Other Common Male Names (Dominant Pattern)**: For every single input string, the five output strings are consistently other very common English male first names or surnames. This is the overwhelming and clear pattern, demonstrating a focus on a specific demographic/lexical category.
+    *   **Self-reference**: The input name itself (or a slight casing variant) is almost always present in the output list (e.g., 'Richard', 'William', 'Thomas', 'Steve', 'Michael', 'Brian', 'Peter', 'James', 'Davis', 'Harry', 'Bill', 'John', 'Mike').
+    *   **High Co-occurrence**: Certain names appear frequently across multiple outputs, indicating a very constrained pool of commonly associated names (e.g., 'Stephen', 'David', 'James', 'William', 'Charles', 'Steve', 'Joe', 'Chris').
+    *   **Surname-to-Surname / First Name-to-First Name Association (General)**: The function seems to broadly associate within the category of common male names, regardless of whether the input is primarily a first or last name.
+
+2.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'Thomas' vs 'Thomas', 'Richard' vs 'Richard') map to highly consistent or identical sets of outputs. This strongly indicates a normalization or consistent lookup based on the name lemma, largely ignoring casing and exact instance nuances.
+
+3.  **Limited Fragmentation**: The outputs are almost exclusively full, recognizable names, with very few fragments.
+
+In essence, the function consistently acts as a highly specialized knowledge base, mapping common male names to other very common male names, effectively generating a list of 'similar' names within that specific demographic context.","The input strings are a highly cohesive list of proper nouns, specifically very common English male first names and surnames, with numerous variations in capitalization and duplicates.","The function consistently maps each input proper noun (a common English male name) to a list of five other very common English male first names or surnames, typically including the input name itself, demonstrating a focus on generating associated names within that specific demographic category."

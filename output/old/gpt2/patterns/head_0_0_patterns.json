@@ -1,0 +1,14 @@
+{
+  "proper_noun_reference": {
+    "Reasoning": "A recurring pattern indicates that several input strings are associated with specific proper nouns. These proper nouns can be names of people (e.g., Eric, Marco, Eva, Vaugh), places (e.g., Cameroon), or what appear to be surnames (e.g., Holm, Leigh). This suggests a mapping where an input string links to named entities.",
+    "Input strings": "Short strings, typically corresponding to a single word, a sub-word, or a symbol.",
+    "Observed pattern": "The associated output lists consistently include at least one proper noun, referring to a person, place, or brand.",
+    "example": "horizont -> Marco"
+  },
+  "technical_code_or_fragment": {
+    "Reasoning": "Many input strings are associated with outputs that are not typical dictionary words or standard proper nouns. Instead, they appear to be specific technical codes, symbols, abbreviations, or fragmented/obscure terms (e.g., '****************', '#/', '[', ')', '��', 'DX', 'eur', 'tnc', 'esp', 'Tec'). This suggests a mapping to specialized or non-standard linguistic units.",
+    "Input strings": "Short strings, typically corresponding to a single word, a sub-word, or a special character sequence.",
+    "Observed pattern": "The associated output lists include at least one string that represents a technical code, a specific symbol, an abbreviation, or a non-standard/fragmented word.",
+    "example": "Mark -> )=("
+  }
+}

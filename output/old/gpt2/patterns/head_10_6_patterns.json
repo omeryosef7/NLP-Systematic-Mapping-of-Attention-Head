@@ -1,0 +1,14 @@
+{
+  "word_form_transformations": {
+    "Reasoning": "The inputs are English words (nouns or verbs). The observed pattern is that the outputs are consistently different grammatical forms (e.g., singular/plural, verb/noun variations derived from the same root) or different capitalizations of the input word itself. This mapping focuses on linguistic variations of the *same core lexical item*.",
+    "Input strings": "English nouns or verbs.",
+    "Observed pattern": "The outputs are morphological or case-variations of the input word, maintaining the core lexical item.",
+    "example": "nomination -> nominations"
+  },
+  "conceptual_associations": {
+    "Reasoning": "The inputs are words or acronyms representing specific concepts, roles, actions, or organizations. The outputs include other *distinct* words or entities that are semantically related to the input within a shared conceptual domain, going beyond mere morphological variations of the input word itself.",
+    "Input strings": "Nouns or acronyms referring to specific entities, roles, actions, or organizations.",
+    "Observed pattern": "The outputs are distinct words that represent related concepts, objects, agents, or broader organizational connections to the input.",
+    "example": "FBI -> DOJ"
+  }
+}

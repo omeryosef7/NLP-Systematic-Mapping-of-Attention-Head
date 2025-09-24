@@ -1,0 +1,8 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively proper nouns related to countries, nationalities, major cities, and US states. The mappings consistently provide a list of five strings that are directly associated with the input's geopolitical entity. This includes: 
+1.  **Country-Nationality-Capital/Major City**: For country or nationality inputs (e.g., 'Germany', 'Finnish', 'Haiti', 'Italy', 'Indonesian'), the outputs include the country name, corresponding nationalities (singular and plural), and often its capital or major cities (e.g., 'Helsinki' for 'Finland', 'Jakarta' for 'Indonesia').
+2.  **US State/City**: For US states or cities ('Pittsburgh', 'Minnesota'), the outputs include the state/city name itself, common abbreviations, and associated sports teams (e.g., 'Steelers' for 'Pittsburgh', 'Vikings' for 'Minnesota') or major cities within the state.
+3.  **Regional/Linguistic Groups**: Terms like 'Scandinavian', 'Caribbean' are used for broader regional associations.
+4.  **Case Variations**: The output often includes various case forms of the related terms (e.g., 'German', 'Germany', 'Germans').
+5.  **Input Itself**: The input string (or a direct variation) is almost always present in the output list. 
+This demonstrates a clear pattern of generating terms within the same geopolitical or geographical cluster.","The input strings are a collection of proper nouns, including names of countries, nationalities, major cities, and US states.","The function consistently maps each input string to a list of five geopolitically or geographically related terms, such as country names, nationalities, capital cities, major cities, or associated sports teams, often including case variations of the input itself."

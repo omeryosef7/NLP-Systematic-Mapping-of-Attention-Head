@@ -1,0 +1,15 @@
+raw_response
+"{
+  ""Digital_System_and_Brand_Reference"": {
+    ""Reasoning"": ""This mapping consistently associates common linguistic elements (function words, punctuation) with terms directly related to digital systems, technology brands, and specific identifiers within those domains. Outputs such as 'Xiaomi', 'Toyota', 'Nielsen' (brands), 'cryptoc' (cryptocurrency/crypto-related), 'interstitial' (digital ad format), 'wcs' (web commerce suite), 'msec' (millisecond, a technical unit), 'PUBLIC' (system flag), '20439' (numeric identifier), and 'doi' (Digital Object Identifier) strongly indicate an underlying functional lookup that links generic inputs to a specialized lexicon of digital platforms, technical attributes, and commercial entities."",
+    ""Input strings"": ""The input strings consist primarily of highly frequent English function words (prepositions, conjunctions) and common punctuation symbols."",
+    ""Observed pattern"": ""The mappings provide the most probable subsequent subword tokens, full words, or symbols that frequently follow the input string in diverse textual contexts."",
+    ""example"": ""of -> Xiaomi""
+  },
+  ""Semantic_Qualifiers_and_Abstract_Concepts"": {
+    ""Reasoning"": ""This mapping reveals a distinct pattern where inputs are linked to outputs that are often fragments of common English words or full words denoting abstract qualities, states, or semantic concepts. Outputs like 'surpr' (surprise), 'sugg' (suggest), 'acknow' (acknowledge), 'chall' (challenge), 'mathemat' (mathematical/mathematics), 'qualitative', 'theless' (nevertheless), 'distingu' (distinguish), 'stringent', 'hement', and 'pressed' consistently represent descriptive attributes, cognitive actions, or general abstract notions, indicating a functional lookup based on broader semantic or conceptual associations."",
+    ""Input strings"": ""The input strings consist primarily of highly frequent English function words (prepositions, conjunctions) and common punctuation symbols."",
+    ""Observed pattern"": ""The mappings provide the most probable subsequent subword tokens, full words, or symbols that frequently follow the input string in diverse textual contexts."",
+    ""example"": "", -> sugg""
+  }
+}"

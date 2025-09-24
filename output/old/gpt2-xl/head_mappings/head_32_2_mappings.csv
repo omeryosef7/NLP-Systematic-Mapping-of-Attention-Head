@@ -1,0 +1,16 @@
+Token,Mapping_1,Mapping_2,Mapping_3,Mapping_4,Mapping_5
+' senators','Senator',' senators',' Senators','Senate',' senator'
+' senator','Senator',' senator',' senators','Sen',' Senator'
+' Senate','Senator',' senators',' Senators','Senate',' senate'
+' elections',' Election',' election',' Elections',' Voters','election'
+' Elections',' Election',' election',' Elections',' Voters',' Voter'
+' Romney',' Romney','Romney',' Mitt',' Bain','Obama'
+'Romney','Romney',' Romney',' Mitt',' Bain','Obama'
+' Senators','Senator',' Senators',' senators','Senate',' Senator'
+'Senate',' Senators',' senators','Senator','Senate','Sen'
+' Kickstarter',' backer',' Kickstarter',' backers',' Pledge','Stretch'
+' Sanders',' Sanders','Sanders',' Bernie','Bernie',' Clinton'
+""" '""",""" '""",""" '[""",""" ('""",""" '/""","""='"""
+'Sanders',' Sanders','Sanders',' Bernie','Bernie',' Clinton'
+' Bannon',' Bannon',' Trump','Trump',' Breitbart',' TRUMP'
+' election',' Election',' election',' Elections','election',' Voters'

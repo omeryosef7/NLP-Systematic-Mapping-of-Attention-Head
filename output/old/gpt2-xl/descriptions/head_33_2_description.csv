@@ -1,0 +1,22 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively proper nouns (surnames or given names, and some animal/group names used as proper nouns like 'Rabbit'), and common English nouns (singular and plural) for objects or groups (e.g., 'puppies', 'appliance', 'nonprofits'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Ellie' vs 'Ell', 'puppies' vs 'puppy', 'Rabbit' vs 'rabbit') or singular/plural forms, which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct morphological and lexical variation within specific categories, primarily for proper nouns and related common nouns**:
+
+1.  **Direct Self-Reference and Morphological Variants (Names & Specific Nouns):** For almost every input string, the output list overwhelmingly consists of direct morphological variations (e.g., shorter forms of names, singular/plural, different casings), or very closely associated proper nouns (other surnames, related given names) or common nouns (e.g., related animal terms, types of stores). The input word itself, or a variant of it, is almost always present in the output list.
+    *   `Ellie`: `Ellie`, `Ell`, `Jess`, `Jessie`, `ø` (variants of the name, related names).
+    *   `puppies`/`puppy`: `puppy`, `puppies`, `Pupp`, `pup`, `canine` (direct variants and related term).
+    *   `Avery`: `Avery`, `Courtney`, `Keller`, `Hoffman`, `Manit` (other surnames).
+    *   `appliance`/`appliances`: `appliance`, `appliances`, `Appl`, `Furn`, `Sears` (direct variants, related category, brand).
+    *   `Keller`: `Keller`, `Nichols`, `Alvin`, `Horton`, `Parsons` (other surnames).
+    *   `Bennett`: `Bennett`, `ennett`, `Rab`, `Benn`, `Higgins` (variants of the name, other surnames).
+    *   `Hutchinson`: `Hutchinson`, `Hutch`, `Horton`, `Powell`, `ridges` (variants of name, other surnames).
+    *   `Friedman`: `Friedman`, `Kramer`, `ructose`, `Bridgewater`, `Parsons` (other surnames, related terms).
+    *   `Rabbit`: `Rabbit`, `rabbits`, `rabbit`, `Rabb`, `abbit` (direct variants).
+    *   `nonprofits`: `nonprofits`, `nonprofit`, `Volunte` (volunteer), `Perkins`, `Betsy` (variants, related term, names).
+    *   `Eisenhower`: `Eisenhower`, `Ike`, `hower`, `Patton`, `Dwight` (variants, other related figures).
+    *   `Reynolds`: `Reynolds`, `Reyn`, `Sutherland`, `Recre`, `Ryder` (variants, other surnames).
+    *   `Merrill`: `Merrill`, `MER`, `Mer`, `Meridian`, `MER` (variants, related brand/term).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized lexical knowledge base for proper nouns and related common nouns, providing various morphological and casing forms, as well as lists of other closely associated proper nouns or category-specific terms, demonstrating extreme sensitivity to exact input string form.
+","The input strings are short, comprising proper nouns (surnames, given names, specific animal/group names) and common English nouns (singular and plural) for objects or groups, with variations in casing and number.","The function consistently maps each input string (primarily proper nouns and related common nouns) to a list of its direct morphological variants (e.g., shortened forms, singular/plural), synonyms, or closely associated proper nouns (e.g., other surnames, brands), often including the input itself, acting as a highly precise lexical variation generator."

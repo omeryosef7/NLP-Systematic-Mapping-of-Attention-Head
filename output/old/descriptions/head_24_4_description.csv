@@ -1,0 +1,17 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively proper nouns or adjectives referring to countries, nationalities, or cities (e.g., 'Italian', 'Italy', 'Finnish', 'Indonesian', 'Indonesia', 'Quebec', 'Israeli', 'Israel', 'Haitian', 'Sweden'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Italian' vs 'Italian', 'Italy' vs 'Italy', 'Israel' vs 'Israel') or are related forms (e.g., 'Italian' vs 'Italians' vs 'Italy'), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness and morphological variation within geographical/national categories**:
+
+1.  **Country/Nationality/City to Related Forms:** For almost every input string, the output list consists of direct morphological variations (e.g., country name, nationality adjective, plural nationality noun), related cities/countries, or associated cultural/demographical terms (e.g., military forces, historical figures/concepts). The input word itself, or a variant of it, is almost always present in the output list.
+    *   `Italian`/`Italian`/`Italy`/`Italians`/`Italy`: All consistently map to `Italians`, `Italy`, `Italian`, `Italian`, `Italy` (all direct variants).
+    *   `Finnish`: `Finnish`, `Helsinki`, `Finland`, `Finn`, `Estonia` (nationality, capital, country, related nationality).
+    *   `Indonesian`/`Indonesia`: `Indonesian`, `Indones`, `Jakarta`, `Indonesia`, `Malays` (nationality, short form, capital, country, neighboring country).
+    *   `Quebec`: `Qué`, `Quebec`, `Montreal`, `É`, `É` (related city, other variants, French character).
+    *   `Israeli`/`Israel`/`Israel`: `Israelis`, `IDF` (Israel Defense Forces), `Israeli`, `Israel`, `Jerusalem` (nationality, military, country, capital).
+    *   `Icelandic`: `Icelandic`, `Iceland`, `Ragnar` (Ragnarok, Norse mythology), `Viking`, `Asgard` (all related to Norse/Icelandic culture/history).
+    *   `Haitian`: `Haitian`, `Haiti`, `Hait`, `Colomb` (Colombia/Colombian, neighbor), `Ré` (Réunion/related territory).
+    *   `Sweden`: `Swedish`, `Sweden`, `Swed`, `Scandinavian`, `Gö` (nationality, country, region, common Swedish prefix).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a very specialized and comprehensive geographical/demographical knowledge base, providing terms strongly associated with the input's country, city, or nationality, and demonstrating extreme sensitivity to exact input string form (including casing and minor abbreviations).
+","The input strings are short, comprising proper nouns or adjectives that refer to countries, nationalities, or cities, with variations in casing.","The function consistently maps each input country, nationality, or city to a list of its direct morphological variants (e.g., nationality adjective), related geographical entities, or associated cultural/demographical terms, often including the input itself, demonstrating high sensitivity to the exact form of the input."

@@ -1,0 +1,4 @@
+raw_response
+"```json
+{""Reasoning"": ""The input strings are a mix of common English words (adverbs, conjunctions, quantifiers), and various punctuation marks or symbols, often combined with quotes. A clear semantic pattern is not consistently visible. For punctuation-heavy inputs, the outputs are often arbitrary fragments, special characters, or obscure terms. For words like 'still', 'really', 'never', 'all', 'no', 'or', the outputs are also largely arbitrary, with some recurring (e.g., 'odder', 'Steam'). 'Or' maps to control characters. The function is highly sensitive to exact string matches, as slight variations in punctuation ('"".''""', '""\'\'""', '"",''""') yield distinct outputs. Overall, the patterns are highly arbitrary, with no generalizable rule beyond specific lookups."", ""Input strings"": ""The input strings are common English adverbs, conjunctions, quantifiers, and various punctuation marks/symbols."", ""Observed pattern"": ""Unclear""}
+```"

@@ -1,0 +1,13 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English nouns and verbs (various forms), all semantically related to **games, gaming, or gambling** (e.g., 'gamers', 'gaming', 'gambling', 'game', 'Casino', 'casinos', 'chess', 'gamer', 'games'). There are crucial textual observations regarding casing variations (e.g., 'gamers' vs 'gaming' vs 'gam', 'game' vs 'Game', 'casino' vs 'Casino') and direct morphological variations (e.g., singular/plural, noun/verb forms), which consistently lead to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness, morphological variation, and overwhelming self-reference within specific gaming/gambling categories**:
+
+1.  **Dominant Recurrence of 'Game'/'Gam' and 'Gaming'/'Gambling' Variants:** For *every single input string*, the output list overwhelmingly consists of direct morphological variations of the input word (e.g., noun forms, verb forms, singular/plural, different casings), or very closely associated terms within the 'game', 'gaming', or 'gambling' semantic field. The input word itself, or a variant of it, is almost always present multiple times in the output list.
+    *   `gamers`/`gaming`/`gambling`/`gam`/`game`/`Casino`/`gam`/`casinos`/`gamer`/`Gamer`/`games`/`Gam`/`casino`/`Game`: All map extensively to `gaming`, `Gaming`, `gam`, `Gam`, `GAM`, `gambling`, `gamb`, `game`, `Game`, `GAME`, `gamer`, `Gamer`, `casino`, `Casino`.
+    *   `chess`: `chess`, `games`, `Chess`, `game`, `Gam`.
+
+2.  **Mutual Inclusions:** The mappings are highly interconnected, where different forms of the same root word (e.g., 'game', 'gambl') frequently appear in each other's output lists, forming a dense web of related terms.
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized thesaurus or lexical relations tool focused on terminology related to games, gaming, and gambling, and demonstrates extreme sensitivity to exact input string form (including casing and singular/plural).
+","The input strings are short, comprising common English nouns and verbs (various forms) exclusively referring to categories of games, gaming, or gambling, with variations in casing and morphology.","The function consistently maps each input noun or verb to a list of its direct morphological variants (e.g., singular/plural, different casings, noun/verb forms), or highly specific, closely associated terms within the same game/gaming/gambling semantic field, often including the input word itself multiple times, acting as a specialized thesaurus."

@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English function words, primarily prepositions and modal verbs (e.g., 'at', 'would', 'under', 'after', 'during', 'will', 'on', 'can', 'through', 'before', 'should', 'from', 'by'). Many inputs are duplicates with varying capitalization.
+
+Upon examining the mappings, two main patterns emerge, but with varying degrees of clarity:
+
+1.  **Common Prepositional/Adverbial Phrases (Mostly Clear):** For several prepositions/adverbs (e.g., 'at', 'under', 'after', 'during', 'on', 'through', 'before', 'from'), the outputs are nouns or noun phrases that commonly collocate with that preposition to form a prepositional phrase, often indicating location, time, or manner. Examples:
+    *   'at' maps to 'behest', 'HQ', 'headquarters', 'booth', 'station'.
+    *   'under' maps to 'guise', 'confines', 'supervision', 'vicinity'.
+    *   'after' maps to 'breakup', 'termination', 'landfall', 'debacle'.
+    *   'from' maps to 'standpoint', 'vantage', 'perspective', 'outset'.
+    *   'during' maps to 'downtime', 'phase', 'festivities', 'tenure'.
+2.  **Modal Verbs (Mixed Clarity):** For modal verbs ('would', 'will', 'can', 'should'), the outputs are a mix. 'can' maps clearly to adverbs of manner ('safely', 'easily', 'freely', 'comfortably'). However, 'would' and 'will' map to abstract verbs/phrases ('sooner', 'uate', 'assassinate', 'haunt', 'anytime') that don't always form a clear, generalizable collocation pattern. 'should' maps to fragments and specific terms ('itate', 'ASAP', 'Thumbnail').
+3.  **'by' (Unclear):** 'by' maps to names ('writers', 'Camer', 'Woods', 'ateurs', 'NING'), which is arbitrary.
+
+While there's a strong pattern for prepositional collocations, the outputs for modal verbs and 'by' are less consistently clear or generalizable, preventing a single, fully clear pattern for *all* inputs.","The input strings are exclusively common English function words, primarily prepositions and modal verbs, often repeated with varying capitalization.",Unclear

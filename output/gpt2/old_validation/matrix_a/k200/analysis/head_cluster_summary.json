@@ -1,0 +1,31 @@
+{
+  "total_heads": 144,
+  "heads_with_no_good_clusters": 125,
+  "heads_with_one_good_cluster": 4,
+  "heads_with_multiple_good_clusters": 15,
+  "max_good_clusters_per_head": 7,
+  "total_good_cluster_assignments": 91,
+  "cluster_distribution": {
+    "threshold__overlap_false__thr_0.50_cluster_patterns/12": 4,
+    "threshold__overlap_false__thr_0.35_cluster_patterns/12": 2,
+    "threshold__overlap_true__thr_0.35_cluster_patterns/2": 5,
+    "threshold__overlap_true__thr_0.50_cluster_patterns/2": 5,
+    "threshold__overlap_true__thr_0.25_cluster_patterns/11": 5,
+    "threshold__overlap_false__thr_0.25_cluster_patterns/12": 4,
+    "threshold__overlap_false__thr_0.50_cluster_patterns/13": 2,
+    "threshold__overlap_false__thr_0.35_cluster_patterns/13": 3,
+    "threshold__overlap_true__thr_0.35_cluster_patterns/0": 3,
+    "threshold__overlap_true__thr_0.25_cluster_patterns/3": 8,
+    "threshold__overlap_true__thr_0.25_cluster_patterns/5": 3,
+    "threshold__overlap_false__thr_0.50_cluster_patterns/24": 8,
+    "threshold__overlap_true__thr_0.25_cluster_patterns/0": 1,
+    "threshold__overlap_false__thr_0.35_cluster_patterns/16": 6,
+    "threshold__overlap_true__thr_0.35_cluster_patterns/1": 7,
+    "threshold__overlap_true__thr_0.50_cluster_patterns/1": 7,
+    "threshold__overlap_true__thr_0.25_cluster_patterns/6": 7,
+    "threshold__overlap_false__thr_0.25_cluster_patterns/22": 7,
+    "threshold__overlap_true__thr_0.25_cluster_patterns/2": 1,
+    "threshold__overlap_true__thr_0.25_cluster_patterns/1": 2,
+    "threshold__overlap_true__thr_0.50_cluster_patterns/0": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "punctuation_closure": {
+    "Reasoning": "This mapping consistently takes various forms of opening parentheses, brackets, and quotes (often combined) as input. The outputs are predominantly their corresponding closing counterparts or other common punctuation marks that would complete or balance a textual structure.",
+    "Input strings": "These inputs are combinations of opening parentheses, square brackets, and quotation marks, sometimes interspersed with other symbols.",
+    "Observed pattern": "The outputs are consistently closing parentheses, brackets, or other punctuation marks (like commas or periods) that serve to complete or close a textual structure initiated by the input.",
+    "example": "( -> )"
+  },
+  "word_to_arbitrary_symbolic_sequence": {
+    "Reasoning": "This mapping takes common English words as input. The outputs are consistently highly arbitrary sequences consisting of punctuation, repeated symbols, or short, seemingly random word fragments, indicating a non-semantic, perhaps system-defined, association.",
+    "Input strings": "These inputs are common English words.",
+    "Observed pattern": "The outputs are consistently unusual combinations of punctuation marks, repetitive symbols (e.g., question marks), or brief, unrelated word fragments, bearing no direct linguistic relationship to the input word.",
+    "example": "kill -> ].\""
+  }
+}

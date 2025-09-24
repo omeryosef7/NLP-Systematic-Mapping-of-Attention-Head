@@ -1,0 +1,20 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English nouns, adjectives, or verbs (past participle), predominantly related to location, origin, travel, or demographics (e.g., 'location', 'overseas', 'countries', 'nationality', 'geographical', 'foreigner', 'birthplace', 'abroad', 'donated'). There are clear singular/plural forms (e.g., 'location' vs 'locations', 'youngest' vs 'youngsters', 'country' vs 'countries') and variations in casing, which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness and morphological variation within geographical/demographical categories**:
+
+1.  **Location/Nationality/Origin to Related Forms:** For almost every input string, the output list consists of direct morphological variations (e.g., singular/plural nouns, adjectives, different casings), synonyms, or closely associated terms within the same semantic field. The input word itself, or a variant of it, is almost always present in the output list.
+    *   `location`/`locations`: `Location`, `Location`, `location`, `Locations`, `Located` (all direct variants/related forms).
+    *   `overseas`/`abroad`: `overseas`, `abroad`, `repatri`, `foreigner`, `passport`, `foreigners` (all related to international travel/residence).
+    *   `countries`: `overseas`, `nationality`, `foreigner`, `abroad` (related to international/demographic categories).
+    *   `courthouse`: `courthouse`, `courtroom`, `Located`, `Arlington`, `cathedral` (related places/locations).
+    *   `youngsters`/`youngest`: `Teen`, `teenagers`, `Young`, `juveniles`, `Kids`, `teens`, `youngsters` (all related to young age/demographics).
+    *   `nationality`: `Ethnic`, `nationality`, `foreigner`, `overseas`, `citizenship` (all related to identity/demographics).
+    *   `geographical`/`geographically`: `geography`, `geographical`, `geographically`, `Location`, `Territ` (territory), `Maps` (all related to geography/mapping).
+    *   `foreigner`: `foreigner`, `foreigners`, `Foreign`, `abroad`, `overseas` (all direct variants/related terms).
+    *   `itiner`: `Travel`, `travel`, `Travel`, `travel`, `traveling` (all related to travel).
+    *   `birthplace`: `Located`, `Located`, `Location`, `Location`, `relocate` (all related to location/origin).
+    *   `donated`: `donated`, `donor`, `fundraiser`, `donating`, `donate` (all related to donation).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized lexical knowledge base, providing terms strongly associated with the input's geographical, demographic, or origin-related meaning, and demonstrating extreme sensitivity to exact input string form (including singular/plural and casing).
+","The input strings are short, comprising common English nouns, adjectives, or verbs (past participle), predominantly related to location, origin, travel, or demographics, with variations in number.","The function consistently maps each input noun, adjective, or verb (past participle) to a list of its direct morphological variants (e.g., singular/plural forms), synonyms, or highly specific, closely associated terms within the same geographical, demographic, or origin-related semantic field, often including the input word itself."

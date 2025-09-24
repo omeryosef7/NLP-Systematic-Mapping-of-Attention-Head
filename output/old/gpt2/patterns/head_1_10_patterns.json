@@ -1,0 +1,8 @@
+{
+  "system_fallback_mapping": {
+    "Reasoning": "The input strings consist of a highly diverse set of unusual characters, control codes, technical identifiers, and seemingly random phrases. Regardless of their specific nature, all inputs consistently map to lists composed of a very limited, fixed pool of fragmented words, technical-looking terms, and non-standard Unicode characters. This pattern indicates a default or system-defined fallback mechanism, where various unrecognizable or special inputs are normalized to a predetermined set of arbitrary values, rather than any semantically or structurally meaningful transformation.",
+    "Input strings": "The inputs are a heterogeneous collection of special Unicode characters, hexadecimal escape sequences, a repeated non-standard string, a random English phrase, and a technical identifier.",
+    "Observed pattern": "The outputs for all inputs consistently consist of a small, fixed set of fragmented or technical-sounding English terms and unique Unicode symbols.",
+    "example": "\\x15 -> irect"
+  }
+}

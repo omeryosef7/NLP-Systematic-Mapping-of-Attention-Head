@@ -1,0 +1,804 @@
+{
+  "informal_language_and_digital_communication": [
+    [
+      "lol",
+      "haha"
+    ],
+    [
+      "lol",
+      "lmao"
+    ],
+    [
+      "lol",
+      "rofl"
+    ],
+    [
+      "lol",
+      ";)"
+    ],
+    [
+      "lol",
+      "jk"
+    ],
+    [
+      "brb",
+      "g2g"
+    ],
+    [
+      "brb",
+      "ttyl"
+    ],
+    [
+      "brb",
+      "afk"
+    ],
+    [
+      "brb",
+      "be right back"
+    ],
+    [
+      "brb",
+      "cya"
+    ],
+    [
+      "omg",
+      "wtf"
+    ],
+    [
+      "omg",
+      "ikr"
+    ],
+    [
+      "omg",
+      "smh"
+    ],
+    [
+      "omg",
+      "OMG"
+    ],
+    [
+      "omg",
+      "no way"
+    ],
+    [
+      "btw",
+      "fyi"
+    ],
+    [
+      "btw",
+      "imo"
+    ],
+    [
+      "btw",
+      "tbh"
+    ],
+    [
+      "btw",
+      "by the way"
+    ],
+    [
+      "btw",
+      "just saying"
+    ],
+    [
+      "idk",
+      "idfk"
+    ],
+    [
+      "idk",
+      "dunno"
+    ],
+    [
+      "idk",
+      "no idea"
+    ],
+    [
+      "idk",
+      "who knows"
+    ],
+    [
+      "idk",
+      "beats me"
+    ],
+    [
+      "ikr",
+      "fr"
+    ],
+    [
+      "ikr",
+      "same"
+    ],
+    [
+      "ikr",
+      "tell me about it"
+    ],
+    [
+      "ikr",
+      "you said it"
+    ],
+    [
+      "ikr",
+      "preach"
+    ],
+    [
+      "afk",
+      "brb"
+    ],
+    [
+      "afk",
+      "g2g"
+    ],
+    [
+      "afk",
+      "offline"
+    ],
+    [
+      "afk",
+      "away from keyboard"
+    ],
+    [
+      "afk",
+      "idle"
+    ],
+    [
+      "g2g",
+      "ttyl"
+    ],
+    [
+      "g2g",
+      "cya"
+    ],
+    [
+      "g2g",
+      "gtg"
+    ],
+    [
+      "g2g",
+      "gotta go"
+    ],
+    [
+      "g2g",
+      "peace out"
+    ],
+    [
+      "ttyl",
+      "brb"
+    ],
+    [
+      "ttyl",
+      "g2g"
+    ],
+    [
+      "ttyl",
+      "talk to you later"
+    ],
+    [
+      "ttyl",
+      "catch you later"
+    ],
+    [
+      "ttyl",
+      "bye for now"
+    ],
+    [
+      "cya",
+      "bye"
+    ],
+    [
+      "cya",
+      "later"
+    ],
+    [
+      "cya",
+      "seeya"
+    ],
+    [
+      "cya",
+      "see ya"
+    ],
+    [
+      "cya",
+      "goodbye"
+    ],
+    [
+      "smh",
+      "facepalm"
+    ],
+    [
+      "smh",
+      "sigh"
+    ],
+    [
+      "smh",
+      "shaking my head"
+    ],
+    [
+      "smh",
+      "ugh"
+    ],
+    [
+      "smh",
+      "seriously"
+    ],
+    [
+      "lmao",
+      "lol"
+    ],
+    [
+      "lmao",
+      "rofl"
+    ],
+    [
+      "lmao",
+      "funny"
+    ],
+    [
+      "lmao",
+      "hilarious"
+    ],
+    [
+      "lmao",
+      "dying"
+    ],
+    [
+      "rofl",
+      "lol"
+    ],
+    [
+      "rofl",
+      "lmao"
+    ],
+    [
+      "rofl",
+      "rolling on floor laughing"
+    ],
+    [
+      "rofl",
+      "cracked up"
+    ],
+    [
+      "rofl",
+      "giggles"
+    ],
+    [
+      "jk",
+      "j/k"
+    ],
+    [
+      "jk",
+      "kidding"
+    ],
+    [
+      "jk",
+      "just kidding"
+    ],
+    [
+      "jk",
+      "not serious"
+    ],
+    [
+      "jk",
+      "lol jk"
+    ],
+    [
+      "fr",
+      "ikr"
+    ],
+    [
+      "fr",
+      "for real"
+    ],
+    [
+      "fr",
+      "seriously"
+    ],
+    [
+      "fr",
+      "no cap"
+    ],
+    [
+      "fr",
+      "on god"
+    ],
+    [
+      "no cap",
+      "fr"
+    ],
+    [
+      "no cap",
+      "cap"
+    ],
+    [
+      "no cap",
+      "for real"
+    ],
+    [
+      "no cap",
+      "facts"
+    ],
+    [
+      "no cap",
+      "true"
+    ],
+    [
+      "cap",
+      "no cap"
+    ],
+    [
+      "cap",
+      "lying"
+    ],
+    [
+      "cap",
+      "exaggerating"
+    ],
+    [
+      "cap",
+      "fake"
+    ],
+    [
+      "cap",
+      "false"
+    ],
+    [
+      "facts",
+      "no cap"
+    ],
+    [
+      "facts",
+      "true"
+    ],
+    [
+      "facts",
+      "indeed"
+    ],
+    [
+      "facts",
+      "truth"
+    ],
+    [
+      "facts",
+      "reality"
+    ],
+    [
+      "tbh",
+      "honestly"
+    ],
+    [
+      "tbh",
+      "to be honest"
+    ],
+    [
+      "tbh",
+      "truthfully"
+    ],
+    [
+      "tbh",
+      "ngl"
+    ],
+    [
+      "tbh",
+      "straight up"
+    ],
+    [
+      "ngl",
+      "tbh"
+    ],
+    [
+      "ngl",
+      "not gonna lie"
+    ],
+    [
+      "ngl",
+      "admittedly"
+    ],
+    [
+      "ngl",
+      "honestly"
+    ],
+    [
+      "ngl",
+      "confess"
+    ],
+    [
+      "imo",
+      "imho"
+    ],
+    [
+      "imo",
+      "in my opinion"
+    ],
+    [
+      "imo",
+      "i think"
+    ],
+    [
+      "imo",
+      "personally"
+    ],
+    [
+      "imo",
+      "my take"
+    ],
+    [
+      "imho",
+      "imo"
+    ],
+    [
+      "imho",
+      "in my humble opinion"
+    ],
+    [
+      "imho",
+      "i honestly think"
+    ],
+    [
+      "imho",
+      "to me"
+    ],
+    [
+      "imho",
+      "my belief"
+    ],
+    [
+      "fyi",
+      "for your info"
+    ],
+    [
+      "fyi",
+      "just so you know"
+    ],
+    [
+      "fyi",
+      "heads up"
+    ],
+    [
+      "fyi",
+      "note"
+    ],
+    [
+      "fyi",
+      "information"
+    ],
+    [
+      "wbu",
+      "hbu"
+    ],
+    [
+      "wbu",
+      "what about you"
+    ],
+    [
+      "wbu",
+      "how about you"
+    ],
+    [
+      "wbu",
+      "and you"
+    ],
+    [
+      "wbu",
+      "your turn"
+    ],
+    [
+      "hbu",
+      "wbu"
+    ],
+    [
+      "hbu",
+      "how about you"
+    ],
+    [
+      "hbu",
+      "what about you"
+    ],
+    [
+      "hbu",
+      "and you"
+    ],
+    [
+      "hbu",
+      "your turn"
+    ],
+    [
+      "wyd",
+      "what you doing"
+    ],
+    [
+      "wyd",
+      "what are you doing"
+    ],
+    [
+      "wyd",
+      "sup"
+    ],
+    [
+      "wyd",
+      "whats up"
+    ],
+    [
+      "wyd",
+      "what's good"
+    ],
+    [
+      "sup",
+      "whats up"
+    ],
+    [
+      "sup",
+      "what's good"
+    ],
+    [
+      "sup",
+      "how are you"
+    ],
+    [
+      "sup",
+      "yo"
+    ],
+    [
+      "sup",
+      "hey"
+    ],
+    [
+      "hru",
+      "how are you"
+    ],
+    [
+      "hru",
+      "how u doing"
+    ],
+    [
+      "hru",
+      "how's life"
+    ],
+    [
+      "hru",
+      "you good"
+    ],
+    [
+      "hru",
+      "alright"
+    ],
+    [
+      "asap",
+      "pronto"
+    ],
+    [
+      "asap",
+      "right away"
+    ],
+    [
+      "asap",
+      "immediately"
+    ],
+    [
+      "asap",
+      "urgent"
+    ],
+    [
+      "asap",
+      "quick"
+    ],
+    [
+      "diy",
+      "do it yourself"
+    ],
+    [
+      "diy",
+      "handmade"
+    ],
+    [
+      "diy",
+      "craft"
+    ],
+    [
+      "diy",
+      "build"
+    ],
+    [
+      "diy",
+      "create"
+    ],
+    [
+      "irl",
+      "in real life"
+    ],
+    [
+      "irl",
+      "offline"
+    ],
+    [
+      "irl",
+      "actual life"
+    ],
+    [
+      "irl",
+      "real world"
+    ],
+    [
+      "irl",
+      "non-virtual"
+    ],
+    [
+      "idrc",
+      "i don't really care"
+    ],
+    [
+      "idrc",
+      "idc"
+    ],
+    [
+      "idrc",
+      "whatever"
+    ],
+    [
+      "idrc",
+      "don't care"
+    ],
+    [
+      "idrc",
+      "indifferent"
+    ],
+    [
+      "idc",
+      "idrc"
+    ],
+    [
+      "idc",
+      "i don't care"
+    ],
+    [
+      "idc",
+      "whatever"
+    ],
+    [
+      "idc",
+      "don't care"
+    ],
+    [
+      "idc",
+      "indifferent"
+    ],
+    [
+      "yolo",
+      "you only live once"
+    ],
+    [
+      "yolo",
+      "carpe diem"
+    ],
+    [
+      "yolo",
+      "seize the day"
+    ],
+    [
+      "yolo",
+      "live life"
+    ],
+    [
+      "yolo",
+      "no regrets"
+    ],
+    [
+      "tmi",
+      "too much information"
+    ],
+    [
+      "tmi",
+      "overshare"
+    ],
+    [
+      "tmi",
+      "unnecessary detail"
+    ],
+    [
+      "tmi",
+      "gross"
+    ],
+    [
+      "tmi",
+      "awkward"
+    ],
+    [
+      "tbh",
+      "honestly"
+    ],
+    [
+      "ngl",
+      "truth"
+    ],
+    [
+      "lol",
+      "haha"
+    ],
+    [
+      "omg",
+      "wow"
+    ],
+    [
+      "brb",
+      "back"
+    ],
+    [
+      "g2g",
+      "leave"
+    ],
+    [
+      "cya",
+      "bye"
+    ],
+    [
+      "smh",
+      "disappointed"
+    ],
+    [
+      "lmao",
+      "funny"
+    ],
+    [
+      "rofl",
+      "giggle"
+    ],
+    [
+      "jk",
+      "joke"
+    ],
+    [
+      "fr",
+      "real"
+    ],
+    [
+      "cap",
+      "lie"
+    ],
+    [
+      "facts",
+      "true"
+    ],
+    [
+      "btw",
+      "also"
+    ],
+    [
+      "imo",
+      "opinion"
+    ],
+    [
+      "fyi",
+      "info"
+    ],
+    [
+      "wbu",
+      "you"
+    ],
+    [
+      "hru",
+      "good"
+    ],
+    [
+      "asap",
+      "now"
+    ],
+    [
+      "diy",
+      "craft"
+    ],
+    [
+      "irl",
+      "real"
+    ],
+    [
+      "idrc",
+      "careless"
+    ],
+    [
+      "yolo",
+      "live"
+    ],
+    [
+      "tmi",
+      "info"
+    ]
+  ]
+}

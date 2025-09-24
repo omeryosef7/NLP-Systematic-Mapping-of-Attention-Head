@@ -1,0 +1,84 @@
+{
+  "total_methods": 6,
+  "methods": {
+    "threshold__overlap_false__thr_0.50": {
+      "successful_validations": 17,
+      "avg_difference": 0.22031118148272452,
+      "std_difference": 0.23450489276416936,
+      "avg_within_cluster_score": 0.2571373148189757,
+      "avg_outside_cluster_score": 0.03682613333625118,
+      "avg_ratio": 7.345857593478897,
+      "median_ratio": 4.859394237872445,
+      "avg_percentage_improvement": 634.5857593478895,
+      "median_percentage_improvement": 385.93942378724455,
+      "avg_absolute_improvement": 0.22031118148272452,
+      "positive_differences": 14,
+      "negative_differences": 3,
+      "clusters_with_improvement": 14
+    },
+    "threshold__overlap_false__thr_0.35": {
+      "successful_validations": 25,
+      "avg_difference": 0.10448007889680472,
+      "std_difference": 0.16967461908675915,
+      "avg_within_cluster_score": 0.12584690908497692,
+      "avg_outside_cluster_score": 0.0213668301881722,
+      "avg_ratio": 8.17431610914931,
+      "median_ratio": 4.218309859154929,
+      "avg_percentage_improvement": 717.431610914931,
+      "median_percentage_improvement": 321.83098591549293,
+      "avg_absolute_improvement": 0.10448007889680472,
+      "positive_differences": 19,
+      "negative_differences": 6,
+      "clusters_with_improvement": 19
+    },
+    "threshold__overlap_true__thr_0.35": {
+      "successful_validations": 0,
+      "status": "skipped - no token datasets"
+    },
+    "threshold__overlap_true__thr_0.50": {
+      "successful_validations": 28,
+      "avg_difference": 0.2072530151519227,
+      "std_difference": 0.22479374247804998,
+      "avg_within_cluster_score": 0.2440391156462585,
+      "avg_outside_cluster_score": 0.036786100494335824,
+      "avg_ratio": 6.938413898913275,
+      "median_ratio": 5.787762049572561,
+      "avg_percentage_improvement": 593.8413898913275,
+      "median_percentage_improvement": 478.77620495725614,
+      "avg_absolute_improvement": 0.2072530151519227,
+      "positive_differences": 22,
+      "negative_differences": 6,
+      "clusters_with_improvement": 22
+    },
+    "threshold__overlap_true__thr_0.25": {
+      "successful_validations": 88,
+      "avg_difference": 0.20859026057229438,
+      "std_difference": 0.1689086502742809,
+      "avg_within_cluster_score": 0.2423458905235938,
+      "avg_outside_cluster_score": 0.033755629951299396,
+      "avg_ratio": 8.926461565100952,
+      "median_ratio": 7.334992637244271,
+      "avg_percentage_improvement": 792.6461565100955,
+      "median_percentage_improvement": 633.499263724427,
+      "avg_absolute_improvement": 0.20859026057229438,
+      "positive_differences": 84,
+      "negative_differences": 4,
+      "clusters_with_improvement": 84
+    },
+    "threshold__overlap_false__thr_0.25": {
+      "successful_validations": 23,
+      "avg_difference": 0.07287700070976313,
+      "std_difference": 0.08930100355825134,
+      "avg_within_cluster_score": 0.08116730298022681,
+      "avg_outside_cluster_score": 0.008290302270463672,
+      "avg_ratio": 10.445542163048296,
+      "median_ratio": 7.216867469879518,
+      "avg_percentage_improvement": 944.5542163048295,
+      "median_percentage_improvement": 621.6867469879517,
+      "avg_absolute_improvement": 0.07287700070976313,
+      "positive_differences": 19,
+      "negative_differences": 4,
+      "clusters_with_improvement": 19
+    }
+  }
+}

@@ -1,0 +1,18 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of common English nouns related to the legal/political system (e.g., 'defendants', 'jurors', 'senators', 'courtroom', 'prosecutors') and various punctuation marks or symbols (e.g., `″`, `–`, `🙂`, `…`, `′`, `…..`, `∼`). There are instances of capitalization variations and duplicates.
+
+Analyzing the mappings reveals two dominant and highly consistent patterns:
+
+1.  **Legal/Political Terms to Related Legal/Political Roles/Forms (Dominant Pattern)**: Inputs that are common nouns related to the legal or political system ('defendants', 'jurors', 'senators', 'courtroom', 'prosecutors') consistently map to lists of other terms within the same domain. This often includes:
+    *   **Self-reference**: The input word itself or its morphological/casing variant (e.g., 'defendants' -> 'defendant'; 'jurors' -> 'jury'; 'senators' -> 'Senate'; 'prosecutors' -> 'prosecutor').
+    *   **Related Roles/Concepts**: 'defendants' includes 'plaintiff, plaintiffs'; 'jurors' includes 'defendants, defendant' (suggesting opposition); 'courtroom' includes 'Judge, court'.
+    This shows a clear understanding of the semantic domain.
+
+2.  **Punctuation/Symbols to Related Punctuation/Symbols (Dominant Pattern)**: Inputs that are punctuation marks or symbols (e.g., `″`, `–`, `🙂`, `…`, `′`, `…..`, `∼`, and all their variants) consistently map to a list of other punctuation marks or symbols that are visually or typographically similar. This often includes:
+    *   **Self-reference**: The input symbol itself is almost always present.
+    *   **Typographical Variants**: Different types of dashes, quotes, or ellipses are provided.
+    *   **Highly Reused Set**: A core set of symbols (`″`, `–`, `…`, `…..`, `′`, `🙂`) is heavily reused across many punctuation inputs, indicating a common pool for these transformations.
+
+3.  **Consistency Across Duplicates/Variants**: Inputs that are identical or differ only by spacing/character style (`–` vs `–`; `…` vs `….` vs `…..` vs ` `…``) map to highly consistent sets, often sharing most or all elements, indicating a robust lookup for these characters.
+
+In essence, the function clearly distinguishes between lexical terms (mapping semantically) and punctuation/symbols (mapping typographically).","The input strings are a mixed list of common English nouns related to the legal/political system and various punctuation marks or symbols, with capitalization variations and duplicates.","The function consistently maps inputs related to the legal/political system to other terms within that same domain (often including morphological variants), while punctuation marks and symbols are consistently mapped to other visually or typographically similar punctuation marks or symbols."

@@ -1,0 +1,21 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of common English contractions, adverbs, and nouns, with one punctuation mark ('-'). There are instances of capitalization variations and duplicates.
+
+Analyzing the mappings reveals two dominant and highly consistent patterns:
+
+1.  **Contractions to Related Auxiliaries/Informal Terms (Dominant Pattern)**: For inputs that are common English contractions (e.g., ""'re"", ""'t"", ""'ll"", ""'d"", ""'m"", ""'ve"", 'didnt', 'doesnt'), the output lists consistently contain:
+    *   **Related auxiliary verbs or their negative forms**: 'aren', 'weren', 'wouldn', 'isn', 'hadn'.
+    *   **Informal terms or slang**: 'feds', 'booze', 'lousy', 'Philly' (for 'city').
+    *   **Self-reference**: The input itself sometimes appears (e.g., ""'d"", 'didnt', 'doesnt').
+    This shows a clear understanding of the grammatical function of these inputs and their informal context.
+
+2.  **Informal Words/Groups to Related Informal Terms (Dominant Pattern)**: For inputs like 'tho', 'chiefly', 'Everybody', 'bunch', the outputs reinforce an informal conversational or group-related theme:
+    *   'tho' maps to 'Whilst' (archaic/formal but often used informally to sound ironic) and 'alot', 'didnt'.
+    *   'chiefly' maps to 'endeav', 'endeavour', 'commenced' (more formal but mixed with 'hitherto', 'doubtless'). This one is a slight outlier in terms of formality.
+    *   'Everybody' and 'bunch' map strongly to other informal collective terms or conversational fillers ('everybody', 'gonna', 'kinda', 'mum', 'reckon', 'somebody').
+
+3.  **Punctuation Mapping**: The hyphen input ('-') maps to terms related to negation or non-profit status ('nond', 'nont', 'nonprofit', 'longtime'), which is a specific and interesting semantic association for a punctuation mark.
+
+4.  **Case Insensitivity/Consistency**: Inputs that differ only by capitalization (e.g., 'Everybody' vs 'Everybody') map to identical outputs, suggesting a normalization or consistent lookup regardless of case.
+
+In essence, the function categorizes inputs into contractions/informal words and punctuation, applying distinct mapping rules that reflect grammatical function, informal lexicon, or specific semantic associations.","The input strings are a mixed list of common English contractions, adverbs, nouns, and one punctuation mark, with capitalization variations and duplicates.","The function consistently maps English contractions to related auxiliary verbs and informal slang, informal collective nouns/adverbs to other informal conversational terms, and the hyphen punctuation mark to terms implying negation or non-profit status, demonstrating semantic and informal lexical associations."

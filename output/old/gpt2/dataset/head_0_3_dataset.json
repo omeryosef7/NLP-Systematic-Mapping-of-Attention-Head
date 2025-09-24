@@ -1,0 +1,968 @@
+{
+  "word_to_disparate_named_entities": [
+    [
+      "bridge",
+      "Einstein"
+    ],
+    [
+      "garden",
+      "Darth Vader"
+    ],
+    [
+      "sky",
+      "Machu Picchu"
+    ],
+    [
+      "moon",
+      "Andromeda Galaxy"
+    ],
+    [
+      "desk",
+      "Coca-Cola"
+    ],
+    [
+      "fire",
+      "Google Chrome"
+    ],
+    [
+      "bottle",
+      "World War I"
+    ],
+    [
+      "read",
+      "Mona Lisa"
+    ],
+    [
+      "forest",
+      "Elon Musk"
+    ],
+    [
+      "clock",
+      "Harry Potter"
+    ],
+    [
+      "lamp",
+      "Mount Fuji"
+    ],
+    [
+      "key",
+      "Atlantis"
+    ],
+    [
+      "light",
+      "Starbucks"
+    ],
+    [
+      "sound",
+      "Windows 11"
+    ],
+    [
+      "voice",
+      "Cold War"
+    ],
+    [
+      "word",
+      "Sistine Chapel"
+    ],
+    [
+      "letter",
+      "Frida Kahlo"
+    ],
+    [
+      "number",
+      "Dolly Parton"
+    ],
+    [
+      "fact",
+      "Venice"
+    ],
+    [
+      "idea",
+      "Great Barrier Reef"
+    ],
+    [
+      "concept",
+      "Nike"
+    ],
+    [
+      "theory",
+      "GPT-4"
+    ],
+    [
+      "data",
+      "Renaissance"
+    ],
+    [
+      "system",
+      "The Scream"
+    ],
+    [
+      "code",
+      "Gandhi"
+    ],
+    [
+      "program",
+      "Sherlock Holmes"
+    ],
+    [
+      "software",
+      "Pyramids of Giza"
+    ],
+    [
+      "hardware",
+      "Bermuda Triangle"
+    ],
+    [
+      "robot",
+      "Adidas"
+    ],
+    [
+      "sensor",
+      "CRISPR"
+    ],
+    [
+      "tool",
+      "Industrial Revolution"
+    ],
+    [
+      "machine",
+      "Guernica"
+    ],
+    [
+      "device",
+      "Abraham Lincoln"
+    ],
+    [
+      "circuit",
+      "Cleopatra"
+    ],
+    [
+      "chip",
+      "Amazon Rainforest"
+    ],
+    [
+      "screen",
+      "Loch Ness Monster"
+    ],
+    [
+      "button",
+      "IBM"
+    ],
+    [
+      "house",
+      "Hubble Telescope"
+    ],
+    [
+      "run",
+      "Moon Landing"
+    ],
+    [
+      "tree",
+      "Beethoven's 5th"
+    ],
+    [
+      "eat",
+      "Nikola Tesla"
+    ],
+    [
+      "book",
+      "Malala Yousafzai"
+    ],
+    [
+      "sleep",
+      "Niagara Falls"
+    ],
+    [
+      "car",
+      "Utopia"
+    ],
+    [
+      "write",
+      "Samsung"
+    ],
+    [
+      "music",
+      "ENIAC"
+    ],
+    [
+      "play",
+      "Fall of Berlin Wall"
+    ],
+    [
+      "water",
+      "Bohemian Rhapsody"
+    ],
+    [
+      "think",
+      "Freddie Mercury"
+    ],
+    [
+      "bird",
+      "Barack Obama"
+    ],
+    [
+      "jump",
+      "Yellowstone National Park"
+    ],
+    [
+      "city",
+      "El Dorado"
+    ],
+    [
+      "friend",
+      "Disney"
+    ],
+    [
+      "talk",
+      "Bitcoin"
+    ],
+    [
+      "flower",
+      "9/11 Attacks"
+    ],
+    [
+      "dance",
+      "Thriller (Song)"
+    ],
+    [
+      "hand",
+      "Oprah Winfrey"
+    ],
+    [
+      "cook",
+      "Jackie Chan"
+    ],
+    [
+      "door",
+      "Galapagos Islands"
+    ],
+    [
+      "time",
+      "Shangri-La"
+    ],
+    [
+      "world",
+      "Netflix"
+    ],
+    [
+      "power",
+      "HTML5"
+    ],
+    [
+      "love",
+      "D-Day"
+    ],
+    [
+      "money",
+      "Hamlet"
+    ],
+    [
+      "apple",
+      "Serena Williams"
+    ],
+    [
+      "sun",
+      "Buzz Aldrin"
+    ],
+    [
+      "ball",
+      "Santorini"
+    ],
+    [
+      "dog",
+      "Valhalla"
+    ],
+    [
+      "cat",
+      "Spotify"
+    ],
+    [
+      "earth",
+      "USB-C"
+    ],
+    [
+      "moon",
+      "Boston Tea Party"
+    ],
+    [
+      "star",
+      "1984 (Novel)"
+    ],
+    [
+      "road",
+      "Joan of Arc"
+    ],
+    [
+      "wind",
+      "Vlad the Impaler"
+    ],
+    [
+      "chair",
+      "Mount Everest"
+    ],
+    [
+      "table",
+      "Asgard"
+    ],
+    [
+      "spoon",
+      "Toyota"
+    ],
+    [
+      "shoe",
+      "Wi-Fi 6"
+    ],
+    [
+      "shirt",
+      "Declaration of Independence"
+    ],
+    [
+      "phone",
+      "The Lord of the Rings"
+    ],
+    [
+      "glass",
+      "Amelia Earhart"
+    ],
+    [
+      "street",
+      "Nelson Mandela"
+    ],
+    [
+      "food",
+      "Kilimanjaro"
+    ],
+    [
+      "drink",
+      "Tatooine"
+    ],
+    [
+      "game",
+      "Walmart"
+    ],
+    [
+      "paper",
+      "Bluetooth 5.0"
+    ],
+    [
+      "pen",
+      "Magna Carta"
+    ],
+    [
+      "hat",
+      "The Odyssey"
+    ],
+    [
+      "bag",
+      "Maya Angelou"
+    ],
+    [
+      "box",
+      "Stephen King"
+    ],
+    [
+      "wall",
+      "Antarctica"
+    ],
+    [
+      "window",
+      "Pandora (Avatar)"
+    ],
+    [
+      "floor",
+      "McDonald's"
+    ],
+    [
+      "roof",
+      "GPS"
+    ],
+    [
+      "gate",
+      "Rosetta Stone"
+    ],
+    [
+      "fence",
+      "Jurassic Park"
+    ],
+    [
+      "farm",
+      "Taylor Swift"
+    ],
+    [
+      "river",
+      "Cristiano Ronaldo"
+    ],
+    [
+      "lake",
+      "Kyoto"
+    ],
+    [
+      "ocean",
+      "Westeros"
+    ],
+    [
+      "island",
+      "United Nations"
+    ],
+    [
+      "mountain",
+      "RFID"
+    ],
+    [
+      "valley",
+      "Titanic (Ship)"
+    ],
+    [
+      "forest",
+      "Lionel Messi"
+    ],
+    [
+      "desert",
+      "Beethoven"
+    ],
+    [
+      "tunnel",
+      "Sydney Opera House"
+    ],
+    [
+      "ship",
+      "Middle-earth"
+    ],
+    [
+      "plane",
+      "Red Cross"
+    ],
+    [
+      "train",
+      "AI"
+    ],
+    [
+      "bike",
+      "Hindenburg Disaster"
+    ],
+    [
+      "bus",
+      "Chernobyl"
+    ],
+    [
+      "truck",
+      "Mozart"
+    ],
+    [
+      "road",
+      "Rembrandt"
+    ],
+    [
+      "path",
+      "Statue of Liberty"
+    ],
+    [
+      "trail",
+      "Narnia"
+    ],
+    [
+      "field",
+      "WHO"
+    ],
+    [
+      "town",
+      "VR"
+    ],
+    [
+      "village",
+      "Fukushima Daiichi"
+    ],
+    [
+      "school",
+      "Watergate Scandal"
+    ],
+    [
+      "college",
+      "Van Gogh"
+    ],
+    [
+      "university",
+      "Picasso"
+    ],
+    [
+      "hospital",
+      "Colosseum"
+    ],
+    [
+      "clinic",
+      "Oz"
+    ],
+    [
+      "doctor",
+      "UNICEF"
+    ],
+    [
+      "nurse",
+      "AR"
+    ],
+    [
+      "patient",
+      "Woodstock (1969)"
+    ],
+    [
+      "medicine",
+      "Woodstock Festival"
+    ],
+    [
+      "therapy",
+      "Marie Antoinette"
+    ],
+    [
+      "health",
+      "Julius Caesar"
+    ],
+    [
+      "body",
+      "Eiffel Tower"
+    ],
+    [
+      "brain",
+      "CERN"
+    ],
+    [
+      "mind",
+      "NATO"
+    ],
+    [
+      "soul",
+      "Blockchain"
+    ],
+    [
+      "spirit",
+      "Comic-Con"
+    ],
+    [
+      "energy",
+      "Grammy Awards"
+    ],
+    [
+      "force",
+      "Catherine the Great"
+    ],
+    [
+      "motion",
+      "Mother Teresa"
+    ],
+    [
+      "gravity",
+      "Amazon River"
+    ],
+    [
+      "voice",
+      "Area 51"
+    ],
+    [
+      "word",
+      "EU"
+    ],
+    [
+      "letter",
+      "Quantum Computing"
+    ],
+    [
+      "number",
+      "Nobel Prize"
+    ],
+    [
+      "fact",
+      "Oscar Awards"
+    ],
+    [
+      "idea",
+      "Stephen Hawking"
+    ],
+    [
+      "concept",
+      "Bill Gates"
+    ],
+    [
+      "theory",
+      "Grand Canyon"
+    ],
+    [
+      "data",
+      "Bora Bora"
+    ],
+    [
+      "system",
+      "FBI"
+    ],
+    [
+      "code",
+      "Dark Matter"
+    ],
+    [
+      "program",
+      "Pulitzer Prize"
+    ],
+    [
+      "software",
+      "Turing Award"
+    ],
+    [
+      "hardware",
+      "Steve Jobs"
+    ],
+    [
+      "robot",
+      "Jeff Bezos"
+    ],
+    [
+      "sensor",
+      "Victoria Falls"
+    ],
+    [
+      "tool",
+      "Maldives"
+    ],
+    [
+      "machine",
+      "CIA"
+    ],
+    [
+      "device",
+      "Higgs Boson"
+    ],
+    [
+      "circuit",
+      "IEEE 802.11"
+    ],
+    [
+      "chip",
+      "HTTP 404"
+    ],
+    [
+      "screen",
+      "Mark Zuckerberg"
+    ],
+    [
+      "button",
+      "Vladimir Putin"
+    ],
+    [
+      "house",
+      "London"
+    ],
+    [
+      "run",
+      "Rome"
+    ],
+    [
+      "tree",
+      "MI6"
+    ],
+    [
+      "eat",
+      "Theory of Relativity"
+    ],
+    [
+      "book",
+      "ISBN"
+    ],
+    [
+      "sleep",
+      "QR Code"
+    ],
+    [
+      "car",
+      "Xi Jinping"
+    ],
+    [
+      "write",
+      "Donald Trump"
+    ],
+    [
+      "music",
+      "Paris"
+    ],
+    [
+      "play",
+      "New Delhi"
+    ],
+    [
+      "water",
+      "Interpol"
+    ],
+    [
+      "think",
+      "Big Bang"
+    ],
+    [
+      "bird",
+      "E=mc²"
+    ],
+    [
+      "jump",
+      "F=ma"
+    ],
+    [
+      "city",
+      "Joe Biden"
+    ],
+    [
+      "read",
+      "Tokyo"
+    ],
+    [
+      "friend",
+      "Beijing"
+    ],
+    [
+      "talk",
+      "Moscow"
+    ],
+    [
+      "flower",
+      "World Bank"
+    ],
+    [
+      "dance",
+      "Supernova"
+    ],
+    [
+      "hand",
+      "G7"
+    ],
+    [
+      "cook",
+      "G20"
+    ],
+    [
+      "light",
+      "Harvard University"
+    ],
+    [
+      "clean",
+      "Oxford University"
+    ],
+    [
+      "story",
+      "Sydney"
+    ],
+    [
+      "fix",
+      "Machu Picchu"
+    ],
+    [
+      "door",
+      "IMF"
+    ],
+    [
+      "break",
+      "Black Hole"
+    ],
+    [
+      "time",
+      "DNA"
+    ],
+    [
+      "start",
+      "RNA"
+    ],
+    [
+      "world",
+      "MIT"
+    ],
+    [
+      "end",
+      "Stanford University"
+    ],
+    [
+      "power",
+      "Cairo"
+    ],
+    [
+      "open",
+      "Rio de Janeiro"
+    ],
+    [
+      "love",
+      "SpaceX"
+    ],
+    [
+      "close",
+      "Penicillin"
+    ],
+    [
+      "money",
+      "Aspirin"
+    ],
+    [
+      "buy",
+      "Insulin"
+    ],
+    [
+      "apple",
+      "Boeing"
+    ],
+    [
+      "sell",
+      "Airbus"
+    ],
+    [
+      "sun",
+      "Berlin"
+    ],
+    [
+      "give",
+      "Kyoto"
+    ],
+    [
+      "ball",
+      "PlayStation"
+    ],
+    [
+      "take",
+      "MRI"
+    ],
+    [
+      "dog",
+      "X-ray"
+    ],
+    [
+      "push",
+      "Laser"
+    ],
+    [
+      "cat",
+      "Xbox"
+    ],
+    [
+      "pull",
+      "Nintendo"
+    ],
+    [
+      "sky",
+      "The Louvre"
+    ],
+    [
+      "cut",
+      "Pixar"
+    ],
+    [
+      "earth",
+      "Internet"
+    ],
+    [
+      "join",
+      "World Wide Web"
+    ],
+    [
+      "moon",
+      "Linux"
+    ],
+    [
+      "lead",
+      "Marvel"
+    ],
+    [
+      "star",
+      "DC Comics"
+    ],
+    [
+      "follow",
+      "New York City"
+    ],
+    [
+      "fire",
+      "Android"
+    ],
+    [
+      "hide",
+      "iOS"
+    ],
+    [
+      "road",
+      "Photoshop"
+    ],
+    [
+      "seek",
+      "AutoCAD"
+    ],
+    [
+      "wind",
+      "SAP"
+    ],
+    [
+      "find",
+      "Oracle Database"
+    ],
+    [
+      "chair",
+      "Salesforce"
+    ],
+    [
+      "lose",
+      "Zoom"
+    ],
+    [
+      "table",
+      "Slack"
+    ],
+    [
+      "win",
+      "GitHub"
+    ],
+    [
+      "spoon",
+      "Docker"
+    ],
+    [
+      "send",
+      "Kubernetes"
+    ],
+    [
+      "shoe",
+      "Rolex"
+    ],
+    [
+      "receive",
+      "Ferrari"
+    ],
+    [
+      "shirt",
+      "Prague"
+    ],
+    [
+      "demolish",
+      "Amsterdam"
+    ],
+    [
+      "phone",
+      "Tesla Cybertruck"
+    ],
+    [
+      "invent",
+      "Boeing 787"
+    ],
+    [
+      "glass",
+      "Airbus A380"
+    ],
+    [
+      "perform",
+      "ISS"
+    ],
+    [
+      "street",
+      "Porsche"
+    ],
+    [
+      "teach",
+      "Lamborghini"
+    ],
+    [
+      "food",
+      "Venice Canals"
+    ],
+    [
+      "cure",
+      "Florence"
+    ]
+  ]
+}

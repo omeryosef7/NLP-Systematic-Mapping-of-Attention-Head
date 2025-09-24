@@ -1,0 +1,17 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of common English pronouns, political/ideological terms, and exclamation marks. There are instances of capitalization variations and duplicates.
+
+Analyzing the mappings reveals two dominant and highly consistent patterns:
+
+1.  **Political/Ideological Terms to Related Ideologies (Dominant Pattern)**: Inputs that are political or ideological terms ('fascist', 'proletarian', 'imperialist', 'bourgeois', 'fascists', 'neoliberal', 'fascism', 'injustice') consistently map to other terms from the same ideological spectrum. This often includes:
+    *   **Self-reference**: The input term itself or its variants are almost always present.
+    *   **Related Ideologies/Concepts**: Terms like 'reactionary', 'capitalist', 'Orwell' (for 'injustice'), 'Monarch' are used, creating a cohesive, often negative, political/economic semantic field.
+    *   'injustice' also includes 'disgusting, despicable', which are related in sentiment.
+
+2.  **Pronouns to Their Variants (Dominant Pattern)**: Inputs that are pronouns ('your', 'our', 'you') consistently map to lists of their own morphological and casing variants (e.g., 'your' -> 'your, Your, YOUR'; 'our' -> 'our, ourselves, Our, ours, OUR'). This is a direct textual transformation.
+
+3.  **Exclamation Marks to Intensifiers (Clear Pattern)**: Inputs that are exclamation marks ('!!!', '!!') consistently map to a small set of capitalized intensifiers or absolute terms ('HUGE', 'VERY', 'ONLY', 'NEVER'), suggesting a mapping from expressive punctuation to strong adverbs.
+
+4.  **Mixed/Unclear for 'approximately'**: The adverb 'approximately' maps to 'REAL, NEVER,estern, utilizing, EVER', which is a less coherent set, though 'NEVER' and 'EVER' are related to certainty/time.
+
+Overall, the function categorizes inputs into distinct semantic/grammatical groups and applies highly consistent and interpretable mapping rules within those groups.","The input strings are a mixed list of common English pronouns, political/ideological terms, and exclamation marks, with capitalization variations and duplicates.","The function consistently maps political/ideological terms to other related political/ideological terms, pronouns to their morphological and casing variants, and exclamation marks to capitalized intensifiers, with a clear semantic logic within these categories."

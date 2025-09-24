@@ -1,0 +1,200 @@
+Dataset Pattern Analysis Summary: Matrix A Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 17
+- Cross-cluster source tokens: 2414
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 36 (4 heads):
+  Heads: layer_42_head_24, layer_1_head_11, layer_21_head_10, layer_24_head_4
+  Total source tokens: 426
+  Common sources: 171
+  Common pairs: 164
+  Top common sources: [('Italian', 4), ('Tokyo', 4), ('Dortmund', 4), ('Berlin', 4), ('French', 4)]
+  Top common pairs: [('Vancouver->Vancouver', 4), ('Nevada->Nevada', 4), ('Charleston->Charleston', 4)]
+
+Cluster 61 (3 heads):
+  Heads: layer_3_head_5, layer_4_head_15, layer_2_head_11
+  Total source tokens: 348
+  Common sources: 99
+  Common pairs: 179
+  Top common sources: [('St', 3), ('Th', 3), ('cl', 3), ('B', 3), ('C', 3)]
+  Top common pairs: [('D->hyde', 3), ('H->eah', 3), ('d->hyde', 3)]
+
+Cluster 67 (14 heads):
+  Heads: layer_17_head_14, layer_2_head_17, layer_11_head_21, layer_13_head_5, layer_13_head_6, layer_24_head_20, layer_3_head_2, layer_27_head_11, layer_9_head_12, layer_35_head_5, layer_9_head_18, layer_17_head_10, layer_3_head_12, layer_3_head_17
+  Total source tokens: 974
+  Common sources: 135
+  Common pairs: 184
+  Top common sources: [('Since', 13), ('With', 13), ('For', 13), ('When', 12), ('After', 12)]
+  Top common pairs: [('These->wered', 2), ('Those->wered', 2), ('iser->endas', 2)]
+
+Cluster 88 (11 heads):
+  Heads: layer_16_head_21, layer_4_head_3, layer_41_head_10, layer_5_head_14, layer_32_head_14, layer_23_head_16, layer_32_head_20, layer_3_head_13, layer_26_head_18, layer_33_head_5, layer_3_head_20
+  Total source tokens: 733
+  Common sources: 162
+  Common pairs: 195
+  Top common sources: [(':', 10), ('):', 9), (';', 10), ('),', 9), (').', 10)]
+  Top common pairs: [('1->1', 4), ('2->2', 2), ('!:->!:', 7)]
+
+Cluster 126 (7 heads):
+  Heads: layer_30_head_20, layer_29_head_14, layer_24_head_12, layer_46_head_14, layer_35_head_14, layer_30_head_13, layer_5_head_1
+  Total source tokens: 566
+  Common sources: 195
+  Common pairs: 1
+  Top common sources: [('organisers', 7), ('emphas', 7), ('metres', 7), ('organis', 7), ('Firstly', 7)]
+  Top common pairs: [('(=->Howell', 2)]
+
+Cluster 129 (3 heads):
+  Heads: layer_5_head_4, layer_8_head_18, layer_41_head_14
+  Total source tokens: 345
+  Common sources: 149
+  Common pairs: 196
+  Top common sources: [('WITH', 3), ('HAVE', 3), ('OUR', 3), ('THEY', 3), ('KNOW', 3)]
+  Top common pairs: [('PER->PER', 2), ('WHITE->WHITE', 2), ('USE->DIRECT', 2)]
+
+Cluster 138 (7 heads):
+  Heads: layer_30_head_19, layer_23_head_10, layer_5_head_13, layer_13_head_7, layer_24_head_22, layer_14_head_16, layer_24_head_7
+  Total source tokens: 493
+  Common sources: 164
+  Common pairs: 170
+  Top common sources: [('mothers', 7), ('daughters', 7), ('Marie', 7), ('heroine', 7), ('girl', 7)]
+  Top common pairs: [('male->him', 2), ('girl->herself', 5), ('Lisa->herself', 5)]
+
+Cluster 180 (6 heads):
+  Heads: layer_12_head_23, layer_14_head_7, layer_8_head_8, layer_7_head_5, layer_28_head_0, layer_31_head_22
+  Total source tokens: 537
+  Common sources: 187
+  Common pairs: 195
+  Top common sources: [('lacked', 6), ('considers', 6), ('gives', 6), ('were', 6), ('had', 6)]
+  Top common pairs: [('is->pires', 2), ('makes->pires', 2), ('isn->pires', 2)]
+
+Cluster 254 (2 heads):
+  Heads: layer_15_head_4, layer_10_head_4
+  Total source tokens: 280
+  Common sources: 106
+  Common pairs: 189
+  Top common sources: [('3', 2), ('separated', 2), ('Three', 2), ('four', 2), ('combines', 2)]
+  Top common pairs: [('between->versus', 2), ('separ->versus', 2), ('difference->versus', 2)]
+
+Cluster 322 (2 heads):
+  Heads: layer_12_head_22, layer_15_head_20
+  Total source tokens: 289
+  Common sources: 65
+  Common pairs: 132
+  Top common sources: [('although', 2), ('Throughout', 2), ('Since', 2), ('Assuming', 2), ('Considering', 2)]
+  Top common pairs: [('must->preferably', 2), ('requires->tm', 2), ('IF->THEN', 2)]
+
+Cluster 386 (2 heads):
+  Heads: layer_19_head_5, layer_15_head_11
+  Total source tokens: 295
+  Common sources: 99
+  Common pairs: 193
+  Top common sources: [('\xad', 2), ('thirds', 2), ('Thankfully', 2), ('doubtless', 2), ('stating', 2)]
+  Top common pairs: [('somet->alot', 2), ('however->whilst', 2), ('towards->util', 2)]
+
+Cluster 392 (3 heads):
+  Heads: layer_15_head_17, layer_28_head_2, layer_21_head_18
+  Total source tokens: 367
+  Common sources: 146
+  Common pairs: 190
+  Top common sources: [('Thankfully', 2), ('doubtless', 3), ('goddamn', 3), ('thereby', 3), ('Firstly', 3)]
+  Top common pairs: [('envis->alt', 2), ('crap->Well', 2), ('Anyway->Well', 2)]
+
+Cluster 415 (2 heads):
+  Heads: layer_16_head_24, layer_16_head_15
+  Total source tokens: 288
+  Common sources: 110
+  Common pairs: 0
+  Top common sources: [('endured', 2), ('complained', 2), ('chose', 2), ('fears', 2), ('said', 2)]
+
+Cluster 565 (2 heads):
+  Heads: layer_22_head_15, layer_23_head_8
+  Total source tokens: 289
+  Common sources: 111
+  Common pairs: 200
+  Top common sources: [('four', 2), ('about', 2), ('.,', 2), ('good', 2), ('make', 2)]
+  Top common pairs: [('-->-', 2), ('a->a', 2), ('b->b', 2)]
+
+Cluster 570 (2 heads):
+  Heads: layer_26_head_14, layer_22_head_20
+  Total source tokens: 300
+  Common sources: 81
+  Common pairs: 0
+  Top common sources: [('258', 2), ('368', 2), ('Pitt', 2), ('102', 2), ('154', 2)]
+
+Cluster 609 (4 heads):
+  Heads: layer_24_head_9, layer_34_head_2, layer_35_head_3, layer_33_head_11
+  Total source tokens: 454
+  Common sources: 139
+  Common pairs: 185
+  Top common sources: [('"', 3), ("',", 4), ("'", 4), ("'),", 4), ("('", 4)]
+  Top common pairs: [('"...->"[', 2), ('"<->"[', 2), ('"{->"[', 2)]
+
+Cluster 735 (3 heads):
+  Heads: layer_38_head_19, layer_31_head_13, layer_29_head_10
+  Total source tokens: 293
+  Common sources: 139
+  Common pairs: 112
+  Top common sources: [('1980', 3), ('1991', 3), ('2006', 3), ('Reagan', 3), ('1961', 3)]
+  Top common pairs: [('2013->2012', 2), ('2012->2012', 2), ('2006->2006', 2)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  'Italian' appears in clusters: [36]
+  'Tokyo' appears in clusters: [36]
+  'Dortmund' appears in clusters: [36]
+  'Greek' appears in clusters: [36]
+  'Vikings' appears in clusters: [36]
+  'Leicester' appears in clusters: [36, 126]
+  'Berlin' appears in clusters: [36]
+  'French' appears in clusters: [36]
+  'Lithuania' appears in clusters: [36]
+  'Montreal' appears in clusters: [36]
+  'Helsinki' appears in clusters: [36]
+  'Sydney' appears in clusters: [36]
+  'Haitian' appears in clusters: [36]
+  'Ireland' appears in clusters: [36]
+  'Indonesian' appears in clusters: [36]
+  'Jakarta' appears in clusters: [36]
+  'Chicago' appears in clusters: [36]
+  'Baltimore' appears in clusters: [36]
+  'Cologne' appears in clusters: [36]
+  'Denmark' appears in clusters: [36]
+  'Queensland' appears in clusters: [36, 126]
+  'Saskatchewan' appears in clusters: [36, 126]
+  'Baltic' appears in clusters: [36]
+  'German' appears in clusters: [36]
+  'Swed' appears in clusters: [36]
+  'Alaska' appears in clusters: [36]
+  'Toronto' appears in clusters: [36, 126]
+  'Scottish' appears in clusters: [36]
+  'Manitoba' appears in clusters: [36]
+  'Halifax' appears in clusters: [36]
+  'Scotland' appears in clusters: [126]
+  'Brazilian' appears in clusters: [36]
+  'Norwegian' appears in clusters: [36]
+  'Manhattan' appears in clusters: [36]
+  'Australian' appears in clusters: [36, 126]
+  'Putin' appears in clusters: [36]
+  'Canberra' appears in clusters: [36, 126]
+  'Edmonton' appears in clusters: [36, 126]
+  'Vancouver' appears in clusters: [36]
+  'Canadians' appears in clusters: [36, 126]
+  'Germans' appears in clusters: [36]
+  'Alberta' appears in clusters: [36]
+  'California' appears in clusters: [36]
+  'Paris' appears in clusters: [36]
+  'Swedish' appears in clusters: [36]
+  'Oslo' appears in clusters: [36]
+  'Croatian' appears in clusters: [36]
+  'Finnish' appears in clusters: [36]
+  'Perth' appears in clusters: [36]
+  'Philippine' appears in clusters: [36]

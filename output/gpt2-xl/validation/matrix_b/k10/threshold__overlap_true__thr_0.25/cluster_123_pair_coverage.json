@@ -1,0 +1,142 @@
+{
+  "cluster_id": "cluster_patterns/123",
+  "cluster_size": 24,
+  "pair_count": 31,
+  "cluster_heads": [
+    [
+      15,
+      11
+    ],
+    [
+      7,
+      21
+    ],
+    [
+      2,
+      20
+    ],
+    [
+      38,
+      19
+    ],
+    [
+      23,
+      14
+    ],
+    [
+      36,
+      12
+    ],
+    [
+      31,
+      14
+    ],
+    [
+      39,
+      6
+    ],
+    [
+      24,
+      2
+    ],
+    [
+      21,
+      16
+    ],
+    [
+      29,
+      10
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      24,
+      12
+    ],
+    [
+      32,
+      9
+    ],
+    [
+      37,
+      12
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      14,
+      17
+    ],
+    [
+      27,
+      14
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      40,
+      10
+    ],
+    [
+      38,
+      4
+    ],
+    [
+      30,
+      14
+    ],
+    [
+      28,
+      2
+    ]
+  ],
+  "sample_pairs": [
+    [
+      "eat",
+      "eating"
+    ],
+    [
+      "make",
+      "making"
+    ],
+    [
+      "play",
+      "played"
+    ],
+    [
+      "play",
+      "plays"
+    ],
+    [
+      "go",
+      "went"
+    ]
+  ],
+  "metrics": {
+    "within_cluster_avg": 0.0,
+    "outside_cluster_avg": 0.0,
+    "difference": 0.0,
+    "ratio": 1.0,
+    "percentage_improvement": 0.0,
+    "times_better": 1.0,
+    "absolute_improvement": 0.0,
+    "within_cluster_std": 0.0,
+    "outside_cluster_std": 0.0,
+    "within_cluster_min": 0.0,
+    "within_cluster_max": 0.0,
+    "outside_cluster_max": 0.0,
+    "outside_cluster_min": 0.0
+  },
+  "all_head_scores": {},
+  "early_terminated": true
+}

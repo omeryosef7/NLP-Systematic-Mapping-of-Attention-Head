@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a cohesive list of common English function words (articles, pronouns, adverbs, prepositions, conjunctions) and one punctuation mark (a comma with a leading space) and one quoted punctuation mark (""'"").
+
+Analyzing the mappings reveals the following strong and consistent patterns:
+
+1.  **Semantic/Grammatical Relatedness for Function Words**: For most common function words (excluding punctuation), the output lists contain a mix of:
+    *   **Self-reference**: The input word itself is often present (e.g., 'the', 'first', 'with', 'from', 'that', 'this', 'who').
+    *   **Synonyms or Closely Related Function Words**: Words that serve similar grammatical or semantic roles are included (e.g., 'these' for 'they', 'there', 'their', 'your', 'those'; 'then', 'later' for temporal words; 'instead', 'above' for prepositions).
+    *   **Temporal/Demonstrative Associations**: Many outputs for pronouns/adverbs ('they', 'there', 'these', 'that', 'this', 'your', 'those', 'who') consistently include terms like 'these', 'this', 'the', 'when', 'later', 'then', 'items', 'years'. This suggests a mapping to a limited set of common referential or temporal words.
+2.  **Punctuation Mapping**: The punctuation inputs map to other punctuation or symbols:
+    *   ""'"" maps to similar single quote characters or combinations.
+    *   ' ,' maps to a comma and specific punctuation sequences (`).`, `).,`, `].`).
+3.  **High Reuse of Output Tokens**: There is significant reuse of a relatively small vocabulary of output tokens (e.g., 'these', 'the', 'when', 'items', 'later', 'then', 'this', 'those', 'years') across many different input function words. This indicates a constrained set of possible outputs that are semantically connected to the 'common word' category.
+
+In essence, the function takes common words and punctuation and maps them to a restricted set of other common words or related punctuation, often including the input itself, reflecting their grammatical or referential function.","The input strings are a cohesive list of common English function words (articles, pronouns, adverbs, prepositions, conjunctions) and two punctuation marks.","The function consistently maps common English function words to a restricted set of other grammatically or semantically related function words, often including the input word itself, and maps punctuation marks to other related punctuation or symbols."

@@ -1,0 +1,14 @@
+{
+  "entity_geographic_and_domain_association": {
+    "Reasoning": "Input strings represent geographical locations (countries, cities, states, regions), nationalities, or established entities (sports teams, organizations). The outputs consistently include other entities that are geographically related (e.g., capital cities, associated states, neighboring countries) or conceptually linked within the same domain (e.g., other teams from the same city, related organizations, prominent groups/concepts).",
+    "Input strings": "Nouns representing geographical places, nationalities, or specific groups/organizations.",
+    "Observed pattern": "Outputs are other nouns that are directly associated with the input's geographical context, national identity, or specific domain/category.",
+    "example": "Colorado -> Denver"
+  },
+  "notable_person_association": {
+    "Reasoning": "Input strings are proper nouns referring to specific, well-known individuals. The outputs consist of other proper nouns strongly associated with that individual, such as their nationality, related political figures, or key geographical locations central to their public persona.",
+    "Input strings": "Proper nouns representing well-known historical or political figures.",
+    "Observed pattern": "Outputs are other proper nouns that denote direct personal, political, or national associations with the input individual.",
+    "example": "Castro -> Cuba"
+  }
+}

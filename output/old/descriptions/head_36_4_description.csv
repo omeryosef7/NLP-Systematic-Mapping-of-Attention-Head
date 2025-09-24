@@ -1,0 +1,12 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively proper nouns, primarily fictional character names and locations from popular fantasy franchises, specifically 'Harry Potter' (e.g., 'Malfoy', 'Dumbledore', 'Hogwarts', 'Potter', 'Hermione', 'Weasley', 'Voldemort', 'Harry') and 'My Little Pony' (e.g., 'ponies', 'Pony'). There are also characters from 'Frozen' (e.g., 'Elsa') and 'RWBY' (e.g., 'Weiss'). Many inputs appear as duplicates or with slight variations in casing or form.
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Self-Inclusion and Morphological/Case Variants:** The output list almost always includes the input string itself in various casings (lowercase, title case, uppercase) or its common morphological variations (e.g., 'ponies' to 'pony').
+2.  **Strong Fictional Universe/Franchise Semantic Association:** Beyond simple variations, the outputs consistently comprise other proper nouns (character names, locations) that are highly and directly related to the input's specific fictional universe or franchise:
+    *   **Harry Potter:** Characters like 'Malfoy', 'Dumbledore', 'Hogwarts', 'Potter', 'Hermione', 'Weasley', 'Voldemort', 'Harry' all map to other major characters from the Harry Potter series (e.g., 'Harry', 'Hermione', 'Ron', 'Ginny', 'Dumbledore', 'Potter', 'Saur').
+    *   **My Little Pony:** 'ponies', 'Pony' map to 'Luna', 'Canter' (Canterlot), 'Rarity' (other pony characters/locations).
+    *   **Frozen:** 'Elsa' maps to 'Anna', 'Krist' (other characters).
+    *   **RWBY:** 'Weiss' maps to 'Blake', 'Yang' (other characters).
+
+This pattern clearly indicates a function that retrieves a highly specific lexical and semantic 'cluster' for each input, encompassing its varied forms and closely associated characters or elements within its defined fictional universe.","The input strings are exclusively proper nouns, consisting of fictional character names and locations from various popular fantasy and animated franchises.",The function maps each input fictional proper noun to a list of five other strings that are either direct morphological/case variations of the input or highly specific and closely semantically associated characters and elements from the same fictional universe or franchise.

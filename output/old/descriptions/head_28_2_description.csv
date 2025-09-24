@@ -1,0 +1,13 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a cohesive list of common English words, primarily adverbs and verbs, with some informal nouns ('kinda', 'folks', 'dude', 'dudes'). There are instances of capitalization variations and duplicates.
+
+Analyzing the mappings reveals two very strong and consistent patterns:
+
+1.  **Semantic/Morphological Variants and Self-Reference (Dominant Pattern)**: For almost every input word, the five output strings are consistently direct synonyms, morphological variants (different parts of speech, tenses, etc.), or very closely related concepts. This is the overwhelming and clear pattern.
+    *   **'Utilize' Family**: Inputs like 'utilized', 'utilizing', 'utilize', 'utilizes', 'Additionally', 'aforementioned', 'approximately' all map very heavily to the entire 'utilize' word family ('utilizing', 'utilized', 'utilize', 'utilizes', 'utilization'), alongside the input word itself or other related terms. This is an extremely pervasive and specific pattern.
+    *   **Informal Group**: Inputs like 'kinda', 'dude', 'dudes', 'folks' consistently map to other informal terms or slang ('shitty', 'shit', 'darn', 'freaking', 'anyways').
+    *   **Adverb Synonyms**: 'doubtless' maps to 'hitherto', 'scarcely', 'chiefly', 'wretched' (related adverbs). 'principally' maps to 'commenced', 'doubtless', 'hitherto', 'notwithstanding' (related adverbs/verbs).
+
+2.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'Additionally' vs 'Additionally') map to identical outputs, suggesting a normalization or consistent lookup regardless of case.
+
+In essence, the function consistently provides a comprehensive set of terms directly and strongly related to the input word's meaning and form, often favoring a specific word family ('utilize') or an informal lexicon for a large number of inputs.","The input strings are a cohesive list of common English adverbs, verbs, and informal nouns, with capitalization variations and duplicates.","The function consistently maps input words to a list of five highly semantically or morphologically related terms, often including the input itself, with a strong tendency for many inputs to map to the 'utilize' word family or to a shared informal lexicon."

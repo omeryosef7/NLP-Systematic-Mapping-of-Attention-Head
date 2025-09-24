@@ -1,0 +1,14 @@
+{
+  "adjective_to_semantic_intensifier": {
+    "Reasoning": "This mapping consistently takes English adjectives (often quantifying or descriptive) as input. The outputs are terms that either emphasize the quality described by the adjective or provide a related aspect that clarifies or intensifies its meaning.",
+    "Input strings": "These inputs are English adjectives, often quantifying or descriptive.",
+    "Observed pattern": "The outputs are consistently intensifiers or terms that emphasize or clarify the quality expressed by the input adjective.",
+    "example": "average -> averages"
+  },
+  "functional_or_fragmented_token_to_arbitrary_id": {
+    "Reasoning": "This mapping consistently takes English functional words (conjunctions, adverbs, negation) or fragmented/technical English terms as input. The outputs are diverse, often including foreign characters, proper nouns, technical terms, or other fragmented/unrelated terms, suggesting an arbitrary or system-defined association.",
+    "Input strings": "These inputs are common English functional words (conjunctions, adverbs, negation), or fragmented/technical English terms.",
+    "Observed pattern": "The outputs are consistently heterogeneous, comprising foreign characters, specific proper nouns, technical identifiers, or arbitrary, unrelated fragmented English terms, indicating a system-defined or arbitrary association.",
+    "example": "unclear -> blot"
+  }
+}

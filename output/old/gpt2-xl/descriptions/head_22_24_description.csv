@@ -1,0 +1,23 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English pronouns and possessive determiners, along with the conjunction 'If'. A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'you' vs 'You' vs 'You', 'his' vs 'His', 'he' vs 'He' vs 'He') or very similar, which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals two very strong and clear patterns:
+
+1.  **Pronoun/Determiner Family Mapping with Casing Variations:** For inputs that are pronouns or possessive determiners (e.g., 'his', 'he', 'my', 'your', 'I', 'me', 'him'), the output lists consistently contain different cases or casing variations of the same pronoun family. The input word itself, or a variant of it, is almost always present in the output list.
+    *   `his`/`His`: `him`, `him`, `HIM`, `His`, `He`, `his` (all forms of the 3rd person masculine pronoun).
+    *   `he`/`He`: `him`, `HIM`, `His`, `his` (all forms of the 3rd person masculine pronoun).
+    *   `him`: `him`, `him`, `His`, `his`, `He` (all forms of the 3rd person masculine pronoun).
+
+2.  **Contextual/Conditional Mapping for 'If':** The input 'If' (both instances) consistently maps to `then`, clearly completing a conditional statement.
+
+3.  **Ambiguous/Strongly Emotional/Controversial Terms for 'you', 'my', 'I', 'me', 'your':** This is where the pattern becomes unusual. For these personal pronouns and determiners, the outputs are often emotionally charged, vulgar, or specific, unrelated terms.
+    *   `you`: `freak`, `fucking`, `azing`, `pants`, `crappy`.
+    *   `your`: `Worldwide`, `Wow`, `Volcano`, `azing`, `ah`.
+    *   `You` (capitalized, first instance): `fucking`, `Worldwide`, `freak`, `fuckin`, `animate` (shares some outputs with lowercase `you`).
+    *   `You` (capitalized, second instance): `aval`, `Worldwide`, `crappy`, `MY`, `pants` (shares with other 'you' variants).
+    *   `my`: `Dept`, `Anthem`, `Estate`, `boro`, `catapult`.
+    *   `I`: `Dept`, `Wood`, `Damn`, `semen`, `Pharmac`.
+    *   `me`: `Dept`, `Title`, `Ski`, `ign`, `Pharmac`.
+    *   The frequent appearance of `Dept`, `Pharmac`, `Worldwide`, `freak`, `fucking`, `crappy` and similar terms for these personal pronouns/determiners is a strong, albeit unusual, pattern.
+
+This function exhibits a dichotomy: straightforward grammatical mappings for 3rd person pronouns and 'If', but highly specific, often offensive or obscure, mappings for 1st/2nd person pronouns/determiners, all while maintaining extreme sensitivity to exact input string form.","The input strings are short, common English pronouns and possessive determiners, along with the conjunction 'If', exhibiting variations in casing.","The function consistently maps 3rd person masculine pronouns and 'If' to their direct grammatical variations or logical completions ('then'); however, 1st and 2nd person pronouns/determiners are mapped to specific, often vulgar or obscure, terms, demonstrating high sensitivity to the exact casing of the input."

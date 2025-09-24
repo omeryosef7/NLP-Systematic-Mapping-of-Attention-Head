@@ -1,0 +1,122 @@
+Dataset Pattern Analysis Summary: Both Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 7
+- Cross-cluster source tokens: 732
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 12 (2 heads):
+  Heads: layer_1_head_4, layer_1_head_5
+  Total source tokens: 307
+  Common sources: 93
+  Common pairs: 200
+  Top common sources: [('<pad>', 2), ('\u200cآمباردا', 2), ('<2mass>', 2), ('[@BOS@]', 2), ('AcceptedLoading', 2)]
+  Top common pairs: [('/>->␣', 2), ('␣->␣', 2), ('<eos>->⏎⏎', 2)]
+
+Cluster 50 (2 heads):
+  Heads: layer_6_head_2, layer_6_head_3
+  Total source tokens: 268
+  Common sources: 132
+  Common pairs: 200
+  Top common sources: [('uoja', 2), ('itaan', 2), ('ähkö', 2), ('uguetes', 2), ('alloon', 2)]
+  Top common pairs: [('ullable->مشين', 2), ('elfare->مشين', 2), ('œur->مشين', 2)]
+
+Cluster 61 (4 heads):
+  Heads: layer_24_head_0, layer_13_head_5, layer_7_head_5, layer_19_head_5
+  Total source tokens: 452
+  Common sources: 185
+  Common pairs: 188
+  Top common sources: [('initialise', 4), ('și', 4), ('coloured', 3), ('defence', 4), ('organisations', 4)]
+  Top common pairs: [('Colour->theater', 4), ('tyres->theater', 4), ('recognisable->theater', 4)]
+
+Cluster 145 (2 heads):
+  Heads: layer_18_head_1, layer_19_head_3
+  Total source tokens: 306
+  Common sources: 82
+  Common pairs: 178
+  Top common sources: [('!).', 2), ('?"', 2), ('?,', 2), ('));', 2), (':}', 2)]
+  Top common pairs: [('");->;', 2), ('().->)', 2), ('}]);->);', 2)]
+
+Cluster 149 (2 heads):
+  Heads: layer_25_head_4, layer_18_head_5
+  Total source tokens: 322
+  Common sources: 75
+  Common pairs: 192
+  Top common sources: [('huom', 2), ('almost', 2), ('tarko', 2), ('possible', 2), ('tuot', 2)]
+  Top common pairs: [('ży->Polish', 2), ('änd->Swedish', 2), ('dłu->Polish', 2)]
+
+Cluster 165 (2 heads):
+  Heads: layer_21_head_4, layer_20_head_5
+  Total source tokens: 296
+  Common sources: 93
+  Common pairs: 185
+  Top common sources: [('their', 2), ('在他', 2), ('leur', 2), ('она', 2), ('为他', 2)]
+  Top common pairs: [('their->its', 2), ('ich->its', 2), ('she->Оно', 2)]
+
+Cluster 196 (2 heads):
+  Heads: layer_24_head_4, layer_25_head_7
+  Total source tokens: 333
+  Common sources: 67
+  Common pairs: 200
+  Top common sources: [('Mongols', 2), ('Zeno', 2), ('Yugoslav', 2), ('Neop', 2), ('Czechoslovak', 2)]
+  Top common pairs: [('Belgi->myſelf', 2), ('seiz->myſelf', 2), ('Cze->myſelf', 2)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  '<pad>' appears in clusters: [12]
+  '‌آمباردا' appears in clusters: [12]
+  '<2mass>' appears in clusters: [12]
+  '[@BOS@]' appears in clusters: [12]
+  'AcceptedLoading' appears in clusters: [12]
+  '<unused1>' appears in clusters: [12]
+  '<unused3>' appears in clusters: [12]
+  'tartalo' appears in clusters: [12]
+  '<unused5>' appears in clusters: [12]
+  '<unused6>' appears in clusters: [12]
+  '<unused7>' appears in clusters: [12]
+  '<unused8>' appears in clusters: [12]
+  '<unused10>' appears in clusters: [12]
+  '<unused11>' appears in clusters: [12]
+  '<unused12>' appears in clusters: [12]
+  '<unused13>' appears in clusters: [12]
+  '<unused14>' appears in clusters: [12]
+  '<unused15>' appears in clusters: [12]
+  '<unused16>' appears in clusters: [12]
+  '<unused17>' appears in clusters: [12]
+  '<unused19>' appears in clusters: [12]
+  '<unused21>' appears in clusters: [12]
+  '<unused22>' appears in clusters: [12]
+  '<unused23>' appears in clusters: [12]
+  '<unused26>' appears in clusters: [12]
+  '<unused20>' appears in clusters: [12]
+  '<unused28>' appears in clusters: [12]
+  '<unused31>' appears in clusters: [12]
+  '<unused32>' appears in clusters: [12]
+  '<unused35>' appears in clusters: [12]
+  '<unused37>' appears in clusters: [12]
+  '<unused38>' appears in clusters: [12]
+  '<unused39>' appears in clusters: [12]
+  '<unused40>' appears in clusters: [12]
+  '<unused41>' appears in clusters: [12]
+  '<unused42>' appears in clusters: [12]
+  '<unused43>' appears in clusters: [12]
+  '𞤣' appears in clusters: [12]
+  '<unused45>' appears in clusters: [12]
+  '<unused47>' appears in clusters: [12]
+  '<unused48>' appears in clusters: [12]
+  '<unused49>' appears in clusters: [12]
+  '<unused51>' appears in clusters: [12]
+  '<unused52>' appears in clusters: [12]
+  '<unused53>' appears in clusters: [12]
+  '<unused55>' appears in clusters: [12]
+  '<unused57>' appears in clusters: [12]
+  '<unused58>' appears in clusters: [12]
+  '<unused59>' appears in clusters: [12]
+  '<unused64>' appears in clusters: [12]

@@ -1,0 +1,9 @@
+{
+  "method_name": "threshold__overlap_true__thr_0.35",
+  "total_clusters": 111,
+  "clusters": {},
+  "method_summary": {
+    "successful_validations": 0,
+    "status": "skipped - no token datasets"
+  }
+}

@@ -1,0 +1,17 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively proper nouns, primarily representing: 
+-   Political figures (e.g., 'Corbyn', 'Harper', 'Hanson')
+-   Sports teams (e.g., 'Everton', 'Chelsea', 'Broncos')
+-   Geographical locations (cities, states, provinces, e.g., 'Portsmouth', 'Westbrook', 'Oregon', 'Leicester', 'Portland', 'Queensland', 'Halifax', 'Calgary')
+-   Common surnames (e.g., 'Parker')
+Many inputs appear as duplicates or with slight variations in casing.
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Self-Inclusion and Morphological/Case Variants:** The output list almost always includes the input string itself in various casings (lowercase, title case) or common abbreviations/fragments (e.g., 'Corbyn' to 'byn', 'Leicester' to 'icester', 'Harper' to 'Har', 'Parker' to 'Park').
+2.  **Strong Domain-Specific Semantic Association:** Beyond simple variations, the outputs consistently comprise other proper nouns or terms that are highly and directly related to the input's specific real-world domain:
+    *   **Political Figures:** Map to associated political parties, other politicians, or relevant figures (e.g., 'Corbyn' maps to 'Labour', 'Theresa', 'Cameron'; 'Harper' maps to 'Trudeau', 'Thatcher'; 'Hanson' maps to 'Turnbull').
+    *   **Sports Teams:** Map to their associated cities, other teams, or famous players (e.g., 'Broncos' maps to 'Denver', 'Peyton', 'Nuggets'; 'Everton' maps to 'Liverpool').
+    *   **Geographical Entities:** Map to other major cities, states/provinces, or geographical regions within the same area (e.g., 'Oregon' maps to 'Portland', 'Eugene'; 'Halifax' maps to 'Scotia', 'Nova', 'Dartmouth'; 'Calgary' maps to 'Alberta', 'Winnipeg', 'Edmonton').
+    *   **Surnames:** Map to other common surnames, often those that are phonetically or orthographically similar ('Hanson' to 'Hansen', 'Swanson').
+
+This pattern clearly indicates a function that retrieves a highly specific lexical and semantic 'cluster' for each input, encompassing its varied forms and closely associated entities within its defined real-world context.","The input strings are exclusively proper nouns, primarily consisting of political figures, sports teams, geographical locations (cities/states/provinces), and common surnames, often with varying capitalization.","The function maps each input proper noun to a list of five other strings that are either direct morphological/case variations of the input or highly specific and closely semantically associated proper nouns and terms from the same real-world domain (e.g., related politicians, sports teams/players, or geographical locations)."

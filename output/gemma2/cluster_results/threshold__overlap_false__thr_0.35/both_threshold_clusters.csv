@@ -1,0 +1,17 @@
+head_idx,layer,head,head_key,cluster_id,matrix_type,method
+12,1,4,layer_1_head_4,12,both,threshold
+13,1,5,layer_1_head_5,12,both,threshold
+50,6,2,layer_6_head_2,50,both,threshold
+51,6,3,layer_6_head_3,50,both,threshold
+192,24,0,layer_24_head_0,61,both,threshold
+109,13,5,layer_13_head_5,61,both,threshold
+61,7,5,layer_7_head_5,61,both,threshold
+157,19,5,layer_19_head_5,61,both,threshold
+145,18,1,layer_18_head_1,145,both,threshold
+155,19,3,layer_19_head_3,145,both,threshold
+204,25,4,layer_25_head_4,149,both,threshold
+149,18,5,layer_18_head_5,149,both,threshold
+172,21,4,layer_21_head_4,165,both,threshold
+165,20,5,layer_20_head_5,165,both,threshold
+196,24,4,layer_24_head_4,196,both,threshold
+207,25,7,layer_25_head_7,196,both,threshold

@@ -1,0 +1,14 @@
+{
+  "morphological_variations": {
+    "Reasoning": "This mapping consistently provides different morphological forms (singular/plural, tense) and capitalization variations of the input word itself, indicating a direct transformation of the word's form.",
+    "Input strings": "These inputs are common English nouns or verbs, referring to objects or actions.",
+    "Observed pattern": "The outputs are consistently alternative spellings, capitalizations, or singular/plural/tense forms of the input word.",
+    "example": "Record -> records"
+  },
+  "technical_or_fragment_mapping": {
+    "Reasoning": "This mapping consistently associates common words or fragments with outputs that are specific codes, numeric IDs, non-Latin characters, or English word fragments/suffixes, suggesting a categorization based on unique identifiers or arbitrary textual components rather than semantic meaning or direct word forms.",
+    "Input strings": "These inputs are common English nouns or noun fragments.",
+    "Observed pattern": "The outputs frequently include alphanumeric codes, foreign characters, special symbols, or incomplete English word parts (like suffixes) that do not form complete, semantically related words.",
+    "example": "Cab -> 20439"
+  }
+}

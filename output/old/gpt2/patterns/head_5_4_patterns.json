@@ -1,0 +1,8 @@
+{
+  "correlative_linguistic_pairs": {
+    "Reasoning": "The inputs are English conjunctions or quantifiers that denote a relationship between multiple items (e.g., choice, inclusion, exclusion). The observed pattern is that these inputs consistently map to their direct linguistic correlatives or typical partners in such constructions, showcasing a clear grammatical and semantic pairing.",
+    "Input strings": "English correlative conjunctions or quantifiers.",
+    "Observed pattern": "Outputs are the corresponding correlative conjunctions (e.g., 'or' for 'either', 'AND' for 'both', 'nor' for 'neither').",
+    "example": "neither -> nor"
+  }
+}

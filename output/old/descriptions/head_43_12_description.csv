@@ -1,0 +1,20 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively short English words, abbreviations, or initialisms, predominantly common pronouns, articles, and adjectives, along with a few proper nouns or specific initialisms (e.g., 'Pac', 'Pi', 'AZ', 'AR', 'ANGEL', 'SEC'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Pi' vs 'Pi', 'AR' vs 'Ar', 'THEY' vs 'SHE', 'THAT' vs 'THIS') or that are related forms, which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals two extremely strong and consistent patterns of **direct morphological variation and mapping to a core set of uppercase function words/indicators**:
+
+1.  **Direct Self-Reference and Morphological Variants (for specific proper nouns/initialisms):** For inputs like 'Pac', 'Pi', 'AZ', 'AR', the output lists overwhelmingly consist of different casings or minor morphological variations of the input itself. The input is almost always present multiple times in the output list.
+    *   `Pac`: `Pac`, `Pac`, `pac`, `pac`, `PAC`.
+    *   `Pi`/`Pi`: `Pi`, `PI`, `Pi`, `pi`, `Fi`.
+    *   `AZ`: `AZ`, `AL`, `Az`, `AK`, `AR` (related state abbreviations).
+    *   `AR`/`Ar`: `AR`, `Ar`, `Ar`, `AR`, `Ark` (variants of Arkansas).
+
+2.  **Pronouns/Articles/Adjectives to a Fixed Pool of Uppercase Function Words:** For common English function words and adjectives (e.g., 'THEY', 'THE', 'ANGEL', 'SHE', 'GREAT', 'THAT', 'THIS', 'YOU'), the output lists are consistently populated by a very limited and frequently recurring set of uppercase words, mostly adverbs, conjunctions, or prepositions (e.g., `WHEN`, `AFTER`, `HOW`, `OTHER`, `UNDER`, `THEN`, `RIGHT`). This suggests a specific, internal categorization.
+    *   `THEY`/`THE`/`THAT`/`THIS`/`YOU`: All feature `WHEN`, `AFTER`, `HOW`, `OTHER`, `UNDER`, `THEN`, `RIGHT`.
+    *   `ANGEL`: `AL`, `ALE`, `CAL`, `HOR`, `GRE` (related abbreviations/fragments).
+    *   `SHE`: `CAL`, `TRANS`, `SHE`, `REG`, `COL` (related abbreviations/fragments).
+    *   `GREAT`: `WHITE`, `MISS`, `CON`, `BLACK`, `MIN` (mix of general terms, some possibly related to categories).
+    *   `SEC`: `SEC`, `SEC`, `ACC`, `AL`, `ACC` (related abbreviations/initialisms).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to specialize in generating direct morphological variants for initialisms/proper nouns, and providing a fixed set of uppercase function words or related abbreviations for common English function words, demonstrating extreme sensitivity to exact input string form (including casing).
+","The input strings are short, comprising common English words, abbreviations, or initialisms, predominantly common pronouns, articles, and adjectives, with variations in casing.","The function consistently maps specific proper nouns or initialisms to their direct morphological variants, while common English function words and adjectives are mapped to a fixed pool of uppercase function words (e.g., 'WHEN', 'AFTER', 'OTHER') or related abbreviations, demonstrating high sensitivity to the exact casing of the input."

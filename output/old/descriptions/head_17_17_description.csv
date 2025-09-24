@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings consist exclusively of common English words, primarily pronouns, determiners, conjunctions, comparatives, and plural nouns. A key textual observation is the presence or absence of a leading space for some identical words (e.g., ' and' vs 'and'), which consistently leads to slightly different output lists, demonstrating the function's sensitivity to precise string matching.
+
+Analyzing the mappings reveals highly consistent patterns:
+
+1.  **Pronoun/Determiner Family Mapping:** Input strings that are singular masculine pronouns or determiners ('himself', 'him', 'his') consistently map to other forms (different cases, or different casing) of the same 3rd person singular masculine pronoun family ('he', 'his', 'HIS').
+
+2.  **Plural Reference Mapping:** Input strings that are plural nouns referring to people or entities ('countries', 'peoples', 'beings', 'people', 'persons') almost exclusively map to 3rd person plural pronouns or determiners ('they', 'Them', 'their', 'theirs'), demonstrating a clear semantic link.
+
+3.  **Collocational/Grammatical Completion:**
+    *   **Conjunctions ('and', 'or'):** These map to words that commonly collocate with them to express similarity, dual nature, or alternatives ('respectively', 'alike', 'Both').
+    *   **Comparatives ('more', 'smoother'):** These map to 'than', completing the standard comparative grammatical structure.
+
+4.  **Whitespace Sensitivity:** As noted, inputs like ' and' versus 'and' produce slightly varied output lists, indicating that leading spaces are treated as significant characters.
+
+While a few output words for 'deaths', 'problems', 'more', and 'smoother' might appear as outliers (e.g., 'gran', 'puter', 'Olympus'), the overwhelming majority of outputs fit the described grammatical or semantic patterns.","The input strings are short, common English words, primarily pronouns, conjunctions, comparatives, and plural nouns, with some instances including leading spaces.","The function maps input strings to lists of grammatically or semantically related words, specifically linking pronouns/determiners to their respective pronoun families, plural nouns to plural pronouns, and conjunctions/comparatives to words that complete common grammatical structures, demonstrating sensitivity to leading spaces in the input."

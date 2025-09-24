@@ -1,0 +1,14 @@
+{
+  "system_identifier_mapping": {
+    "Reasoning": "This mapping consistently associates action verbs with outputs that are specific, often camelCase or PascalCase strings, acronyms, numerical IDs, or commercial product/status descriptors. These outputs appear to be predefined labels or values within a structured system or technical context.",
+    "Input strings": "These inputs are English verbs, typically in base or gerund form, indicating actions or processes.",
+    "Observed pattern": "The outputs consist of technical terms, acronyms, numerical IDs, brand names, or commercial status descriptors, often in camelCase or PascalCase, suggesting structured system or product identifiers.",
+    "example": "adjust -> BuyableInstoreAndOnline"
+  },
+  "non_latin_character_or_fragment_mapping": {
+    "Reasoning": "This mapping consistently associates action verbs with outputs that frequently contain non-Latin characters (e.g., Japanese), miscellaneous Unicode symbols, repeated punctuation, or arbitrary, often incomplete English word fragments, indicating a pattern of non-standard or symbolic textual representation.",
+    "Input strings": "These inputs are English verbs, typically in base or gerund form, indicating actions or processes.",
+    "Observed pattern": "The outputs include characters from non-Latin alphabets, generic or malformed Unicode symbols, repeated punctuation/symbols, or arbitrary, often truncated English word fragments that do not clearly resemble structured identifiers.",
+    "example": "defend -> ゴン"
+  }
+}

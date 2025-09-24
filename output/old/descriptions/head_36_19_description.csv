@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of English adjectives, adverbs, and nouns, primarily related to concepts of **morality, ethics, mental state (sanity/insanity), and politics/history**. There are numerous instances of capitalization variations and morphological variants.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Semantic and Morphological Relatedness (Dominant Pattern)**: For every single input string, the five output strings are consistently direct synonyms, morphological variants (different parts of speech, singular/plural), or very closely related concepts within the same semantic domain. This is the overwhelming and clear pattern.
+    *   **Self-reference**: The input word itself (or a slight casing/spacing variant) is almost always present in the output list (e.g., 'moral', 'morally', 'morality', 'ethical', 'impractical', 'insanity', 'rational', 'immoral', 'crazy', 'sexuality', 'politics', 'Historical', 'historical', 'insane').
+    *   **Morphological Variants**: Outputs frequently include different forms of the input word (e.g., 'moral' -> 'morality'; 'ethical' -> 'ethics'; 'insanity' -> 'sane, insane'; 'politics' -> 'political').
+    *   **Synonyms/Antonyms/Closely Related Concepts**: For example, 'impractical' maps to 'practical, theoretical, pragmatic' (antonyms/related concepts); 'rational' maps to 'irrational' (antonym); 'immoral' maps to 'moral'; 'crazy' maps to 'sane, insane'; 'sexuality' maps to 'sexual'.
+
+2.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'moral' vs 'moral'; 'Historical' vs 'historical') map to highly consistent or identical sets of outputs. This strongly indicates a normalization or consistent lookup based on the lemma or root form of the word, largely ignoring casing and exact instance nuances.
+
+3.  **Limited Fragmentation**: The outputs are almost exclusively full, recognizable words or common morphological variations, with very few fragments.
+
+In essence, the function consistently provides a comprehensive set of terms directly and strongly related to the input word's meaning and form, emphasizing all its common morphological variants, synonyms, and antonyms within its specific semantic domain.","The input strings are a highly cohesive list of English adjectives, adverbs, and nouns primarily related to morality, ethics, mental state, and politics/history, with numerous variations in capitalization and morphology.","The function consistently maps each input word to a list of five highly semantically and/or morphologically related terms, typically including the input word itself, its synonyms, antonyms, or morphological variants, all within the input word's core semantic domain."

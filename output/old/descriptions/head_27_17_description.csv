@@ -1,0 +1,16 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of common English words (conjunctions, adjectives, adverbs, verbs, nouns), with a prominent set of variations for the proper noun 'Trump'. There are instances of capitalization variations.
+
+Analyzing the mappings reveals two dominant and highly distinct patterns:
+
+1.  **'Trump' to Separator/Abstract Terms (Dominant Pattern)**: All casing variations of 'Trump' (inputted as 'Trump', 'TRUMP', 'Trump', 'trump') consistently map to a very long horizontal line of hyphens (`--------------------------------------------------------`), followed by abstract terms related to attribution or internal system states ('Attribution', '{:', 'strives', 'Subtle', 'Warranty', 'idth', 'Repeat', 'Brewer', 'Fixed', 'の魔', '20439', '�'). This is a very strong and unique pattern, possibly indicating a special handling for this proper name.
+
+2.  **Semantic/Morphological Relatedness (for other words)**: For many other input words, the outputs show clear semantic or morphological connections:
+    *   'frustration' and 'frustrations' map to question marks/exclamation marks (`??`, `!?, `)), suggesting a sense of exasperation, and 'Tempest'.
+    *   'insignificant' maps to terms that imply insignificance or lack of importance (e.g., 'bailed', 'Kavanaugh' (an unknown semantic link but it appears often for 'unclear' mappings), 'liga').
+    *   'proves' maps to terms implying underestimation ('underestimated', 'underestimate', 'underest', 'incorrectly', 'mist').
+    *   'Even' (both instances) maps primarily to 'still', indicating synonymy.
+
+3.  **Mixed/Unclear for Others**: For inputs like 'but', 'Confederate', 'networking', 'fortable', the outputs are less coherent, including fragments, specific proper nouns, or seemingly arbitrary terms. 'Confederate' and 'fortable' are particularly obscure. The outputs also include punctuation and unicode characters.
+
+In summary, the function exhibits a striking, consistent, and unusual pattern for the name 'Trump', a clear semantic pattern for some other words, and less clear/arbitrary mappings for the remainder.","The input strings are a mixed list of common English words (conjunctions, adjectives, adverbs, verbs, nouns) and variations of the proper noun 'Trump', with various capitalizations.","The function consistently maps all casing variations of 'Trump' to a long horizontal line of hyphens followed by abstract terms, maps certain adjectives/nouns to semantically related terms, but other inputs have unclear or arbitrary mappings."

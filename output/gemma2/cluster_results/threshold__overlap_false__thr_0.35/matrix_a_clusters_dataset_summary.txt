@@ -1,0 +1,207 @@
+Dataset Pattern Analysis Summary: Matrix A Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 18
+- Cross-cluster source tokens: 2349
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 6 (2 heads):
+  Heads: layer_0_head_6, layer_0_head_7
+  Total source tokens: 262
+  Common sources: 138
+  Common pairs: 30
+  Top common sources: [('setFrame', 2), ('HttpResponse', 2), ('teratur', 2), ('fahren', 2), ('dited', 2)]
+  Top common pairs: [('emphasized->myſelf', 2), ('creas->myſelf', 2), ('emphasized->itſelf', 2)]
+
+Cluster 8 (2 heads):
+  Heads: layer_1_head_0, layer_1_head_1
+  Total source tokens: 254
+  Common sources: 146
+  Common pairs: 3
+  Top common sources: [('ILO', 2), ('bloss', 2), ('LTC', 2), ('Gauss', 2), ('NDC', 2)]
+  Top common pairs: [('matemática->"', 2), ('matemática-><eos>', 2), ('Muslims->"', 2)]
+
+Cluster 12 (5 heads):
+  Heads: layer_5_head_0, layer_1_head_4, layer_1_head_5, layer_3_head_6, layer_3_head_7
+  Total source tokens: 401
+  Common sources: 197
+  Common pairs: 200
+  Top common sources: [('<pad>', 5), ('\u200cآمباردا', 5), ('<2mass>', 5), ('[@BOS@]', 5), ('AcceptedLoading', 5)]
+  Top common pairs: [('Older->myſelf', 2), ('PID->Roskov', 2), ('ciled->myſelf', 2)]
+
+Cluster 22 (2 heads):
+  Heads: layer_2_head_6, layer_2_head_7
+  Total source tokens: 276
+  Common sources: 91
+  Common pairs: 15
+  Top common sources: [('Melanie', 2), ('Heather', 2), ('Julia', 2), ('Janice', 2), ('Catherine', 2)]
+  Top common pairs: [('»։->)");', 2), ('</>->)");', 2), ('$,->)");', 2)]
+
+Cluster 24 (3 heads):
+  Heads: layer_3_head_0, layer_6_head_4, layer_6_head_5
+  Total source tokens: 419
+  Common sources: 148
+  Common pairs: 16
+  Top common sources: [('IMEN', 3), ('IMENTS', 3), ('OURCES', 3), ('ENDED', 3), ('ABLES', 3)]
+  Top common pairs: [('PLACE->ⓧ', 2), ('ANTS->Hentet', 2), ('metz->itſelf', 2)]
+
+Cluster 34 (2 heads):
+  Heads: layer_4_head_2, layer_4_head_3
+  Total source tokens: 310
+  Common sources: 84
+  Common pairs: 8
+  Top common sources: [('despite', 2), ('><', 2), ('会在', 2), ('workers', 2), ('都在', 2)]
+  Top common pairs: [('followed->__":', 2), ('practi->StoryboardSegue', 2), ('regardless->sizeCache', 2)]
+
+Cluster 50 (2 heads):
+  Heads: layer_6_head_2, layer_6_head_3
+  Total source tokens: 268
+  Common sources: 132
+  Common pairs: 200
+  Top common sources: [('uoja', 2), ('itaan', 2), ('ähkö', 2), ('uguetes', 2), ('alloon', 2)]
+  Top common pairs: [('ullable->مشين', 2), ('elfare->مشين', 2), ('œur->مشين', 2)]
+
+Cluster 56 (2 heads):
+  Heads: layer_7_head_0, layer_7_head_1
+  Total source tokens: 307
+  Common sources: 92
+  Common pairs: 13
+  Top common sources: [('possible', 2), ('bear', 2), ('supplied', 2), ('مو', 2), ('pace', 2)]
+  Top common pairs: [('series->CodeAttribute', 2), ('previously->WithIOException', 2), ('inet->sidemargin', 2)]
+
+Cluster 61 (5 heads):
+  Heads: layer_24_head_0, layer_13_head_5, layer_19_head_5, layer_19_head_4, layer_7_head_5
+  Total source tokens: 492
+  Common sources: 184
+  Common pairs: 188
+  Top common sources: [('initialise', 5), ('și', 5), ('coloured', 4), ('defence', 5), ('organisations', 5)]
+  Top common pairs: [('Colour->theater', 4), ('tyres->theater', 4), ('recognisable->theater', 4)]
+
+Cluster 100 (2 heads):
+  Heads: layer_12_head_4, layer_12_head_5
+  Total source tokens: 313
+  Common sources: 86
+  Common pairs: 3
+  Top common sources: [('designers', 2), ('beginnings', 2), ('proposed', 2), ('practices', 2), ('player', 2)]
+  Top common pairs: [('/...->ValueStyle', 2), ("'/->ValueStyle", 2), ("?'->Efq", 2)]
+
+Cluster 116 (2 heads):
+  Heads: layer_14_head_4, layer_14_head_5
+  Total source tokens: 317
+  Common sources: 83
+  Common pairs: 0
+  Top common sources: [('interested', 2), ('expectation', 2), ('Амери', 2), ('editors', 2), ('expert', 2)]
+
+Cluster 128 (2 heads):
+  Heads: layer_16_head_0, layer_16_head_1
+  Total source tokens: 317
+  Common sources: 82
+  Common pairs: 10
+  Top common sources: [('regret', 2), ('supplied', 2), ('middle', 2), ('reset', 2), ('pl', 2)]
+  Top common pairs: [('scholar->AddTagHelper', 2), ('wall->complexContent', 2), ('知->]")]', 2)]
+
+Cluster 145 (2 heads):
+  Heads: layer_18_head_1, layer_19_head_3
+  Total source tokens: 306
+  Common sources: 82
+  Common pairs: 178
+  Top common sources: [('!).', 2), ('?"', 2), ('?,', 2), ('));', 2), (':}', 2)]
+  Top common pairs: [('");->;', 2), ('().->)', 2), ('}]);->);', 2)]
+
+Cluster 149 (3 heads):
+  Heads: layer_25_head_5, layer_25_head_4, layer_18_head_5
+  Total source tokens: 356
+  Common sources: 155
+  Common pairs: 0
+  Top common sources: [('almost', 3), ('huom', 3), ('tarko', 3), ('possible', 3), ('tuot', 3)]
+
+Cluster 152 (12 heads):
+  Heads: layer_20_head_6, layer_20_head_7, layer_22_head_2, layer_22_head_3, layer_22_head_4, layer_22_head_7, layer_19_head_0, layer_19_head_1, layer_23_head_4, layer_23_head_5, layer_23_head_6, layer_23_head_7
+  Total source tokens: 987
+  Common sources: 172
+  Common pairs: 141
+  Top common sources: [('unique', 11), ('Therefore', 11), ('environmental', 5), ('Highly', 6), ('Yeah', 11)]
+  Top common pairs: [('suffering->OGND', 2), ('either->initComponents', 3), ('۱۱->himo', 2)]
+
+Cluster 165 (2 heads):
+  Heads: layer_21_head_4, layer_20_head_5
+  Total source tokens: 296
+  Common sources: 93
+  Common pairs: 185
+  Top common sources: [('their', 2), ('在他', 2), ('leur', 2), ('она', 2), ('为他', 2)]
+  Top common pairs: [('their->its', 2), ('ich->its', 2), ('she->Оно', 2)]
+
+Cluster 200 (2 heads):
+  Heads: layer_25_head_0, layer_25_head_1
+  Total source tokens: 308
+  Common sources: 92
+  Common pairs: 9
+  Top common sources: [('individuale', 2), ('Chiapas', 2), ('Mexicano', 2), ('Mexicana', 2), ('capitaine', 2)]
+  Top common pairs: [('to->to', 2), ('T->oa̍t', 2), ('an->ⓧ', 2)]
+
+Cluster 206 (2 heads):
+  Heads: layer_25_head_6, layer_25_head_7
+  Total source tokens: 271
+  Common sources: 129
+  Common pairs: 0
+  Top common sources: [('Mongols', 2), ('Zeno', 2), ('Yugoslav', 2), ('Czechoslovak', 2), ('Thra', 2)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  'setFrame' appears in clusters: [6]
+  'HttpResponse' appears in clusters: [6]
+  'teratur' appears in clusters: [6]
+  'fahren' appears in clusters: [6]
+  'dited' appears in clusters: [6]
+  '转' appears in clusters: [6]
+  'TURE' appears in clusters: [6]
+  '赏' appears in clusters: [6]
+  'vidence' appears in clusters: [6]
+  'funcione' appears in clusters: [6]
+  'енно' appears in clusters: [6]
+  'グループ' appears in clusters: [6]
+  'міні' appears in clusters: [6]
+  'concorda' appears in clusters: [6]
+  'ект' appears in clusters: [6]
+  'noscript' appears in clusters: [6]
+  '的行' appears in clusters: [6]
+  'ঃ' appears in clusters: [6]
+  'idue' appears in clusters: [6]
+  'downe' appears in clusters: [6]
+  'ас' appears in clusters: [6]
+  'adipis' appears in clusters: [6]
+  '显示' appears in clusters: [6]
+  'कथ' appears in clusters: [6]
+  'стви' appears in clusters: [6]
+  'atoire' appears in clusters: [6]
+  'GNUC' appears in clusters: [6]
+  'hova' appears in clusters: [6]
+  'िने' appears in clusters: [6]
+  'attered' appears in clusters: [6]
+  'giết' appears in clusters: [6]
+  'teto' appears in clusters: [6]
+  '下来' appears in clusters: [6]
+  'StyleSheet' appears in clusters: [6]
+  'Multiplayer' appears in clusters: [6]
+  'cipal' appears in clusters: [6]
+  '<caption>' appears in clusters: [6]
+  'SLOW' appears in clusters: [6]
+  'Numerology' appears in clusters: [6]
+  'земле' appears in clusters: [6]
+  'сього' appears in clusters: [6]
+  'маса' appears in clusters: [6]
+  'peix' appears in clusters: [6]
+  'dbh' appears in clusters: [6]
+  'collectons' appears in clusters: [6]
+  '创作' appears in clusters: [6]
+  'الفلك' appears in clusters: [6]
+  'prenotazione' appears in clusters: [6]
+  'costal' appears in clusters: [6]
+  'partum' appears in clusters: [6]

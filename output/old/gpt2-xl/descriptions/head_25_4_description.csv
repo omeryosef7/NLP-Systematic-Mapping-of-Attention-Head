@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of common English nouns, adjectives, and adverbs, with a strong prevalence of terms related to sex/sexuality, and a few related to scientific/governmental bodies or general concepts. There are instances of capitalization variations.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Semantic and Morphological Relatedness (Dominant Pattern)**: For every single input string, the five output strings are consistently direct synonyms, morphological variants (different parts of speech, singular/plural, different tenses), or very closely related concepts. This is the overwhelming pattern.
+    *   **Self-Reference**: The input word itself (or a slight casing/spacing variant) is almost always present in the output list (e.g., 'Sexual', 'erotic', 'Scientists', 'medication', 'Sex', 'addictive', 'Political', 'Forensic', 'vigilante', 'masturbation', 'sexually').
+    *   **Morphological Variants**: Outputs frequently include different forms of the input word (e.g., 'Sexual' -> 'sexually'; 'Scientists' -> 'scientist, scientifically'; 'medication' -> 'medical, medically'; 'addictive' -> 'addiction, addict'; 'Political' -> 'political, politically').
+    *   **Synonyms/Closely Related Concepts**: For example, 'erotic' maps to 'Porn, masturb'; 'dehuman' maps to 'Rape, rapists, Violence, rape'; 'FDA' maps to 'Pharmaceutical, Pharma'; 'USDA' maps to 'nutritional, Food, Nutrition'; 'vigilante' maps to 'police, SWAT, thugs'.
+
+2.  **Consistency Across Inputs**: This pattern holds true for all inputs, regardless of whether they are common words or acronyms, demonstrating a very clear and systematic function.
+
+3.  **Fragmented Outputs**: While most outputs are full words or standard variants, some are clearly fragments (e.g., 'masturb', 'nsics', 'nsic').
+
+In essence, the function consistently provides a comprehensive set of terms directly and strongly related to the input word's meaning and form.","The input strings are a mixed list of common English nouns, adjectives, and adverbs, with a strong prevalence of terms related to sex/sexuality, and some scientific/governmental bodies.","The function consistently maps each input string to a list of five highly semantically and/or morphologically related terms, typically including the input word itself, its synonyms, morphological variants, or closely associated concepts."

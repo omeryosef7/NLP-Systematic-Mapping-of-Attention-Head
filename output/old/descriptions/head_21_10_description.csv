@@ -1,0 +1,19 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively proper nouns, referring to countries, nationalities, cities, or their abbreviations (e.g., 'Quebec', 'Copenhagen', 'Finland', 'Germany', 'Sweden', 'Norway', 'Helsinki', 'Ottawa', 'Vancouver', 'NZ', 'Italians', 'Mexican'). A key textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Germany' vs 'Germans', 'NZ' vs 'NZ') or which are related forms (e.g., 'Quebec' vs 'Qué' vs 'Montreal', 'Finland' vs 'Helsinki'), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness and morphological variation within geographical/national categories**:
+
+1.  **Country/City/Nationality to Related Forms:** For almost every input string, the output list consists of direct morphological variations (e.g., country name, nationality adjective, plural nationality noun), related cities/countries, or associated proper nouns (e.g., sports teams, political figures). The input word itself, or a variant of it, is almost always present in the output list.
+    *   `Quebec`/`Qué`/`Montreal`: All relate to `Quebec`, `Montreal`, `Qué`, `franc` (francophone), `Canadians`, ` Trudeau` (Trudeau).
+    *   `Copenhagen`: `Denmark`, `Danish`, `Copenhagen`, `Swed`, `Swedish` (country, nationality, city, neighbors).
+    *   `Finland`/`Helsinki`: `Finnish`, `Finland`, `Estonia`, `Helsinki`, `Sweden`, `Eston` (country, capital, nationality, neighbors).
+    *   `Germany`/`Germans`: `Germans`, `Germany`, `Germany`, `German`, `German` (all direct variants).
+    *   `Sweden`: `Swedish`, `Swed`, `Sweden`, `Scandinavian`, `Anders` (nationality, region, common name).
+    *   `Norway`: `Norwegian`, `Norway`, `Swed`, `Swedish`, `Danish` (nationality, country, neighbors).
+    *   `Ottawa`/`Vancouver`: `Canadians`, `Ottawa`, `Canada`, `Quebec`, `Canadian`, `Vancouver`, `Canucks` (sports team), `Calgary`, `Aboriginal` (city, country, nationality, other cities, related terms).
+    *   `NZ`: `NZ`, `Kiw` (nickname), `NZ`, `Auckland`, `uckland` (direct variant, major city).
+    *   `Italy`: `Italians`, `Italy`, `Italian`, `Italy`, `Italian` (all direct variants).
+    *   `Mexican`: `Mexican`, `Latino`, `Mex`, `ranch`, `Enrique` (nationality, broader ethnicity, cultural terms, common name).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a very specialized and comprehensive geographical/demographical knowledge base, providing terms strongly associated with the input's country, city, or nationality, and demonstrating extreme sensitivity to exact input string form (including casing and minor abbreviations).
+","The input strings are short, comprising proper nouns that refer to countries, nationalities, cities, or their abbreviations, with variations in casing.","The function consistently maps each input country, city, or nationality to a list of its direct morphological variants (e.g., nationality adjective), related geographical entities, or associated cultural/demographical terms, often including the input itself, demonstrating high sensitivity to the exact form of the input."

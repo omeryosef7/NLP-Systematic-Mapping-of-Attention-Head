@@ -1,0 +1,14 @@
+{
+  "non_lexical_token_to_arbitrary_fragments": {
+    "Reasoning": "The inputs are punctuation marks, special control characters, or composite symbols that do not represent standard words. Their outputs are consistently short, often obscure, non-English-sounding fragments, or specific recurring strings, suggesting an arbitrary or system-defined mapping for these non-lexical tokens.",
+    "Input strings": "Punctuation marks, control characters, or composite non-word symbols.",
+    "Observed pattern": "Outputs are arbitrary short string fragments, often obscure or repeated, which lack clear semantic relation to the input but are consistently non-standard words.",
+    "example": ". -> ritic"
+  },
+  "lexical_or_partial_word_to_product_attributes_or_functions": {
+    "Reasoning": "The inputs are either full words or identifiable word fragments/abbreviations that could refer to concepts or entities. The outputs frequently include specific e-commerce product attributes (e.g., 'quickShipAvailable', 'channelAvailability', 'isSpecialOrderable', 'UNCLASSIFIED') or terms related to system functions/attributes (e.g., 'redund', 'succeeding', 'livest'), alongside some general words. This suggests a mapping of lexical units (even partial ones) to descriptors found in a product or system catalog.",
+    "Input strings": "Full English words or recognizable word fragments/abbreviations.",
+    "Observed pattern": "Outputs often comprise specific e-commerce or technical product/system attributes, or terms describing states and functions.",
+    "example": "Function -> quickShipAvailable"
+  }
+}

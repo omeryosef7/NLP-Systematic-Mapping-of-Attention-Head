@@ -1,0 +1,22 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mix of specific years, proper nouns (people, political entities, brands), adjectives, and abbreviations. There's a clear semantic clustering around political/ideological terms (e.g., 'anarchists', 'Soviet', 'Chomsky', 'DIY'), and specific years. A crucial textual observation is the presence of inputs that are identical except for casing (e.g., 'Soviet' vs 'Soviet') or similar forms (e.g., 'anarchists' vs 'anarchist'), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness, morphological variation, and domain-specific terms**:
+
+1.  **Ideological/Political Terms to Related Concepts/Figures:**
+    *   `anarchists`/`anarchist`: `Anarch`, `anarchist`, `anarchists`, `anarchism`, `libertarian` (all direct variants/related ideologies).
+    *   `Soviet`/`Soviet`: `oslov` (likely 'Molotov'), `Soviets`, `Soviet`, `postwar`, `Negro`, `USSR` (all related to the Soviet Union and its history/context).
+    *   `Chomsky`: `Chomsky`, `libertarian`, `neoc` (neoconservative), `neoliberal`, `anarch` (all related to political/intellectual figures and ideologies).
+
+2.  **Years to Related Years/Historical Figures:** Inputs that are specific years (`1935`, `1983`, `1992`, `1987`, `1940`, `1991`) consistently map to other nearby years or historically relevant names/terms (`oslov`, `typew` (typewriter), `Negro`). This suggests a historical or archival context.
+
+3.  **Technology/Brand to Related Terms:**
+    *   `github`: `github`, `Github`, `GitHub`, `API`, `api` (all direct variants/related programming terms).
+    *   `computational`: `computational`, `comput`, `Turing` (Alan Turing), `dataset`, `computation` (all related to computing science).
+    *   `DIY`: `DIY`, `Craigslist`, `blogger`, `Geek`, `geek` (all related to self-sufficiency, online platforms, subculture).
+
+4.  **Strongly Negative Adjective to Slang/Intensifiers:**
+    *   `shitty`: `shitty`, `FUCK`, `fucking`, `fucked`, `fuck` (direct synonyms and intensifiers, often vulgar).
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized knowledge base for political/historical contexts, technology, and informal/slang terms, providing direct semantic or categorical associations, and demonstrating extreme sensitivity to exact input string form (including casing).
+","The input strings are short, comprising specific years, proper nouns (people, political entities, brands), adjectives, and abbreviations, with variations in casing.","The function consistently maps input strings to lists of direct semantic variants, related proper nouns, or domain-specific terms (e.g., political/historical concepts, technology, informal language), often including the input itself, demonstrating high sensitivity to the exact casing of the input."

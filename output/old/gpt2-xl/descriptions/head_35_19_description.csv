@@ -1,0 +1,11 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively proper nouns, primarily representing countries, nationalities, or specific groups related to geographical regions or cultural identities (e.g., 'Brazil', 'Mormons', 'Brazilian', 'Haitian', 'Finnish', 'Icelandic', 'Ecuador', 'Catalan', 'Haiti', 'Cologne', 'Cameroon', 'Swedish', 'Mex'). Many inputs appear as duplicates or with slight variations in casing or form.
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Self-Inclusion and Morphological/Case Variants:** The output list almost always includes the input string itself in various casings (lowercase, title case, uppercase) or its common morphological variations (e.g., 'Mormon' to 'Mormons'; 'Brazilian' to 'Brazil'; 'Haitian' to 'Haiti'). This is a dominant feature.
+2.  **Strong Geographic/National/Cultural Semantic Association:** Beyond simple variations, the outputs consistently comprise other terms that are highly and directly related to the input's specific geographical, national, or cultural context:
+    *   **Countries/Nationalities:** Map to their associated nationality/country, major cities, or neighboring countries/regions (e.g., 'Brazil' maps to 'Brazilian', 'Portuguese'; 'Finnish' maps to 'Finland', 'Helsinki', 'Nordic'; 'Cologne' maps to 'German', 'Germany', 'Bundesliga').
+    *   **Groups:** 'Mormons' maps to 'LDS', 'Mormonism', 'BYU' (terms specific to the Mormon faith).
+    *   **Specific Regions/Languages:** 'Catalan' maps to 'Catalonia', 'Barcelona', 'Spanish'.
+
+This pattern indicates a function that retrieves a highly specific lexical and semantic 'cluster' for each input, encompassing its varied forms and closely associated terms within its defined geographical, national, or cultural domain.","The input strings are exclusively proper nouns representing countries, nationalities, specific cultural/religious groups, and a city, often appearing in different casings or morphological forms.","The function maps each input string to a list of five other strings that are either direct morphological or case variations of the input or highly specific and closely semantically associated terms from the same geographical, national, or cultural domain."

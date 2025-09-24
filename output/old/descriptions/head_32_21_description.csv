@@ -1,0 +1,10 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are predominantly adverbs of manner, time, or degree (e.g., 'clearly', 'again', 'inevitably', 'passionately', 'immediately', 'eventual', 'seriously', 'plainly', 'bluntly', 'promptly', 'roughly'), including some informal or truncated forms (e.g., 'antly', 'entimes'). 'neither' and 'Neither' are determiners/conjunctions.
+
+Analyzing the mappings reveals a lack of a single, clear, and consistent pattern across all inputs:
+1.  **Semantic Association (Inconsistent):** Some inputs show a clear semantic link, like 'neither' mapping to 'nor' (a common correlative conjunction pair). 'eventual' maps to 'eventually', 'anyway', 'anyways', 'so' which are related in discourse. 'seldom' (from a previous example, but relevant here as an adverb) mapped to clear synonyms. However, this consistency breaks down significantly for others.
+2.  **Unclear/Disparate Semantics:** Many outputs appear semantically unrelated to their inputs. For example, 'clearly' maps to verbs like 'determines', 'concludes', 'accuses'. 'passionately' maps to time adverbs ('today', 'anymore'). 'immediately' maps to 'after' but also 'asks', 'declares', 'wakes'.
+3.  **Numerical Outputs:** 'roughly' maps to numbers ('450', '750', 'five', 'eight', '400'), which, while 'roughly' can precede numbers, the outputs are just numbers, not descriptive phrases.
+4.  **Arbitrary or Context-Specific:** For inputs like 'plainly' and 'bluntly', the outputs are highly disparate ('76561', 'incapable', 'EVER', 'ANY'). 'entimes' maps to comparative adjectives ('harder', 'harsher', 'louder', 'faster', 'more'), which seems like a specific, isolated pattern.
+
+The mixture of some clear semantic links with many seemingly arbitrary, numeric, or context-specific outputs makes it difficult to define a unified and clear pattern for the entire set of mappings.","The input strings are primarily adverbs of manner, time, or degree, along with instances of the determiner/conjunction 'neither', and some informal or truncated forms.",Unclear

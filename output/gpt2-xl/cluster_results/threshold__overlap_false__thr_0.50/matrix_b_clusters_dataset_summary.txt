@@ -1,0 +1,226 @@
+Dataset Pattern Analysis Summary: Matrix B Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 20
+- Cross-cluster source tokens: 9102
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 32 (193 heads):
+  Heads: layer_41_head_5, layer_41_head_7, layer_41_head_8, layer_41_head_9, layer_41_head_12, layer_21_head_1, layer_41_head_15, layer_21_head_4, layer_41_head_17, layer_21_head_3, layer_41_head_19, layer_21_head_10, layer_21_head_12, layer_42_head_0, layer_42_head_1, layer_21_head_16, layer_42_head_4, layer_1_head_7, layer_1_head_11, layer_42_head_15, layer_42_head_17, layer_42_head_21, layer_1_head_22, layer_22_head_11, layer_42_head_24, layer_43_head_0, layer_43_head_3, layer_2_head_8, layer_22_head_20, layer_22_head_22, layer_2_head_12, layer_43_head_15, layer_43_head_16, layer_23_head_5, layer_43_head_17, layer_2_head_20, layer_2_head_22, layer_43_head_24, layer_23_head_14, layer_3_head_3, layer_44_head_3, layer_3_head_6, layer_23_head_19, layer_23_head_20, layer_44_head_8, layer_24_head_1, layer_24_head_2, layer_24_head_4, layer_24_head_5, layer_24_head_8, layer_24_head_10, layer_24_head_12, layer_24_head_16, layer_4_head_7, layer_45_head_12, layer_4_head_14, layer_25_head_4, layer_45_head_18, layer_4_head_19, layer_5_head_1, layer_25_head_16, layer_25_head_17, layer_25_head_18, layer_25_head_19, layer_46_head_14, layer_26_head_7, layer_26_head_8, layer_26_head_13, layer_26_head_17, layer_26_head_20, layer_26_head_23, layer_47_head_13, layer_6_head_16, layer_27_head_5, layer_6_head_20, layer_27_head_8, layer_27_head_13, layer_27_head_14, layer_27_head_23, layer_28_head_1, layer_28_head_2, layer_28_head_3, layer_28_head_4, layer_7_head_21, layer_28_head_15, layer_8_head_16, layer_29_head_5, layer_29_head_9, layer_29_head_10, layer_29_head_11, layer_29_head_14, layer_29_head_19, layer_29_head_20, layer_29_head_23, layer_30_head_1, layer_30_head_8, layer_30_head_9, layer_10_head_0, layer_30_head_13, layer_30_head_14, layer_30_head_15, layer_30_head_17, layer_30_head_21, layer_30_head_23, layer_31_head_0, layer_31_head_1, layer_31_head_4, layer_31_head_8, layer_31_head_11, layer_11_head_1, layer_31_head_14, layer_31_head_15, layer_31_head_16, layer_31_head_17, layer_11_head_13, layer_32_head_3, layer_32_head_4, layer_32_head_8, layer_32_head_9, layer_32_head_11, layer_32_head_12, layer_32_head_15, layer_32_head_19, layer_33_head_0, layer_33_head_1, layer_33_head_2, layer_33_head_7, layer_33_head_10, layer_33_head_13, layer_33_head_18, layer_33_head_21, layer_34_head_4, layer_34_head_8, layer_34_head_10, layer_34_head_16, layer_34_head_17, layer_34_head_20, layer_34_head_21, layer_35_head_1, layer_14_head_15, layer_14_head_17, layer_35_head_9, layer_14_head_23, layer_35_head_10, layer_35_head_12, layer_35_head_14, layer_35_head_16, layer_35_head_17, layer_35_head_19, layer_15_head_8, layer_35_head_21, layer_15_head_11, layer_35_head_24, layer_36_head_2, layer_36_head_6, layer_36_head_9, layer_36_head_17, layer_37_head_4, layer_37_head_7, layer_37_head_10, layer_37_head_21, layer_37_head_23, layer_38_head_2, layer_38_head_3, layer_38_head_4, layer_38_head_5, layer_38_head_9, layer_38_head_12, layer_18_head_3, layer_38_head_16, layer_38_head_17, layer_38_head_19, layer_38_head_20, layer_38_head_22, layer_39_head_0, layer_39_head_2, layer_39_head_4, layer_39_head_5, layer_39_head_6, layer_39_head_10, layer_39_head_14, layer_19_head_5, layer_39_head_24, layer_19_head_15, layer_19_head_16, layer_40_head_5, layer_19_head_18, layer_40_head_10, layer_40_head_13, layer_40_head_17, layer_20_head_7, layer_40_head_21, layer_40_head_22
+  Total source tokens: 18195
+  Common sources: 190
+  Common pairs: 197
+  Top common sources: [('whilst', 20), ('utilizing', 18), ('alot', 18), ('Whilst', 18), ('doesnt', 17)]
+  Top common pairs: [('Weaver->Romanian', 2), ('Vermont->Dominican', 2), ('Cornell->Guatemala', 3)]
+
+Cluster 49 (7 heads):
+  Heads: layer_32_head_0, layer_16_head_22, layer_6_head_19, layer_1_head_24, layer_3_head_10, layer_13_head_17, layer_19_head_4
+  Total source tokens: 884
+  Common sources: 167
+  Common pairs: 178
+  Top common sources: [(',[', 7), ('"[', 7), ('{', 7), ('"<', 7), ('<', 6)]
+  Top common pairs: [('RAL->edom', 2), ('(£->?)', 6), ('He->.)', 2)]
+
+Cluster 67 (6 heads):
+  Heads: layer_3_head_23, layer_2_head_17, layer_29_head_16, layer_5_head_8, layer_4_head_6, layer_3_head_2
+  Total source tokens: 863
+  Common sources: 134
+  Common pairs: 184
+  Top common sources: [('have', 5), ('a', 4), ('1', 3), ('-', 4), ('were', 4)]
+  Top common pairs: [('1->\x06', 4), ('91->RandomRedditor', 4), ('1->ċ', 4)]
+
+Cluster 226 (9 heads):
+  Heads: layer_30_head_19, layer_9_head_1, layer_16_head_18, layer_23_head_10, layer_29_head_24, layer_36_head_16, layer_29_head_3, layer_26_head_15, layer_24_head_7
+  Total source tokens: 1047
+  Common sources: 159
+  Common pairs: 170
+  Top common sources: [('herself', 9), ('himself', 9), ('him', 8), ('women', 8), ('sisters', 8)]
+  Top common pairs: [('his->his', 9), ('businessman->his', 9), ('man->his', 9)]
+
+Cluster 323 (3 heads):
+  Heads: layer_12_head_23, layer_28_head_0, layer_31_head_22
+  Total source tokens: 365
+  Common sources: 153
+  Common pairs: 194
+  Top common sources: [('sends', 3), ('comes', 3), ('lacked', 3), ('considers', 3), ('gives', 3)]
+  Top common pairs: [('is->pires', 2), ('has->pires', 2), ('makes->pires', 2)]
+
+Cluster 339 (2 heads):
+  Heads: layer_20_head_22, layer_13_head_14
+  Total source tokens: 352
+  Common sources: 44
+  Common pairs: 164
+  Top common sources: [('varying', 2), ('another', 2), ('closer', 2), ('quicker', 2), ('prefer', 2)]
+  Top common pairs: [('better->than', 2), ('increased->than', 2), ('greater->than', 2)]
+
+Cluster 394 (2 heads):
+  Heads: layer_15_head_19, layer_16_head_5
+  Total source tokens: 325
+  Common sources: 66
+  Common pairs: 188
+  Top common sources: [('257', 2), ('248', 2), ('753', 2), ('686', 2), ('154', 2)]
+  Top common pairs: [('s->assetsadobe', 2), ('l->nant', 2), ('26->hner', 2)]
+
+Cluster 556 (3 heads):
+  Heads: layer_26_head_14, layer_22_head_6, layer_32_head_13
+  Total source tokens: 406
+  Common sources: 123
+  Common pairs: 187
+  Top common sources: [('368', 3), ('154', 3), ('105', 3), ('136', 3), ('52', 2)]
+  Top common pairs: [('114->phthal', 3), ('calcium->ENG', 3), ('266->Barg', 3)]
+
+Cluster 565 (2 heads):
+  Heads: layer_22_head_15, layer_23_head_8
+  Total source tokens: 289
+  Common sources: 111
+  Common pairs: 200
+  Top common sources: [('four', 2), ('about', 2), ('.,', 2), ('good', 2), ('make', 2)]
+  Top common pairs: [('-->-', 2), ('a->a', 2), ('b->b', 2)]
+
+Cluster 591 (26 heads):
+  Heads: layer_30_head_24, layer_41_head_10, layer_41_head_11, layer_41_head_21, layer_41_head_24, layer_42_head_2, layer_26_head_18, layer_37_head_3, layer_37_head_9, layer_32_head_14, layer_32_head_20, layer_37_head_24, layer_43_head_5, layer_33_head_3, layer_38_head_10, layer_33_head_11, layer_23_head_16, layer_28_head_19, layer_44_head_5, layer_34_head_2, layer_34_head_13, layer_24_head_9, layer_29_head_12, layer_35_head_3, layer_35_head_11, layer_40_head_20
+  Total source tokens: 2253
+  Common sources: 157
+  Common pairs: 169
+  Top common sources: [('–', 14), ('…', 14), ('•', 13), ('—"', 16), ('"...', 15)]
+  Top common pairs: [('senate->senate', 3), ('Court->court', 3), ('Sen->senators', 2)]
+
+Cluster 654 (3 heads):
+  Heads: layer_36_head_14, layer_26_head_4, layer_28_head_11
+  Total source tokens: 505
+  Common sources: 68
+  Common pairs: 146
+  Top common sources: [('Ir', 2), ('ii', 3), ('Ips', 3), ('Og', 3), ('Olivia', 3)]
+  Top common pairs: [('O->O', 3), ('IA->IA', 3), ('Obama->Obama', 2)]
+
+Cluster 676 (3 heads):
+  Heads: layer_34_head_23, layer_37_head_5, layer_27_head_1
+  Total source tokens: 531
+  Common sources: 54
+  Common pairs: 130
+  Top common sources: [('seldom', 3), ('largely', 3), ('Numerous', 3), ('partly', 3), ('infinitely', 2)]
+  Top common pairs: [('few->few', 3), ('often->often', 3), ('entire->entire', 3)]
+
+Cluster 686 (2 heads):
+  Heads: layer_35_head_5, layer_27_head_11
+  Total source tokens: 289
+  Common sources: 71
+  Common pairs: 96
+  Top common sources: [('WITH', 2), ('against', 2), ('about', 2), ('Since', 2), ('On', 2)]
+  Top common pairs: [('on->on', 2), ('at->at', 2), ('in->in', 2)]
+
+Cluster 724 (2 heads):
+  Heads: layer_40_head_8, layer_28_head_24
+  Total source tokens: 324
+  Common sources: 64
+  Common pairs: 161
+  Top common sources: [('heaviest', 2), ('miniature', 2), ('wide', 2), ('lighter', 2), ('giant', 2)]
+  Top common pairs: [('strong->strong', 2), ('wide->wide', 2), ('broad->broad', 2)]
+
+Cluster 743 (2 heads):
+  Heads: layer_40_head_6, layer_29_head_18
+  Total source tokens: 373
+  Common sources: 24
+  Common pairs: 125
+  Top common sources: [('Cl', 2), ('cl', 2), ('PL', 2), ('SL', 2), ('Shawn', 2)]
+  Top common pairs: [('qu->Qu', 2), ('Sp->Sp', 2), ('Sc->Sc', 2)]
+
+Cluster 784 (2 heads):
+  Heads: layer_31_head_9, layer_44_head_22
+  Total source tokens: 362
+  Common sources: 32
+  Common pairs: 160
+  Top common sources: [('Have', 2), ('Three', 2), ('An', 2), ('Don', 2), ('My', 2)]
+  Top common pairs: [('A->A', 2), ('An->An', 2), ('Go->Go', 2)]
+
+Cluster 787 (4 heads):
+  Heads: layer_38_head_18, layer_31_head_12, layer_37_head_15, layer_43_head_20
+  Total source tokens: 706
+  Common sources: 74
+  Common pairs: 138
+  Top common sources: [('Build', 2), ('build', 2), ('builders', 3), ('builder', 2), ('builds', 3)]
+  Top common pairs: [('creation->creation', 3), ('Cre->creation', 3), ('creator->creation', 3)]
+
+Cluster 881 (2 heads):
+  Heads: layer_35_head_6, layer_40_head_9
+  Total source tokens: 358
+  Common sources: 33
+  Common pairs: 134
+  Top common sources: [('thirds', 2), ('secondary', 2), ('semifinals', 2), ('successors', 2), ('midterm', 2)]
+  Top common pairs: [('3->third', 2), ('second->second', 2), ('several->fourth', 2)]
+
+Cluster 904 (2 heads):
+  Heads: layer_36_head_4, layer_39_head_22
+  Total source tokens: 362
+  Common sources: 36
+  Common pairs: 137
+  Top common sources: [('Faw', 2), ('Lisa', 2), ('wizards', 2), ('Emma', 2), ('Todd', 2)]
+  Top common pairs: [('Ron->Ron', 2), ('Ruby->Ruby', 2), ('Dick->Dick', 2)]
+
+Cluster 1039 (2 heads):
+  Heads: layer_43_head_12, layer_41_head_14
+  Total source tokens: 330
+  Common sources: 67
+  Common pairs: 191
+  Top common sources: [('OPER', 2), ('WITH', 2), ('HAVE', 2), ('EVER', 2), ('THEY', 2)]
+  Top common pairs: [('IN->IN', 2), ('YOU->WHEN', 2), ('NO->NO', 2)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  'Hait' appears in clusters: [32]
+  'Kenya' appears in clusters: [32]
+  'Guatem' appears in clusters: [32]
+  'Dortmund' appears in clusters: [32]
+  'Hudson' appears in clusters: [32]
+  'Claudia' appears in clusters: [32]
+  'imbabwe' appears in clusters: [32]
+  'Romanian' appears in clusters: [32]
+  'Punjab' appears in clusters: [32]
+  'Shin' appears in clusters: [32]
+  'Asuka' appears in clusters: [32]
+  'Chennai' appears in clusters: [32]
+  'Korra' appears in clusters: [32]
+  'Lithuania' appears in clusters: [32]
+  'Vietnamese' appears in clusters: [32]
+  'Kazakh' appears in clusters: [32]
+  'Ethiopian' appears in clusters: [32]
+  'Donetsk' appears in clusters: [32]
+  'ð' appears in clusters: [32]
+  'Haitian' appears in clusters: [32]
+  'Vietnam' appears in clusters: [32]
+  'Crimea' appears in clusters: [32]
+  'Kashmir' appears in clusters: [32]
+  'Serbia' appears in clusters: [32]
+  'Hawai' appears in clusters: [32]
+  'Bolivia' appears in clusters: [32]
+  'Erdogan' appears in clusters: [32]
+  'Shinji' appears in clusters: [32]
+  'Caribbean' appears in clusters: [32]
+  'Auschwitz' appears in clusters: [32]
+  'Hungary' appears in clusters: [32]
+  'Rwanda' appears in clusters: [32]
+  'Venezuel' appears in clusters: [32]
+  'Kenyan' appears in clusters: [32]
+  'Armenia' appears in clusters: [32]
+  'Uzbek' appears in clusters: [32]
+  'Dmitry' appears in clusters: [32]
+  'Hawaiian' appears in clusters: [32]
+  'Tibetan' appears in clusters: [32]
+  'Yemeni' appears in clusters: [32]
+  'Bulgarian' appears in clusters: [32]
+  'Azerbai' appears in clusters: [32]
+  'Kremlin' appears in clusters: [32]
+  'Iraqis' appears in clusters: [32]
+  'Trinidad' appears in clusters: [32]
+  'Algeria' appears in clusters: [32]
+  'Uganda' appears in clusters: [32]
+  'Fiji' appears in clusters: [32]
+  'Bahamas' appears in clusters: [32]
+  'Vermont' appears in clusters: [32]

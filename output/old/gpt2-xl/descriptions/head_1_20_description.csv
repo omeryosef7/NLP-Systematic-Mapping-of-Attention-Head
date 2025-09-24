@@ -1,0 +1,20 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mix of common English verbs (various forms), prepositions, conjunctions, and adverbs. There are also specific instances of inputs that are identical except for casing (e.g., 'According' vs 'According'), which consistently leads to the same (or very similar) output lists, highlighting the function's sensitivity to exact input form.
+
+Analyzing the mappings reveals two primary patterns:
+
+1.  **Verbs of Communication/Observation to Related Adverbs/Actions:** For inputs that are verbs related to communication or observation (e.g., 'look', 'looking', 'asked', 'tells', 'told', 'said'), the output lists often include adverbs of manner, other communication verbs, or terms related to the act of looking/telling/asking.
+    *   `look`/`looking`: `smiling`, `hallway`, `Observatory`, `room` (related to appearance/place of observation).
+    *   `asked`: `urgently`, `asking`, `politely`, `enqu`, `inviting` (related to asking/requesting).
+    *   `tells`/`told`: `respectively`, `orally`, `bluntly`, `steer`, `Eur` (related to how something is told).
+    *   `said`: `Ec`, `ihara`, `bluntly`, `Trust`, `hap`.
+
+2.  **Specific Inputs to Related Concepts/Domain Terms:**
+    *   `According` (both casings): Maps to `Ago`, `FN`, `eworld`, `Patent`, `abst`, `Eur`. These are abstract terms, abbreviations, or fragments, some of which (`Patent`) could relate to formal documents or processes often introduced by 'According to...'.
+    *   `between`: Maps to `defining`, `expend`, `zero`, `contracting`, `binary`. These are terms related to definition, numbers, or contrasts often associated with 'between'.
+    *   `since`: Maps to `bestos` (asbestos), `mould`, `glue`, `mold`, `inception`. These terms suggest origins, materials, or initial states, aligning with 'since' implying a point of origin.
+    *   `For`: `Citizenship`, `Column`, `Debor`, `Condition`, `IGN` (mix of names, categories, and a brand).
+
+3.  **Ambiguity for some inputs:** `focused`, `Let`, `put`, `such` have outputs that are less clearly patterned and appear more arbitrary or specific to an unknown domain.
+
+Overall, the function categorizes inputs by their semantic role (e.g., communication verbs, prepositions) and maps them to a specific set of related concepts, adverbs, or domain-specific terms, with strong sensitivity to the exact form of the input string.","The input strings are short, comprising common English verbs (various forms), prepositions, conjunctions, and adverbs, with variations in casing.","The function primarily maps communication/observation verbs to related adverbs or actions, and specific prepositions/conjunctions to abstract or domain-specific terms, while demonstrating strong sensitivity to the exact casing of the input string."

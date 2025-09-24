@@ -1,0 +1,14 @@
+{
+  "functional_word_to_arbitrary_association": {
+    "Reasoning": "This mapping consistently takes common English functional words (conjunctions, adverbs, quantifiers, negations) as input. The outputs are diverse, often fragmented terms, specific named entities, or abstract concepts that do not derive directly from the input word's form or primary meaning, suggesting arbitrary system-defined associations.",
+    "Input strings": "These inputs are common English functional words, including conjunctions, adverbs, negations, and quantifiers.",
+    "Observed pattern": "The outputs are consistently heterogeneous, composed of fragmented English terms, specific proper nouns, or abstract concepts, indicating an arbitrary or system-defined associative mapping.",
+    "example": "whether -> coni"
+  },
+  "punctuation_to_symbolic_or_foreign_character_mapping": {
+    "Reasoning": "This mapping exclusively takes punctuation marks as input. The outputs are consistently other punctuation, repeated symbols, or non-Latin characters, indicating a non-semantic, possibly system-level, assignment for these non-standard tokens.",
+    "Input strings": "These inputs are common punctuation marks.",
+    "Observed pattern": "The outputs are consistently other punctuation marks, repetitive symbolic sequences, or non-Latin characters, indicative of a system-level arbitrary association for non-alphanumeric inputs.",
+    "example": ", -> き"
+  }
+}

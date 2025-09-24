@@ -1,0 +1,14 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English nouns, verbs (various forms: base, past participle, present participle, 3rd person singular), and fragments, all semantically related to the concepts of **creation, building, or design** (e.g., 'creat', 'Creation', 'creations', 'create', 'design', 'buildings', 'created', 'building', 'builders', 'creates', 'designers', 'creating'). A crucial textual observation is the frequent presence of inputs that are identical except for casing (e.g., 'Creation' vs 'creation', 'create' vs 'create', 'building' vs 'Building', 'design' vs 'design') or morphological variations (e.g., singular/plural nouns, different verb tenses), which consistently leads to distinct output lists, highlighting the function's extreme sensitivity to exact input form.
+
+Analyzing the mappings reveals an extremely strong and consistent pattern of **direct semantic relatedness and morphological variation, with strong self-reference**:
+
+1.  **Dominant Recurrence of Morphological Variants:** For *every single input string*, the output list overwhelmingly consists of direct morphological variations of the input word (e.g., noun forms, verb forms in different tenses, singular/plural, different casings). The input word itself, or a variant of it, is almost always present multiple times in the output list.
+    *   `creat`/`Creation`/`creations`/`create`/`created`/`Creat`/`creation`/`creates`/`creating`: All map extensively to `creat`, `creation`, `Creation`, `create`, `created`, `creating` (all forms of the verb and noun 'create').
+    *   `design`/`designers`: Map to `design`, `Design`, `designs`, `designing`.
+    *   `buildings`/`building`/`builders`: Map to `building`, `Building`, `build`, `builders`.
+
+2.  **Mutual Inclusions:** The mappings are highly interconnected, where different forms of the same root word (e.g., 'create', 'design', 'build') frequently appear in each other's output lists, forming a dense web of related terms.
+
+This is an exceptionally clear and consistently applied pattern. The function appears to serve as a highly specialized morphological and semantic thesaurus, focused on generating all possible related forms and derivations for concepts of creation, building, and design, and demonstrates extreme sensitivity to exact input string form.
+","The input strings are short, comprising common English nouns, verbs (various forms), and fragments, all semantically related to the concepts of creation, building, or design, with variations in casing and morphology.","The function consistently maps each input string to a list of its direct morphological variants (e.g., noun/verb forms, singular/plural, different casings), or highly specific, closely associated semantic synonyms, often including the input word itself multiple times, acting as a specialized morphological thesaurus."

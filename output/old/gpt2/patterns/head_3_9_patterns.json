@@ -1,0 +1,14 @@
+{
+  "preposition_to_abstract_concept_or_idiom": {
+    "Reasoning": "This mapping consistently takes common English prepositions as input. The outputs are abstract nouns, idiomatic phrases, or general concepts that are commonly associated with the meaning or usage of the preposition, often not direct synonyms but rather contextual completions.",
+    "Input strings": "These inputs are common English prepositions (e.g., 'for', 'despite', 'by', 'from').",
+    "Observed pattern": "The outputs are consistently abstract nouns, idiomatic expressions, or general concepts that are semantically or contextually related to the input preposition's usage.",
+    "example": "for -> sake"
+  },
+  "gerund_or_verb_to_contextual_association": {
+    "Reasoning": "This mapping consistently takes English gerunds or verbs as input. The outputs are nouns or descriptive terms that denote an associated entity, a consequence, or a specific context related to the action described by the input verb/gerund, often including proper nouns or specialized terms.",
+    "Input strings": "These inputs are English gerunds or verbs.",
+    "Observed pattern": "The outputs are consistently nouns or descriptive terms that signify an entity, consequence, or specific context associated with the action of the input verb/gerund, including proper nouns or technical terms.",
+    "example": "asking -> forgiveness"
+  }
+}

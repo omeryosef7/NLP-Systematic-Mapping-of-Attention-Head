@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a mixed list of common English nouns and verbs, including articles and capitalized variations. The nouns often relate to abstract concepts, components, or entities, and the verbs are common actions.
+
+Analyzing the mappings reveals two dominant and highly consistent patterns:
+
+1.  **Semantic/Morphological Relatedness for Lexical Words (Dominant Pattern)**: For inputs that are common English nouns or verbs (excluding articles), the five output strings are consistently direct synonyms, morphological variants (different parts of speech, singular/plural), or very closely related concepts. This is the overwhelming and clear pattern.
+    *   **Self-reference**: The input word itself (or a slight casing/spacing variant) is almost always present in the output list (e.g., 'Character', 'Specifications', 'Percentage', 'Use', 'Components', 'Say', 'Create', 'Individuals', 'Wife', 'Objects', 'Provide', 'Usage').
+    *   **Morphological Variants**: Outputs frequently include different forms of the input word (e.g., 'Specifications' -> 'Requirements'; 'Individuals' -> 'Individual').
+    *   **Synonyms/Closely Related Concepts**: For example, 'Character' maps to 'Location, Appearance, Gender, Description'; 'Use' maps to 'Apply, Provide, Remove, Purchase'; 'Wife' maps to 'Daughter, Birthday, Friend, Marriage' (related life events/relationships); 'Objects' maps to 'Concepts, Elements'; 'Provide' maps to 'Apply, Send, Include'.
+
+2.  **Articles to Generic Words/Keywords (Clear Pattern)**: The articles 'The' and 'THE' map to lists of very common, often capitalized, words ('The' -> 'Another, There, Since, This'; 'THE' -> 'WORLD, GENERAL, POLIT, LEG'). This is a distinct behavior for function words.
+
+3.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'Use' vs 'Use', 'The' vs 'THE') show a clear consistency in their mapping behavior, even if the outputs are different (reflecting a different rule for capitalized articles).
+
+In essence, the function consistently categorizes inputs into lexical words and articles, applying highly specific and consistent rules for each category: semantic/morphological expansion for words, and a predefined set of generic/keyword mappings for articles.","The input strings are a mixed list of common English nouns and verbs, including articles and capitalized variations, with duplicates.","The function consistently maps common nouns and verbs to a list of five highly semantically or morphologically related terms, typically including the input itself, while articles are mapped to a distinct set of generic common words or capitalized keywords."

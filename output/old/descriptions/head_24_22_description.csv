@@ -1,0 +1,17 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of English words, all directly referring to or being pronouns for the female gender. This includes personal and reflexive pronouns ('she', 'her', 'herself'), common nouns ('woman', 'women', 'girl', 'heroine'), and an honorific ('Ms'), with variations in capitalization and leading spaces, and duplicates.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Exclusive Semantic Domain**: For every single input string, the five output strings are consistently and exclusively terms semantically related to the female gender. This is the dominant and overarching pattern.
+
+2.  **High Reuse of Output Vocabulary**: The function draws from a very limited pool of output tokens, primarily consisting of:
+    *   Common nouns: 'woman', 'women', 'actress', 'actresses'.
+    *   Proper female names: 'Jane', 'Marie', 'Empress', 'Diane', 'Maria'.
+    *   Pronouns/honorifics: 'herself', 'Ms'.
+
+3.  **Self-Reference and Direct Semantic Mapping**: Many output lists include the input word itself (or its morphological/casing variant) or direct synonyms (e.g., 'she' maps to 'woman, women'; 'Ms' maps to 'women, woman'; 'heroine' maps to 'actress, women'; 'girl' maps to 'herself, actresses, women').
+
+4.  **Duplication within Output Lists**: A recurring feature is the duplication of specific tokens within the five-string output list (e.g., 'Jane, Jane' appears frequently), which is a characteristic of this specific mapping function.
+
+5.  **Partial Case/Space Sensitivity**: While 'she' and 'She' (and their duplicates) map identically, indicating case-insensitivity for these pronouns, the slight differences in mappings for 'Women' (capitalized) vs. 'women' (lowercase) suggest some degree of input string sensitivity, even though the semantic output domain remains the same.","The input strings are a highly cohesive list of English words, all related to the female gender, including pronouns, nouns, and an honorific, with variations in casing and duplicates.","The function consistently maps each input word, which refers to the female gender, to a list of five other terms exclusively related to the female gender, drawing from a small, highly reused vocabulary of common nouns, proper names, and pronouns, often duplicating entries within the list."

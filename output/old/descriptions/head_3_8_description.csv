@@ -1,0 +1,11 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are predominantly common English nouns, all belonging to distinct semantic categories such as finance/currency (e.g., 'visa', 'bitcoin', 'cryptocurrency', 'lenders'), drugs/substances (e.g., 'Cannabis', 'marijuana'), and immigration (e.g., 'immigrants'). They appear in various morphological forms (singular/plural, different spellings) and casings.
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Self-Inclusion and Morphological/Case Variants:** The output list overwhelmingly includes the input string itself in various casings (lowercase, title case, uppercase) and its common morphological variations (e.g., singular/plural forms like 'visa' to 'visas', 'immigrant' to 'immigrants', 'bitcoin' to 'cryptocurrency').
+2.  **Strong Domain-Specific Semantic Association:** Beyond simple variations, the outputs consistently comprise other terms that are direct synonyms or closely associated members of the same lexical family or domain. For instance:
+    *   **Finance/Currency:** 'bitcoin', 'cryptocurrency' map to 'Wallet', 'ATM', 'debit'. 'lenders' map to 'debtor', 'creditors'. 'visa' maps to 'passport', 'deportation', 'Migration'.
+    *   **Drugs/Substances:** 'Cannabis', 'marijuana' map to 'Weed', 'narc' (narcotics/narcotics agent), 'meth', 'cannabinoid'.
+    *   **Immigration:** 'immigrants' map to 'immigration', 'Migration'.
+
+This pattern clearly indicates a function that retrieves a tightly-knit lexical and semantic 'cluster' for each input, encompassing its varied forms and closely associated terms within its defined domain.","The input strings are common English nouns, some appearing with varying capitalization or morphological forms, belonging to distinct semantic categories like finance, drugs, and immigration.",The function maps each input string to a list of five other strings that are either direct morphological or case variations of the input or highly specific and closely semantically associated terms from the same semantic domain as the input.

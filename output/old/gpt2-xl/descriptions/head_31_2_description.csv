@@ -1,0 +1,9 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively numbers, mostly two- or three-digit integers, with a few four-digit years (e.g., '1966', '1976', '2008'). Some numbers are duplicated with and without leading spaces.
+
+Analyzing the mappings reveals a primary pattern with some interesting exceptions:
+1.  **Numerical Proximity:** For most inputs, the outputs are other numbers that are numerically very close to the input, often sequential (e.g., '116' maps to '117', '118'; '218' maps to '219', '220'). This includes years mapping to adjacent years (e.g., '1976' maps to '1977', '1978', '1979').
+2.  **Specific Non-Numerical Associations:** For some inputs, especially numbers ending in '5' or '6' (e.g., '84', '145', '146', '475'), the outputs include common English words or general terms like 'Practice', 'System', 'Pattern', 'Collection', 'Package', 'BOX'. These terms do not appear to be semantically related to the numbers themselves in a general way, but might suggest categories, labels, or themes associated with those specific numbers in a particular dataset (e.g., 'Pattern 145'). There are also specific number fragments like '25' or '15' for numbers like '75' or '145', suggesting division or part extraction.
+3.  **Mix of Patterns:** Some inputs, like '145', exhibit both patterns, mapping to '15', 'fifteen' (numerical/fragment) AND 'Pattern', 'pattern' (non-numerical association).
+
+While numerical proximity is common, the presence of seemingly arbitrary English words for specific numbers prevents a solely numerical description.","The input strings are exclusively numbers, primarily two- or three-digit integers, and some four-digit years.","The function primarily maps numerical inputs to other numerically proximate values, but for certain numbers, it also maps to specific English words or general terms that may represent categories, labels, or fragments derived from the input number."

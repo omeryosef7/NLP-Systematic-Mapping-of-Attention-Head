@@ -1,0 +1,1498 @@
+{
+  "symbol_to_technical_fragments_or_unreadable": [
+    [
+      "!",
+      "���"
+    ],
+    [
+      "!",
+      "ChannelAvailability"
+    ],
+    [
+      "!",
+      "quickShipAvailable"
+    ],
+    [
+      "?",
+      "���"
+    ],
+    [
+      "?",
+      "dayName"
+    ],
+    [
+      "?",
+      "channelAvailability"
+    ],
+    [
+      ".",
+      "���"
+    ],
+    [
+      ".",
+      "quickShipAvailable"
+    ],
+    [
+      ".",
+      "dayName"
+    ],
+    [
+      ",",
+      "���"
+    ],
+    [
+      ",",
+      "channelAvailability"
+    ],
+    [
+      ",",
+      "dayName"
+    ],
+    [
+      ";",
+      "���"
+    ],
+    [
+      ";",
+      "quickShipAvailable"
+    ],
+    [
+      ";",
+      "dayName"
+    ],
+    [
+      ":",
+      "���"
+    ],
+    [
+      ":",
+      "channelAvailability"
+    ],
+    [
+      ":",
+      "quickShipAvailable"
+    ],
+    [
+      "'",
+      "���"
+    ],
+    [
+      "'",
+      "dayName"
+    ],
+    [
+      "'",
+      "ChannelAvailability"
+    ],
+    [
+      "\"",
+      "���"
+    ],
+    [
+      "\"",
+      "quickShipAvailable"
+    ],
+    [
+      "\"",
+      "dayName"
+    ],
+    [
+      "-",
+      "���"
+    ],
+    [
+      "-",
+      "dayName"
+    ],
+    [
+      "-",
+      "taboola"
+    ],
+    [
+      "--",
+      "���"
+    ],
+    [
+      "--",
+      "dayName"
+    ],
+    [
+      "--",
+      "quickShipAvailable"
+    ],
+    [
+      "—",
+      "���"
+    ],
+    [
+      "—",
+      "dayName"
+    ],
+    [
+      "—",
+      "channelAvailability"
+    ],
+    [
+      "=",
+      "���"
+    ],
+    [
+      "=",
+      "FontSize"
+    ],
+    [
+      "=",
+      "divides"
+    ],
+    [
+      "==",
+      "���"
+    ],
+    [
+      "==",
+      "FontSize"
+    ],
+    [
+      "==",
+      "borders"
+    ],
+    [
+      "=>",
+      "���"
+    ],
+    [
+      "=>",
+      "RB"
+    ],
+    [
+      "=>",
+      "='"
+    ],
+    [
+      "->",
+      "���"
+    ],
+    [
+      "->",
+      "dayName"
+    ],
+    [
+      "->",
+      "quickShipAvailable"
+    ],
+    [
+      "<",
+      "���"
+    ],
+    [
+      "<",
+      "dayName"
+    ],
+    [
+      "<",
+      "channelAvailability"
+    ],
+    [
+      ">",
+      "���"
+    ],
+    [
+      ">",
+      "quickShipAvailable"
+    ],
+    [
+      ">",
+      "dayName"
+    ],
+    [
+      "/",
+      "���"
+    ],
+    [
+      "/",
+      "dayName"
+    ],
+    [
+      "/",
+      "kefeller"
+    ],
+    [
+      "\\",
+      "���"
+    ],
+    [
+      "\\",
+      "dayName"
+    ],
+    [
+      "\\",
+      "quickShipAvailable"
+    ],
+    [
+      "|",
+      "���"
+    ],
+    [
+      "|",
+      "dayName"
+    ],
+    [
+      "|",
+      "channelAvailability"
+    ],
+    [
+      "~",
+      "���"
+    ],
+    [
+      "~",
+      "quickShipAvailable"
+    ],
+    [
+      "~",
+      "dayName"
+    ],
+    [
+      "#",
+      "���"
+    ],
+    [
+      "#",
+      "dayName"
+    ],
+    [
+      "#",
+      "channelAvailability"
+    ],
+    [
+      "$",
+      "���"
+    ],
+    [
+      "$",
+      "quickShipAvailable"
+    ],
+    [
+      "$",
+      "dayName"
+    ],
+    [
+      "%",
+      "���"
+    ],
+    [
+      "%",
+      "dayName"
+    ],
+    [
+      "%",
+      "channelAvailability"
+    ],
+    [
+      "^",
+      "���"
+    ],
+    [
+      "^",
+      "quickShipAvailable"
+    ],
+    [
+      "^",
+      "dayName"
+    ],
+    [
+      "&",
+      "���"
+    ],
+    [
+      "&",
+      "dayName"
+    ],
+    [
+      "&",
+      "channelAvailability"
+    ],
+    [
+      "(",
+      "���"
+    ],
+    [
+      "(",
+      "EStream"
+    ],
+    [
+      "(",
+      "srfAttach"
+    ],
+    [
+      ")",
+      "���"
+    ],
+    [
+      ")",
+      "dayName"
+    ],
+    [
+      ")",
+      "quickShipAvailable"
+    ],
+    [
+      "[]",
+      "���"
+    ],
+    [
+      "[]",
+      "dayName"
+    ],
+    [
+      "[]",
+      "channelAvailability"
+    ],
+    [
+      "{}",
+      "���"
+    ],
+    [
+      "{}",
+      "quickShipAvailable"
+    ],
+    [
+      "{}",
+      "dayName"
+    ],
+    [
+      "''",
+      "���"
+    ],
+    [
+      "''",
+      "dayName"
+    ],
+    [
+      "''",
+      "channelAvailability"
+    ],
+    [
+      "\"\"",
+      "���"
+    ],
+    [
+      "\"\"",
+      "quickShipAvailable"
+    ],
+    [
+      "\"\"",
+      "dayName"
+    ],
+    [
+      "...",
+      "���"
+    ],
+    [
+      "...",
+      "dayName"
+    ],
+    [
+      "...",
+      "channelAvailability"
+    ],
+    [
+      "___",
+      "���"
+    ],
+    [
+      "___",
+      "dayName"
+    ],
+    [
+      "___",
+      "quickShipAvailable"
+    ],
+    [
+      "***",
+      "���"
+    ],
+    [
+      "***",
+      "dayName"
+    ],
+    [
+      "***",
+      "channelAvailability"
+    ],
+    [
+      "+++",
+      "���"
+    ],
+    [
+      "+++",
+      "dayName"
+    ],
+    [
+      "+++",
+      "quickShipAvailable"
+    ],
+    [
+      "---",
+      "���"
+    ],
+    [
+      "---",
+      "dayName"
+    ],
+    [
+      "---",
+      "channelAvailability"
+    ],
+    [
+      "***",
+      " 裏覚醒"
+    ],
+    [
+      "*",
+      "Storage"
+    ],
+    [
+      "*",
+      "dayName"
+    ],
+    [
+      "/*",
+      "dayName"
+    ],
+    [
+      "/*",
+      "kefeller"
+    ],
+    [
+      "/*",
+      "���"
+    ],
+    [
+      "*/",
+      "dayName"
+    ],
+    [
+      "*/",
+      "kefeller"
+    ],
+    [
+      "*/",
+      "���"
+    ],
+    [
+      "'s",
+      "DonaldTrump"
+    ],
+    [
+      "'s",
+      "aukee"
+    ],
+    [
+      "'s",
+      "senal"
+    ],
+    [
+      "_ _",
+      "���"
+    ],
+    [
+      "_ _",
+      "dayName"
+    ],
+    [
+      "_ _",
+      "channelAvailability"
+    ],
+    [
+      "<>",
+      "���"
+    ],
+    [
+      "<>",
+      "dayName"
+    ],
+    [
+      "<>",
+      "quickShipAvailable"
+    ],
+    [
+      "()",
+      "���"
+    ],
+    [
+      "()",
+      "dayName"
+    ],
+    [
+      "()",
+      "channelAvailability"
+    ],
+    [
+      "!",
+      "ERROR_CODE_A"
+    ],
+    [
+      "?",
+      "NULL_VALUE_B"
+    ],
+    [
+      ".",
+      "FIELD_SEP_C"
+    ],
+    [
+      ",",
+      "LIST_SEP_D"
+    ],
+    [
+      ";",
+      "STATEMENT_END_E"
+    ],
+    [
+      ":",
+      "KEY_VALUE_SEP_F"
+    ],
+    [
+      "'",
+      "UNPARSED_STR_G"
+    ],
+    [
+      "\"",
+      "UNPARSED_STR_H"
+    ],
+    [
+      "-",
+      "TOKEN_JOIN_I"
+    ],
+    [
+      "--",
+      "LINE_BREAK_J"
+    ],
+    [
+      "—",
+      "EM_DASH_K"
+    ],
+    [
+      "=",
+      "ASSIGN_OP_L"
+    ],
+    [
+      "==",
+      "EQUAL_OP_M"
+    ],
+    [
+      "=>",
+      "LAMBDA_N"
+    ],
+    [
+      "->",
+      "ARROW_PTR_O"
+    ],
+    [
+      "<",
+      "LESS_THAN_P"
+    ],
+    [
+      ">",
+      "GREATER_THAN_Q"
+    ],
+    [
+      "/",
+      "PATH_SEP_R"
+    ],
+    [
+      "\\",
+      "ESCAPE_S"
+    ],
+    [
+      "|",
+      "PIPE_T"
+    ],
+    [
+      "~",
+      "TILDE_U"
+    ],
+    [
+      "#",
+      "HASH_V"
+    ],
+    [
+      "$",
+      "DOLLAR_W"
+    ],
+    [
+      "%",
+      "PERCENT_X"
+    ],
+    [
+      "^",
+      "CARET_Y"
+    ],
+    [
+      "&",
+      "AMP_Z"
+    ],
+    [
+      "(",
+      "OPEN_PAREN_AA"
+    ],
+    [
+      ")",
+      "CLOSE_PAREN_BB"
+    ],
+    [
+      "[",
+      "OPEN_BRACKET_CC"
+    ],
+    [
+      "]",
+      "CLOSE_BRACKET_DD"
+    ],
+    [
+      "{",
+      "OPEN_BRACE_EE"
+    ],
+    [
+      "}",
+      "CLOSE_BRACE_FF"
+    ],
+    [
+      "@",
+      "AT_SIGN_GG"
+    ],
+    [
+      "*",
+      "WILD_CARD_HH"
+    ],
+    [
+      "+",
+      "PLUS_II"
+    ],
+    [
+      "_ _",
+      "EMPTY_SPACE_JJ"
+    ],
+    [
+      "...",
+      "ELLIPSIS_KK"
+    ],
+    [
+      "— —",
+      "DOUBLE_EM_LL"
+    ],
+    [
+      "€",
+      "CURRENCY_EUR_MM"
+    ],
+    [
+      "£",
+      "CURRENCY_GBP_NN"
+    ],
+    [
+      "¥",
+      "CURRENCY_JPY_OO"
+    ],
+    [
+      "™",
+      "TRADEMARK_PP"
+    ],
+    [
+      "®",
+      "REGISTERED_QQ"
+    ],
+    [
+      "©",
+      "COPYRIGHT_RR"
+    ],
+    [
+      "÷",
+      "DIVIDE_SS"
+    ],
+    [
+      "×",
+      "MULTIPLY_TT"
+    ],
+    [
+      "√",
+      "SQRT_UU"
+    ],
+    [
+      "∑",
+      "SUMMATION_VV"
+    ],
+    [
+      "∞",
+      "INFINITY_WW"
+    ],
+    [
+      "≠",
+      "NOT_EQUAL_XX"
+    ],
+    [
+      "≈",
+      "APPROX_YY"
+    ],
+    [
+      "°",
+      "DEGREE_ZZ"
+    ],
+    [
+      "♪",
+      "MUSIC_NOTE_AAA"
+    ],
+    [
+      "★",
+      "STAR_BBB"
+    ],
+    [
+      "☺",
+      "SMILE_CCC"
+    ],
+    [
+      "☹",
+      "FROWN_DDD"
+    ],
+    [
+      "☀",
+      "SUN_EEE"
+    ],
+    [
+      "☁",
+      "CLOUD_FFF"
+    ],
+    [
+      "☂",
+      "UMBRELLA_GGG"
+    ],
+    [
+      "☃",
+      "SNOWMAN_HHH"
+    ],
+    [
+      "♻",
+      "RECYCLE_III"
+    ],
+    [
+      "⚠",
+      "WARNING_JJJ"
+    ],
+    [
+      "ℹ",
+      "INFO_KKK"
+    ],
+    [
+      "⛔",
+      "NO_ENTRY_LLL"
+    ],
+    [
+      "📞",
+      "PHONE_MMM"
+    ],
+    [
+      "✉",
+      "MAIL_NNN"
+    ],
+    [
+      "✏",
+      "PENCIL_OOO"
+    ],
+    [
+      "✂",
+      "SCISSORS_PPP"
+    ],
+    [
+      "✔",
+      "CHECKMARK_QQQ"
+    ],
+    [
+      "✖",
+      "CROSS_RRR"
+    ],
+    [
+      "⬆",
+      "UP_ARROW_SSS"
+    ],
+    [
+      "⬇",
+      "DOWN_ARROW_TTT"
+    ],
+    [
+      "⬅",
+      "LEFT_ARROW_UUU"
+    ],
+    [
+      "➡",
+      "RIGHT_ARROW_VVV"
+    ],
+    [
+      "⚡",
+      "HIGH_VOLTAGE_WWW"
+    ],
+    [
+      "💡",
+      "LIGHT_BULB_XXX"
+    ],
+    [
+      "💻",
+      "LAPTOP_YYY"
+    ],
+    [
+      "📱",
+      "MOBILE_PHONE_ZZZ"
+    ]
+  ],
+  "symbol_to_thematic_concept": [
+    [
+      "_ (fire)",
+      "flames"
+    ],
+    [
+      "_ (wood)",
+      "kindling"
+    ],
+    [
+      "_ (cooking)",
+      "embers"
+    ],
+    [
+      "_ (destruction)",
+      "blaze"
+    ],
+    [
+      "_ (power)",
+      "inferno"
+    ],
+    [
+      "_ (passion)",
+      "ardor"
+    ],
+    [
+      "_ (heat)",
+      "incandescence"
+    ],
+    [
+      "_ (light)",
+      "glow"
+    ],
+    [
+      "_ (energy)",
+      "combustion"
+    ],
+    [
+      "_ (warmth)",
+      "warmth"
+    ],
+    [
+      "_ (danger)",
+      "conflagration"
+    ],
+    [
+      "_ (element)",
+      "pyre"
+    ],
+    [
+      "_ (mythology)",
+      "phoenix"
+    ],
+    [
+      "_ (ritual)",
+      "incense"
+    ],
+    [
+      "_ (camp)",
+      "bonfire"
+    ],
+    [
+      "_ (volcano)",
+      "lava"
+    ],
+    [
+      "_ (match)",
+      "spark"
+    ],
+    [
+      "_ (explosion)",
+      "detonation"
+    ],
+    [
+      "_ (dragon)",
+      "breath"
+    ],
+    [
+      "_ (sun)",
+      "solar_flare"
+    ],
+    [
+      "_ (star)",
+      "supernova"
+    ],
+    [
+      "_ (kitchen)",
+      "oven"
+    ],
+    [
+      "_ (forge)",
+      "furnace"
+    ],
+    [
+      "_ (industry)",
+      "smelter"
+    ],
+    [
+      "_ (alchemy)",
+      "transmutation"
+    ],
+    [
+      "_ (symbolism)",
+      "purification"
+    ],
+    [
+      "_ (spirit)",
+      "zeal"
+    ],
+    [
+      "_ (emotion)",
+      "passion"
+    ],
+    [
+      "_ (control)",
+      "containment"
+    ],
+    [
+      "_ (wildfire)",
+      "bushfire"
+    ],
+    [
+      "_ (arson)",
+      "incendiary"
+    ],
+    [
+      "_ (magic)",
+      "fireball"
+    ],
+    [
+      "_ (destruction)",
+      "ashes"
+    ],
+    [
+      "_ (rebirth)",
+      "renewal"
+    ],
+    [
+      "_ (cleansing)",
+      "immolation"
+    ],
+    [
+      "_ (punishment)",
+      "hellfire"
+    ],
+    [
+      "_ (guardian)",
+      "salamander"
+    ],
+    [
+      "_ (beacon)",
+      "signal_flare"
+    ],
+    [
+      "_ (hearth)",
+      "embers"
+    ],
+    [
+      "_ (weapon)",
+      "flamethrower"
+    ],
+    [
+      "_ (light_source)",
+      "torch"
+    ],
+    [
+      "_ (burning_effigy)",
+      "pyre"
+    ],
+    [
+      "_ (volcanic_ash)",
+      "cinder"
+    ],
+    [
+      "_ (campfire_spark)",
+      "ember"
+    ],
+    [
+      "_ (solar_radiation)",
+      "radiant_heat"
+    ],
+    [
+      "_ (nuclear_reaction)",
+      "fission"
+    ],
+    [
+      "_ (chemical_reaction)",
+      "exothermic"
+    ],
+    [
+      "_ (electrical_arc)",
+      "spark"
+    ],
+    [
+      "_ (friction_heat)",
+      "ignition"
+    ],
+    [
+      "_ (spiritual_fire)",
+      "ardor"
+    ],
+    [
+      "_ (emotional_intensity)",
+      "fervor"
+    ],
+    [
+      "_ (creative_spark)",
+      "inspiration"
+    ],
+    [
+      "_ (destructive_force)",
+      "devastation"
+    ],
+    [
+      "_ (controlled_burn)",
+      "prescribed_fire"
+    ],
+    [
+      "_ (wildland_fire)",
+      "forest_fire"
+    ],
+    [
+      "_ (urban_fire)",
+      "building_fire"
+    ],
+    [
+      "_ (backfire)",
+      "countermeasure"
+    ],
+    [
+      "_ (firebreak)",
+      "containment"
+    ],
+    [
+      "_ (firefighter_gear)",
+      "bunker_gear"
+    ],
+    [
+      "_ (fire_truck)",
+      "engine"
+    ],
+    [
+      "_ (fire_hose)",
+      "water_jet"
+    ],
+    [
+      "_ (fire_extinguisher)",
+      "suppressant"
+    ],
+    [
+      "_ (smoke_detector)",
+      "alarm"
+    ],
+    [
+      "_ (fire_alarm)",
+      "warning"
+    ],
+    [
+      "_ (fire_drill)",
+      "evacuation"
+    ],
+    [
+      "_ (fire_escape)",
+      "exit_route"
+    ],
+    [
+      "_ (fire_hazard)",
+      "risk"
+    ],
+    [
+      "_ (fire_safety)",
+      "prevention"
+    ],
+    [
+      "_ (fire_code)",
+      "regulation"
+    ],
+    [
+      "_ (fire_insurance)",
+      "coverage"
+    ],
+    [
+      "_ (fire_damage)",
+      "loss"
+    ],
+    [
+      "_ (fire_investigation)",
+      "arson"
+    ],
+    [
+      "_ (fire_origin)",
+      "source"
+    ],
+    [
+      "_ (fire_spread)",
+      "propagation"
+    ],
+    [
+      "_ (fire_behavior)",
+      "dynamics"
+    ],
+    [
+      "_ (fire_science)",
+      "combustion_research"
+    ],
+    [
+      "_ (fire_ecology)",
+      "forest_renewal"
+    ],
+    [
+      "_ (fire_management)",
+      "suppression"
+    ],
+    [
+      "_ (fire_season)",
+      "dry_period"
+    ],
+    [
+      "_ (fire_ban)",
+      "restriction"
+    ],
+    [
+      "_ (fire_brigade)",
+      "department"
+    ],
+    [
+      "_ (fire_station)",
+      "hall"
+    ],
+    [
+      "_ (fire_hydrant)",
+      "water_source"
+    ],
+    [
+      "_ (fire_retardant)",
+      "chemical_agent"
+    ],
+    [
+      "_ (fire_blanket)",
+      "smothering"
+    ],
+    [
+      "_ (fire_door)",
+      "barrier"
+    ],
+    [
+      "_ (fire_wall)",
+      "compartment"
+    ],
+    [
+      "_ (fire_resistant)",
+      "non-flammable"
+    ],
+    [
+      "_ (fire_proof)",
+      "incombustible"
+    ],
+    [
+      "_ (fire_test)",
+      "rating"
+    ],
+    [
+      "_ (fire_control)",
+      "mitigation"
+    ],
+    [
+      "_ (fire_suppression)",
+      "extinguishment"
+    ],
+    [
+      "_ (fire_detection)",
+      "sensor"
+    ],
+    [
+      "_ (fire_prevention)",
+      "education"
+    ],
+    [
+      "_ (fire_drill)",
+      "practice"
+    ],
+    [
+      "_ (fire_evacuation)",
+      "escape"
+    ],
+    [
+      "_ (fire_exit)",
+      "emergency_door"
+    ],
+    [
+      "_ (fire_sprinkler)",
+      "automatic_system"
+    ],
+    [
+      "_ (fire_pump)",
+      "pressure_boost"
+    ],
+    [
+      "_ (fire_boat)",
+      "marine_response"
+    ],
+    [
+      "_ (fire_helicopter)",
+      "aerial_attack"
+    ],
+    [
+      "_ (fire_plane)",
+      "air_tanker"
+    ],
+    [
+      "_ (fire_line)",
+      "containment_line"
+    ],
+    [
+      "_ (fire_crew)",
+      "hotshots"
+    ],
+    [
+      "_ (fire_break)",
+      "fuel_gap"
+    ],
+    [
+      "_ (fire_road)",
+      "access_route"
+    ],
+    [
+      "_ (fire_tower)",
+      "observation_post"
+    ],
+    [
+      "_ (fire_lookout)",
+      "watchtower"
+    ],
+    [
+      "_ (fire_spotter)",
+      "observer"
+    ],
+    [
+      "_ (fire_weather)",
+      "conditions"
+    ],
+    [
+      "_ (fire_danger_rating)",
+      "index"
+    ],
+    [
+      "_ (fire_map)",
+      "hotspot_area"
+    ],
+    [
+      "_ (fire_zone)",
+      "designated_area"
+    ],
+    [
+      "_ (fire_region)",
+      "district"
+    ],
+    [
+      "_ (fire_agency)",
+      "service"
+    ],
+    [
+      "_ (fire_department)",
+      "brigade"
+    ],
+    [
+      "_ (fire_service)",
+      "rescue"
+    ],
+    [
+      "_ (fire_marshall)",
+      "investigator"
+    ],
+    [
+      "_ (fire_chief)",
+      "commander"
+    ],
+    [
+      "_ (firefighter_helmet)",
+      "protection"
+    ],
+    [
+      "_ (firefighter_axe)",
+      "forcible_entry"
+    ],
+    [
+      "_ (firefighter_hose)",
+      "water_delivery"
+    ],
+    [
+      "_ (firefighter_ladder)",
+      "access_tool"
+    ],
+    [
+      "_ (firefighter_mask)",
+      "breathing_apparatus"
+    ],
+    [
+      "_ (firefighter_suit)",
+      "protective_clothing"
+    ],
+    [
+      "_ (firefighter_boot)",
+      "footwear"
+    ],
+    [
+      "_ (firefighter_glove)",
+      "hand_protection"
+    ],
+    [
+      "_ (firefighter_training)",
+      "drills"
+    ],
+    [
+      "_ (firefighter_skills)",
+      "expertise"
+    ],
+    [
+      "_ (firefighter_bravery)",
+      "courage"
+    ],
+    [
+      "_ (firefighter_dedication)",
+      "commitment"
+    ],
+    [
+      "_ (firefighter_hero)",
+      "savior"
+    ],
+    [
+      "_ (firefighter_veteran)",
+      "experienced"
+    ],
+    [
+      "_ (firefighter_rookie)",
+      "newcomer"
+    ],
+    [
+      "_ (firefighter_station)",
+      "base"
+    ],
+    [
+      "_ (firefighter_community)",
+      "support"
+    ],
+    [
+      "_ (firefighter_honor)",
+      "respect"
+    ],
+    [
+      "_ (firefighter_memorial)",
+      "tribute"
+    ],
+    [
+      "_ (firefighter_history)",
+      "legacy"
+    ],
+    [
+      "_ (firefighter_tradition)",
+      "custom"
+    ],
+    [
+      "_ (firefighter_equipment)",
+      "apparatus"
+    ],
+    [
+      "_ (firefighter_vehicle)",
+      "truck"
+    ],
+    [
+      "_ (firefighter_tool)",
+      "device"
+    ],
+    [
+      "_ (firefighter_technique)",
+      "method"
+    ],
+    [
+      "_ (firefighter_strategy)",
+      "plan"
+    ],
+    [
+      "_ (firefighter_mission)",
+      "goal"
+    ],
+    [
+      "_ (firefighter_objective)",
+      "aim"
+    ],
+    [
+      "_ (firefighter_challenge)",
+      "difficulty"
+    ],
+    [
+      "_ (firefighter_success)",
+      "achievement"
+    ],
+    [
+      "_ (firefighter_failure)",
+      "setback"
+    ],
+    [
+      "_ (firefighter_injury)",
+      "wound"
+    ],
+    [
+      "_ (firefighter_death)",
+      "fatality"
+    ],
+    [
+      "_ (firefighter_recovery)",
+      "rehabilitation"
+    ],
+    [
+      "_ (firefighter_fundraiser)",
+      "charity"
+    ],
+    [
+      "_ (firefighter_parade)",
+      "celebration"
+    ],
+    [
+      "_ (firefighter_badge)",
+      "emblem"
+    ],
+    [
+      "_ (firefighter_patch)",
+      "insignia"
+    ],
+    [
+      "_ (firefighter_logo)",
+      "symbol"
+    ],
+    [
+      "_ (firefighter_motto)",
+      "slogan"
+    ],
+    [
+      "_ (firefighter_pledge)",
+      "oath"
+    ],
+    [
+      "_ (firefighter_code)",
+      "ethics"
+    ],
+    [
+      "_ (firefighter_values)",
+      "principles"
+    ],
+    [
+      "_ (firefighter_spirit)",
+      "resolve"
+    ]
+  ]
+}

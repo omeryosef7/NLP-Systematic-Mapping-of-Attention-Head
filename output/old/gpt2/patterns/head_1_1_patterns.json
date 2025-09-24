@@ -1,0 +1,14 @@
+{
+  "functional_word_to_associated_concept_or_term": {
+    "Reasoning": "This mapping consistently takes common English functional words (articles, prepositions, conjunctions, pronouns, and the possessive marker) as input. The outputs are a diverse set of semantically associated abstract nouns, conceptual entities, specific actions or conditions, word fragments, or technical terms. The core is the non-lexical, grammatical role of the input word and its mapping to related, often abstract, concepts or specific system-defined terms.",
+    "Input strings": "These inputs are common English functional words, including articles, prepositions, conjunctions, pronouns, and the possessive marker.",
+    "Observed pattern": "The outputs are a mixed set of abstract nouns, conceptual entities, specific actions or conditions, word fragments, or technical terms that are semantically associated with the general context in which the functional word might appear.",
+    "example": "of -> magnitude"
+  },
+  "punctuation_to_symbolic_or_heterogeneous_mapping": {
+    "Reasoning": "This mapping consistently takes non-alphanumeric punctuation marks as input. The outputs are either other punctuation marks and symbols, or a heterogeneous collection of word fragments, technical terms, and foreign words, indicating an arbitrary or very specific system-level mapping for these non-standard tokens.",
+    "Input strings": "These inputs are non-alphanumeric punctuation marks.",
+    "Observed pattern": "The outputs are either other punctuation symbols, or a varied mix of distinct word fragments, technical terms, and foreign language words.",
+    "example": "\" -> \")"
+  }
+}

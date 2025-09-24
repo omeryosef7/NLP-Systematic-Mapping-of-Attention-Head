@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of proper nouns: US states ('Georgia'), major US cities ('Atlanta', 'Jacksonville', 'Austin', 'Charleston'), common US first/last names ('Jackson', 'Christy', 'Karen', 'Chad', 'Harold'), and US sports teams ('Jaguars', 'Braves', 'Falcons'). There are numerous instances of capitalization variations and duplicates.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Geographic/Name/Team to Related Entities (Dominant Pattern)**: For every single input string, the five output strings are consistently direct variants, abbreviations, or closely associated entities (cities, states, names, team names) within the same geographic, personal, or team context. This is the overwhelming and clear pattern.
+    *   **Self-reference/Variants**: The input name/term itself (or a slight casing/spacing variant, or abbreviation) is almost always present in the output list (e.g., 'Georgia', 'Jackson', 'Jaguars', 'Atlanta', 'Braves', 'Christy', 'Austin', 'Karen', 'Chad', 'Christ', 'Falcons', 'Charleston', 'Harold').
+    *   **State/City/Team Associations**: 'Georgia' maps to 'Atlanta'; 'Atlanta' maps to 'Georgia'; 'Jaguars' maps to 'Jacksonville, Jackson'; 'Falcons' maps to 'Georgia, Atlanta'. This demonstrates a coherent knowledge of US geography and sports affiliations.
+    *   **Name Variations/Related Names**: 'Jackson' maps to 'Jacksonville, JACK, jack'; 'Christy' maps to 'Christ, Christie'; 'Karen' maps to 'Karin, Krist, Kirk'; 'Chad' maps to 'Ch, Brad, Chatt'; 'Harold' maps to 'Norman, Irving'.
+
+2.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'Georgia' vs 'Georgia', 'Jackson' vs 'Jackson', 'Christy' vs 'Christ') map to highly consistent or identical sets of outputs. This strongly indicates a normalization or consistent lookup based on the lemma or root form of the proper noun, largely ignoring casing and exact instance nuances.
+
+3.  **Limited Fragmentation**: The outputs are almost exclusively full, recognizable names, abbreviations, or common variations, with very few arbitrary fragments.
+
+In essence, the function consistently acts as a knowledge base, providing highly relevant and contextually appropriate associated proper nouns for geographic locations, personal names, and sports teams within the US context.","The input strings are a highly cohesive list of proper nouns, including US states, major US cities, common US first/last names, and US sports teams, with numerous variations in capitalization and duplicates.","The function consistently maps each input (a US proper noun - geographic location, person's name, or sports team) to a list of five other direct variants, abbreviations, or closely associated proper nouns (e.g., related cities, states, or names) within the same US context."

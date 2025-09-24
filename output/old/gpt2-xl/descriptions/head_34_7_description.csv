@@ -1,0 +1,12 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are predominantly common English words related to biology, genetics, and molecular science (e.g., 'genome', 'genetic', 'mutant', 'encoding', 'atoms', 'DNA', 'mutation', 'encode', 'psych'). There's also one database management system ('MySQL'). Many inputs appear in different casings or morphological forms.
+
+Upon examining the mappings, a very strong and consistent pattern emerges across all inputs:
+1.  **Self-Inclusion and Morphological/Case Variants:** The output list almost always includes the input string itself in various casings (lowercase, title case, uppercase) and its common morphological variations (e.g., singular/plural forms like 'genome' to 'genomes', verb forms like 'encode' to 'encoding', 'encoded'). This is the dominant feature.
+2.  **Strong Domain-Specific Semantic Association:** Beyond simple variations, the outputs consistently comprise other terms that are highly and directly related to the input's specific scientific or technical domain:
+    *   **Genetics:** 'genome', 'genetic', 'genomic', 'mutation', 'mutant', 'DNA', 'encode' all map to various forms of 'genetic', 'genome', 'genes', 'DNA', 'mutated', 'Mut', 'Enc' (for encode/encoded/encoding).
+    *   **Physics/Chemistry:** 'atoms' maps to 'atom', 'atomic', 'Quantum'.
+    *   **Databases:** 'MySQL' maps to 'sql', 'database'.
+    *   **Psychology:** 'psych' maps to 'Psych', 'Psycho'.
+
+This pattern indicates a function that retrieves a highly specific lexical and semantic 'cluster' for each input, encompassing its varied forms and closely associated terms within its defined scientific or technical domain.","The input strings are common English words related to biology, genetics, molecular science, and psychology, along with one database management system, often appearing in different casings or morphological forms.",The function maps each input string to a list of five other strings that are either direct morphological or case variations of the input or highly specific and closely semantically associated terms from the same scientific or technical domain.

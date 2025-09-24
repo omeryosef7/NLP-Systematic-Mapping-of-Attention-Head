@@ -1,0 +1,14 @@
+{
+  "symbol_to_technical_fragments_or_unreadable": {
+    "Reasoning": "Many punctuation marks and special symbols, which typically lack intrinsic semantic meaning, consistently map to a mix of Unicode replacement characters, short or truncated word fragments, and specific technical or e-commerce terms. This suggests a pattern of handling non-lexical inputs by associating them with internal system tags, possibly corrupted data, or specific functional identifiers.",
+    "Input strings": "Various punctuation marks and composite symbols.",
+    "Observed pattern": "Outputs predominantly include Unicode replacement characters, arbitrary word fragments, and specialized technical or e-commerce tags.",
+    "example": "( -> ���"
+  },
+  "symbol_to_thematic_concept": {
+    "Reasoning": "A specific symbolic input, the underscore, maps coherently to a set of outputs that are all semantically related to the concept of 'fire' or 'combustion'. This indicates a deliberate, thematic association for this particular symbol, distinct from general data fragmentation or technical tags.",
+    "Input strings": "A single underscore symbol.",
+    "Observed pattern": "Outputs are words directly associated with the concept of fire, heat, or burning.",
+    "example": "_ -> fires"
+  }
+}

@@ -1,0 +1,90 @@
+Dataset Pattern Analysis Summary: Matrix B Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 3
+- Cross-cluster source tokens: 614
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 0 (23 heads):
+  Heads: layer_0_head_1, layer_0_head_2, layer_24_head_2, layer_24_head_4, layer_8_head_5, layer_1_head_4, layer_25_head_7, layer_10_head_1, layer_2_head_3, layer_2_head_5, layer_11_head_3, layer_19_head_4, layer_11_head_4, layer_4_head_5, layer_12_head_6, layer_5_head_4, layer_21_head_7, layer_6_head_0, layer_14_head_5, layer_6_head_6, layer_23_head_1, layer_7_head_4, layer_15_head_6
+  Total source tokens: 4149
+  Common sources: 200
+  Common pairs: 200
+  Top common sources: [('AppCompat', 5), ('yntaxException', 5), ('aceptas', 5), ('␣', 4), ('NamedQuery', 4)]
+  Top common pairs: [('*/->␣', 3), ('paysages->␣', 3), ('"],->␣', 2)]
+
+Cluster 1 (4 heads):
+  Heads: layer_24_head_0, layer_13_head_5, layer_7_head_5, layer_19_head_5
+  Total source tokens: 452
+  Common sources: 185
+  Common pairs: 188
+  Top common sources: [('initialise', 4), ('și', 4), ('coloured', 3), ('defence', 4), ('organisations', 4)]
+  Top common pairs: [('Colour->theater', 4), ('tyres->theater', 4), ('recognisable->theater', 4)]
+
+Cluster 2 (3 heads):
+  Heads: layer_24_head_0, layer_20_head_4, layer_19_head_5
+  Total source tokens: 425
+  Common sources: 159
+  Common pairs: 191
+  Top common sources: [('initialise', 2), ('și', 2), ('jewellery', 2), ('‘', 2), ('colours', 2)]
+  Top common pairs: [('."->“', 3), (',’->"', 3), ('’’->"', 3)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  '<2mass>' appears in clusters: [0]
+  '收納' appears in clusters: [0]
+  '[@BOS@]' appears in clusters: [0]
+  '<unused2>' appears in clusters: [0]
+  'tartalo' appears in clusters: [0]
+  '<unused6>' appears in clusters: [0]
+  '<unused7>' appears in clusters: [0]
+  '<unused13>' appears in clusters: [0]
+  '<unused14>' appears in clusters: [0]
+  '<unused15>' appears in clusters: [0]
+  '<unused18>' appears in clusters: [0]
+  '<unused16>' appears in clusters: [0]
+  '𑄝' appears in clusters: [0]
+  '<unused24>' appears in clusters: [0]
+  '<unused17>' appears in clusters: [0]
+  '<unused19>' appears in clusters: [0]
+  '<unused20>' appears in clusters: [0]
+  '<unused22>' appears in clusters: [0]
+  '<unused26>' appears in clusters: [0]
+  '<unused28>' appears in clusters: [0]
+  '<unused29>' appears in clusters: [0]
+  '<unused34>' appears in clusters: [0]
+  '<unused36>' appears in clusters: [0]
+  '短发' appears in clusters: [0]
+  '<unused38>' appears in clusters: [0]
+  '<unused31>' appears in clusters: [0]
+  '<unused32>' appears in clusters: [0]
+  '<unused33>' appears in clusters: [0]
+  '<unused35>' appears in clusters: [0]
+  '<unused37>' appears in clusters: [0]
+  '<unused46>' appears in clusters: [0]
+  '<unused50>' appears in clusters: [0]
+  '<unused56>' appears in clusters: [0]
+  'of' appears in clusters: [0]
+  '<unused57>' appears in clusters: [0]
+  'and' appears in clusters: [0]
+  '<unused59>' appears in clusters: [0]
+  '<unused64>' appears in clusters: [0]
+  '⩕' appears in clusters: [0]
+  '<unused65>' appears in clusters: [0]
+  '<unused67>' appears in clusters: [0]
+  '<unused69>' appears in clusters: [0]
+  '<unused75>' appears in clusters: [0]
+  '<unused77>' appears in clusters: [0]
+  '<unused78>' appears in clusters: [0]
+  '<unused79>' appears in clusters: [0]
+  '<unused83>' appears in clusters: [0]
+  '<unused84>' appears in clusters: [0]
+  '<unused85>' appears in clusters: [0]
+  '<unused86>' appears in clusters: [0]

@@ -1,0 +1,15 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are a highly cohesive list of proper nouns and adjectives, overwhelmingly related to **countries, nationalities, major cities, and prominent political figures**, particularly from Eastern Europe (Ukraine, Russia), South America (Brazil), Scandinavia (Sweden), and parts of Asia (Malaysia, Turkey). There are numerous instances of capitalization variations and morphological variants.
+
+Analyzing the mappings reveals a very strong and consistent pattern:
+
+1.  **Country/Nationality/City/Leader to Related Forms (Dominant Pattern)**: For every single input string, the five output strings are consistently direct morphological variants (e.g., country to nationality, singular to plural), casing variants, or closely associated cities/leaders/concepts within the same geopolitical entity. This is the overwhelming and clear pattern.
+    *   **Self-reference/Variants**: The input word itself (or a slight casing/spacing variant) is almost always present in the output list (e.g., 'Ukraine', 'Brazilian', 'Ukrainians', 'Ukrainian', 'Putin', 'Swedish', 'Russian', 'Moscow', 'Brazil', 'Russians', 'Malaysia', 'Turkish', 'Sultan').
+    *   **Country-Nationality-City Trios**: 'Ukraine' maps to 'Ukrainian, Ukrainians, Kiev'; 'Brazil' maps to 'Brazilian, Rio, Sao'; 'Malaysia' maps to 'Malaysian, Malays, Kuala, Indonesian'; 'Turkey' maps to 'Turkish, Turks, Istanbul, Erdogan'.
+    *   **Leaders**: 'Putin' maps to 'Russian, Vladimir, Russians'; 'Sultan' maps to 'Turkish, Istanbul, Erdogan'.
+
+2.  **Consistency Across Duplicates/Case Variants**: Inputs that are identical or differ only by capitalization (e.g., 'Ukraine' vs 'Ukraine', 'Putin' vs 'Putin', 'Russian' vs 'Russian') map to highly consistent or identical sets of outputs. This strongly indicates a normalization or consistent lookup based on the lemma or root form of the word, largely ignoring casing and exact instance nuances.
+
+3.  **Limited Fragmentation**: The outputs are almost exclusively full, recognizable words or common morphological variations, with very few fragments.
+
+In essence, the function consistently acts as a comprehensive knowledge base or an associator for terms within specific geopolitical domains, providing highly relevant related entities and concepts.","The input strings are a highly cohesive list of proper nouns and adjectives related to countries, nationalities, major cities, and prominent political figures, with numerous variations in capitalization and morphology.","The function consistently maps each input word, which refers to a country, nationality, major city, or prominent political figure, to a list of five other direct morphological variants, casing variants, or closely associated cities/leaders/concepts within the same geopolitical entity."

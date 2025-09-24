@@ -1,0 +1,14 @@
+{
+  "subword_completion": {
+    "Reasoning": "Several input strings are clearly fragments of common English words (prefixes, suffixes, or internal parts). The corresponding outputs frequently contain the full word or other related common fragments, indicating a consistent pattern of word completion or close lexical association.",
+    "Input strings": "Short strings that are partial words, prefixes, or suffixes.",
+    "Observed pattern": "The associated output lists include complete words, common word endings, or other related word fragments.",
+    "example": "abol -> ablishment"
+  },
+  "common_word_to_system_term": {
+    "Reasoning": "Common English words, primarily verbs and descriptive terms, are mapped to highly specific, often camel-cased or domain-specific technical terms, system identifiers, or symbolic placeholders. This suggests an association of general language with predefined system components, data fields, or representations of encoding issues.",
+    "Input strings": "Common English verbs (auxiliary, action), gerunds, or descriptive adjectives.",
+    "Observed pattern": "The associated output lists frequently contain technical terms, system identifiers, specific data field names, or abstract Unicode replacement characters.",
+    "example": "Had -> PsyNetMessage"
+  }
+}

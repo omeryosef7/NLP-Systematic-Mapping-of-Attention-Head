@@ -1,0 +1,13 @@
+Reasoning,Input strings,Observed pattern
+"The input strings are exclusively common English auxiliary verbs (various forms: present, past, participles, base form), along with a few adverbs ('still', 'also', 'already') and a main verb ('gets', 'started'). There are no casing variations in the inputs (e.g., 'has' vs 'Has'), but the morphological variations are clear.
+
+Analyzing the mappings reveals a consistent pattern of **mapping inputs (especially verbs) to a limited and recurring set of very short, often fragmented, or somewhat abstract terms**.
+
+1.  **Dominant Recurrence of Obscure Terms:** The outputs are heavily populated by a small set of terms: `cho`, `recall`, `has`, `ops`, `grade`, `chen`, `hang`, `ahu`, `lie`. These terms appear repeatedly across many different inputs.
+    *   `has`, `is`, `was`, `had`, `have`, `are`, `still`, `be`, `were`, `gets`, `started`, `also`, `already`, `'ve'` all contain multiple instances of `cho`, `recall`, `has`, `ops`, `grade`, `chen`, `hang`, `ahu`, `lie`.
+
+2.  **Lack of Clear Semantic/Grammatical Link:** While the inputs are all very common English words, the outputs generally do not form intuitive semantic or grammatical relationships with them (e.g., 'is' mapping to 'has', 'recall', 'jit', 'cho', 'share'; 'have' mapping to 'ahu', 'yang', 'grade', 'gang', 'recall'). There's no clear pattern of synonyms, antonyms, or common grammatical completions.
+
+3.  **Consistency in Output Pool:** Despite the lack of clear semantic links, the *consistency* of drawing from this small, obscure pool of terms across diverse inputs is notable. The function acts as a lookup table that maps these common function words to a specific, predefined, and non-intuitive lexicon.
+
+In conclusion, while the function is deterministic and consistently uses a specific set of outputs for common English function words, the underlying *reason* or *semantic pattern* for these choices is not clear. The outputs appear to be largely arbitrary or derived from a highly specialized, unintuitive, or corrupted dataset.","The input strings are short, comprising common English auxiliary verbs (various forms), main verbs, and adverbs.",Unclear

@@ -1,0 +1,138 @@
+Dataset Pattern Analysis Summary: Matrix B Clusters
+============================================================
+
+Overall Statistics:
+- Clusters with patterns: 9
+- Cross-cluster source tokens: 18055
+- Cross-cluster target tokens: 0
+
+Cluster Details:
+----------------------------------------
+
+Cluster 7 (556 heads):
+  Heads: layer_0_head_7, layer_1_head_2, layer_1_head_7, layer_1_head_11, layer_1_head_17, layer_1_head_22, layer_1_head_24, layer_2_head_2, layer_2_head_8, layer_2_head_11, layer_2_head_12, layer_2_head_13, layer_2_head_14, layer_2_head_17, layer_2_head_19, layer_2_head_20, layer_2_head_22, layer_2_head_23, layer_3_head_0, layer_3_head_2, layer_3_head_3, layer_3_head_5, layer_3_head_6, layer_3_head_8, layer_3_head_10, layer_3_head_12, layer_3_head_13, layer_3_head_15, layer_3_head_16, layer_3_head_18, layer_3_head_23, layer_4_head_4, layer_4_head_5, layer_4_head_6, layer_4_head_7, layer_4_head_10, layer_4_head_14, layer_4_head_15, layer_4_head_16, layer_4_head_19, layer_4_head_20, layer_4_head_21, layer_4_head_23, layer_5_head_1, layer_5_head_2, layer_5_head_4, layer_5_head_8, layer_5_head_12, layer_5_head_14, layer_5_head_15, layer_5_head_19, layer_5_head_20, layer_5_head_23, layer_6_head_1, layer_6_head_4, layer_6_head_6, layer_6_head_7, layer_6_head_13, layer_6_head_16, layer_6_head_19, layer_6_head_20, layer_6_head_21, layer_7_head_5, layer_7_head_6, layer_7_head_8, layer_7_head_12, layer_7_head_15, layer_7_head_20, layer_7_head_21, layer_7_head_23, layer_8_head_2, layer_8_head_4, layer_8_head_8, layer_8_head_14, layer_8_head_15, layer_8_head_16, layer_8_head_17, layer_8_head_22, layer_9_head_1, layer_9_head_2, layer_9_head_5, layer_9_head_8, layer_9_head_11, layer_9_head_13, layer_9_head_24, layer_10_head_0, layer_10_head_1, layer_10_head_15, layer_10_head_17, layer_10_head_24, layer_11_head_1, layer_11_head_6, layer_11_head_13, layer_11_head_14, layer_11_head_17, layer_12_head_3, layer_12_head_5, layer_12_head_18, layer_12_head_23, layer_13_head_0, layer_13_head_5, layer_13_head_7, layer_13_head_12, layer_13_head_14, layer_13_head_17, layer_13_head_22, layer_14_head_2, layer_14_head_5, layer_14_head_11, layer_14_head_15, layer_14_head_17, layer_14_head_23, layer_15_head_3, layer_15_head_4, layer_15_head_8, layer_15_head_11, layer_15_head_21, layer_16_head_0, layer_16_head_4, layer_16_head_12, layer_16_head_14, layer_16_head_18, layer_16_head_21, layer_16_head_22, layer_17_head_0, layer_17_head_1, layer_17_head_6, layer_17_head_11, layer_17_head_17, layer_17_head_20, layer_17_head_22, layer_18_head_0, layer_18_head_2, layer_18_head_3, layer_18_head_6, layer_18_head_14, layer_18_head_19, layer_18_head_20, layer_19_head_4, layer_19_head_5, layer_19_head_9, layer_19_head_11, layer_19_head_15, layer_19_head_16, layer_19_head_18, layer_19_head_20, layer_20_head_0, layer_20_head_3, layer_20_head_4, layer_20_head_5, layer_20_head_7, layer_20_head_10, layer_20_head_17, layer_20_head_19, layer_20_head_22, layer_21_head_1, layer_21_head_3, layer_21_head_4, layer_21_head_10, layer_21_head_12, layer_21_head_13, layer_21_head_16, layer_21_head_19, layer_21_head_20, layer_21_head_22, layer_21_head_24, layer_22_head_4, layer_22_head_9, layer_22_head_11, layer_22_head_13, layer_22_head_15, layer_22_head_18, layer_22_head_20, layer_22_head_21, layer_22_head_22, layer_23_head_0, layer_23_head_1, layer_23_head_5, layer_23_head_8, layer_23_head_10, layer_23_head_11, layer_23_head_14, layer_23_head_16, layer_23_head_18, layer_23_head_19, layer_23_head_20, layer_23_head_23, layer_23_head_24, layer_24_head_1, layer_24_head_2, layer_24_head_4, layer_24_head_5, layer_24_head_7, layer_24_head_8, layer_24_head_9, layer_24_head_10, layer_24_head_12, layer_24_head_13, layer_24_head_16, layer_24_head_17, layer_24_head_18, layer_24_head_22, layer_24_head_23, layer_24_head_24, layer_25_head_2, layer_25_head_3, layer_25_head_4, layer_25_head_8, layer_25_head_9, layer_25_head_10, layer_25_head_15, layer_25_head_16, layer_25_head_17, layer_25_head_18, layer_25_head_19, layer_25_head_22, layer_25_head_23, layer_26_head_0, layer_26_head_2, layer_26_head_3, layer_26_head_4, layer_26_head_5, layer_26_head_7, layer_26_head_8, layer_26_head_10, layer_26_head_13, layer_26_head_15, layer_26_head_16, layer_26_head_17, layer_26_head_18, layer_26_head_19, layer_26_head_20, layer_26_head_21, layer_26_head_22, layer_26_head_23, layer_27_head_1, layer_27_head_3, layer_27_head_4, layer_27_head_5, layer_27_head_7, layer_27_head_8, layer_27_head_10, layer_27_head_11, layer_27_head_12, layer_27_head_13, layer_27_head_14, layer_27_head_15, layer_27_head_19, layer_27_head_20, layer_27_head_22, layer_27_head_23, layer_28_head_0, layer_28_head_1, layer_28_head_2, layer_28_head_3, layer_28_head_4, layer_28_head_6, layer_28_head_8, layer_28_head_11, layer_28_head_13, layer_28_head_15, layer_28_head_16, layer_28_head_18, layer_28_head_19, layer_28_head_21, layer_28_head_24, layer_29_head_0, layer_29_head_3, layer_29_head_5, layer_29_head_7, layer_29_head_8, layer_29_head_9, layer_29_head_10, layer_29_head_11, layer_29_head_12, layer_29_head_14, layer_29_head_15, layer_29_head_16, layer_29_head_18, layer_29_head_19, layer_29_head_20, layer_29_head_23, layer_29_head_24, layer_30_head_0, layer_30_head_1, layer_30_head_3, layer_30_head_4, layer_30_head_8, layer_30_head_9, layer_30_head_13, layer_30_head_14, layer_30_head_15, layer_30_head_16, layer_30_head_17, layer_30_head_18, layer_30_head_19, layer_30_head_21, layer_30_head_23, layer_30_head_24, layer_31_head_0, layer_31_head_1, layer_31_head_2, layer_31_head_3, layer_31_head_4, layer_31_head_5, layer_31_head_7, layer_31_head_8, layer_31_head_9, layer_31_head_11, layer_31_head_12, layer_31_head_13, layer_31_head_14, layer_31_head_15, layer_31_head_16, layer_31_head_17, layer_31_head_18, layer_31_head_19, layer_31_head_20, layer_31_head_22, layer_31_head_23, layer_32_head_0, layer_32_head_1, layer_32_head_2, layer_32_head_3, layer_32_head_4, layer_32_head_6, layer_32_head_7, layer_32_head_8, layer_32_head_9, layer_32_head_11, layer_32_head_12, layer_32_head_14, layer_32_head_15, layer_32_head_18, layer_32_head_19, layer_32_head_20, layer_33_head_0, layer_33_head_1, layer_33_head_2, layer_33_head_3, layer_33_head_5, layer_33_head_6, layer_33_head_7, layer_33_head_8, layer_33_head_9, layer_33_head_10, layer_33_head_11, layer_33_head_12, layer_33_head_13, layer_33_head_16, layer_33_head_18, layer_33_head_19, layer_33_head_20, layer_33_head_21, layer_33_head_23, layer_34_head_0, layer_34_head_2, layer_34_head_4, layer_34_head_5, layer_34_head_6, layer_34_head_7, layer_34_head_8, layer_34_head_9, layer_34_head_10, layer_34_head_13, layer_34_head_15, layer_34_head_16, layer_34_head_17, layer_34_head_18, layer_34_head_19, layer_34_head_20, layer_34_head_21, layer_34_head_23, layer_34_head_24, layer_35_head_0, layer_35_head_1, layer_35_head_3, layer_35_head_4, layer_35_head_5, layer_35_head_6, layer_35_head_7, layer_35_head_9, layer_35_head_10, layer_35_head_11, layer_35_head_12, layer_35_head_13, layer_35_head_14, layer_35_head_15, layer_35_head_16, layer_35_head_17, layer_35_head_19, layer_35_head_21, layer_35_head_22, layer_35_head_23, layer_35_head_24, layer_36_head_0, layer_36_head_2, layer_36_head_4, layer_36_head_6, layer_36_head_9, layer_36_head_11, layer_36_head_12, layer_36_head_13, layer_36_head_14, layer_36_head_15, layer_36_head_16, layer_36_head_17, layer_36_head_19, layer_36_head_21, layer_36_head_24, layer_37_head_0, layer_37_head_1, layer_37_head_3, layer_37_head_4, layer_37_head_5, layer_37_head_6, layer_37_head_7, layer_37_head_8, layer_37_head_9, layer_37_head_10, layer_37_head_12, layer_37_head_13, layer_37_head_15, layer_37_head_19, layer_37_head_21, layer_37_head_23, layer_37_head_24, layer_38_head_0, layer_38_head_2, layer_38_head_3, layer_38_head_4, layer_38_head_5, layer_38_head_8, layer_38_head_9, layer_38_head_10, layer_38_head_11, layer_38_head_12, layer_38_head_14, layer_38_head_16, layer_38_head_17, layer_38_head_18, layer_38_head_19, layer_38_head_20, layer_38_head_22, layer_38_head_23, layer_39_head_0, layer_39_head_2, layer_39_head_3, layer_39_head_4, layer_39_head_5, layer_39_head_6, layer_39_head_10, layer_39_head_14, layer_39_head_15, layer_39_head_16, layer_39_head_19, layer_39_head_20, layer_39_head_21, layer_39_head_22, layer_39_head_23, layer_39_head_24, layer_40_head_0, layer_40_head_1, layer_40_head_2, layer_40_head_5, layer_40_head_6, layer_40_head_7, layer_40_head_8, layer_40_head_9, layer_40_head_10, layer_40_head_13, layer_40_head_14, layer_40_head_15, layer_40_head_17, layer_40_head_18, layer_40_head_20, layer_40_head_21, layer_40_head_22, layer_40_head_24, layer_41_head_1, layer_41_head_4, layer_41_head_5, layer_41_head_6, layer_41_head_7, layer_41_head_8, layer_41_head_9, layer_41_head_10, layer_41_head_11, layer_41_head_12, layer_41_head_14, layer_41_head_15, layer_41_head_17, layer_41_head_19, layer_41_head_21, layer_41_head_24, layer_42_head_0, layer_42_head_1, layer_42_head_2, layer_42_head_4, layer_42_head_7, layer_42_head_9, layer_42_head_15, layer_42_head_16, layer_42_head_17, layer_42_head_18, layer_42_head_21, layer_42_head_23, layer_42_head_24, layer_43_head_0, layer_43_head_2, layer_43_head_3, layer_43_head_5, layer_43_head_8, layer_43_head_9, layer_43_head_10, layer_43_head_12, layer_43_head_14, layer_43_head_15, layer_43_head_16, layer_43_head_17, layer_43_head_20, layer_43_head_24, layer_44_head_3, layer_44_head_4, layer_44_head_5, layer_44_head_8, layer_44_head_11, layer_44_head_19, layer_44_head_22, layer_45_head_3, layer_45_head_4, layer_45_head_7, layer_45_head_8, layer_45_head_12, layer_45_head_17, layer_45_head_18, layer_45_head_19, layer_45_head_23, layer_45_head_24, layer_46_head_1, layer_46_head_3, layer_46_head_8, layer_46_head_11, layer_46_head_14, layer_46_head_18, layer_46_head_19, layer_46_head_20, layer_47_head_5, layer_47_head_9, layer_47_head_10, layer_47_head_11, layer_47_head_13, layer_47_head_17, layer_47_head_18, layer_47_head_22, layer_47_head_23
+  Total source tokens: 32382
+  Common sources: 162
+  Common pairs: 197
+  Top common sources: [('-', 40), ('a', 47), (',', 34), ('The', 41), ('(', 40)]
+  Top common pairs: [('VW-><|endoftext|>', 2), ('Bab->Tony', 2), ('Aunt-><|endoftext|>', 2)]
+
+Cluster 113 (2 heads):
+  Heads: layer_4_head_13, layer_5_head_18
+  Total source tokens: 348
+  Common sources: 48
+  Common pairs: 195
+  Top common sources: [(',', 2), ('.', 2), ("'),", 2), ('person', 2), (':', 2)]
+  Top common pairs: [('in->rial', 2), ('ations->Publication', 2), ('ially->coding', 2)]
+
+Cluster 191 (4 heads):
+  Heads: layer_14_head_18, layer_15_head_20, layer_24_head_15, layer_7_head_16
+  Total source tokens: 563
+  Common sources: 101
+  Common pairs: 159
+  Top common sources: [('During', 4), ('If', 4), ('While', 4), ('if', 4), ('Could', 3)]
+  Top common pairs: [('Although->>,', 3), ('when->?,', 2), ('where->?,', 2)]
+
+Cluster 277 (6 heads):
+  Heads: layer_12_head_21, layer_15_head_19, layer_14_head_12, layer_11_head_2, layer_16_head_5, layer_13_head_20
+  Total source tokens: 721
+  Common sources: 170
+  Common pairs: 196
+  Top common sources: [('�', 2), ('カ', 6), ('484', 6), ('\\', 3), ('き', 6)]
+  Top common pairs: [('>->yright', 6), ('---->️', 5), ('␣Âł->ERN', 6)]
+
+Cluster 438 (3 heads):
+  Heads: layer_23_head_2, layer_20_head_23, layer_17_head_13
+  Total source tokens: 560
+  Common sources: 34
+  Common pairs: 198
+  Top common sources: [('person', 3), ('intoler', 3), ('or', 3), ('etc', 3), ('unre', 2)]
+  Top common pairs: [('TB->).[', 3), ('eccentric->[…]', 3), ('IDs->).[', 3)]
+
+Cluster 499 (2 heads):
+  Heads: layer_25_head_1, layer_19_head_24
+  Total source tokens: 325
+  Common sources: 74
+  Common pairs: 198
+  Top common sources: [('outdated', 2), ('lack', 2), ('pointless', 2), ('desperation', 2), ('inappropriately', 2)]
+  Top common pairs: [('failing->Worse', 2), ('incapable->Worse', 2), ('fraudulent->sabotage', 2)]
+
+Cluster 548 (6 heads):
+  Heads: layer_21_head_23, layer_22_head_6, layer_26_head_14, layer_32_head_13, layer_23_head_22, layer_39_head_9
+  Total source tokens: 760
+  Common sources: 169
+  Common pairs: 180
+  Top common sources: [('164', 4), ('154', 5), ('136', 5), ('142', 3), ('126', 5)]
+  Top common pairs: [('114->phthal', 4), ('iPad->シャ', 6), ('NW->シャ', 5)]
+
+Cluster 760 (4 heads):
+  Heads: layer_30_head_10, layer_30_head_20, layer_37_head_14, layer_31_head_24
+  Total source tokens: 712
+  Common sources: 76
+  Common pairs: 198
+  Top common sources: [('utilizing', 3), ('utilize', 3), ('utilizes', 3), ('folks', 3), ('victimized', 3)]
+  Top common pairs: [('alternate->(£', 2), ('aforementioned->‑', 2), ('iteration->‑', 2)]
+
+Cluster 864 (2 heads):
+  Heads: layer_34_head_14, layer_38_head_24
+  Total source tokens: 384
+  Common sources: 16
+  Common pairs: 128
+  Top common sources: [('optimistic', 2), ('aluminum', 2), ('exhausted', 2), ('elbow', 2), ('acquaintance', 2)]
+  Top common pairs: [('ind->An', 2), ('eff->An', 2), ('el->An', 2)]
+
+
+Cross-Cluster Patterns:
+----------------------------------------
+
+Source tokens in multiple clusters:
+  'Tab' appears in clusters: [7]
+  'expensive' appears in clusters: [7]
+  'multiplayer' appears in clusters: [7]
+  'organizing' appears in clusters: [7]
+  '7000' appears in clusters: [7]
+  'which' appears in clusters: [7]
+  'require' appears in clusters: [7]
+  'standby' appears in clusters: [7]
+  '>"' appears in clusters: [7, 277]
+  'therapeutic' appears in clusters: [7]
+  ')),' appears in clusters: [7, 113]
+  '2016' appears in clusters: [7, 277]
+  'andestine' appears in clusters: [7]
+  'Bog' appears in clusters: [7]
+  'Nick' appears in clusters: [7]
+  'Ey' appears in clusters: [7]
+  '1962' appears in clusters: [7]
+  'midday' appears in clusters: [7]
+  'ynchronous' appears in clusters: [7]
+  'intendo' appears in clusters: [7]
+  'naval' appears in clusters: [7]
+  'ラン' appears in clusters: [7]
+  'Sydney' appears in clusters: [7]
+  '172' appears in clusters: [7]
+  'z' appears in clusters: [7]
+  'Bert' appears in clusters: [7]
+  'Bad' appears in clusters: [7]
+  '2600' appears in clusters: [7]
+  'り' appears in clusters: [7]
+  'organize' appears in clusters: [7]
+  'Indonesian' appears in clusters: [7]
+  'Antonio' appears in clusters: [7]
+  'protocols' appears in clusters: [7]
+  'Bab' appears in clusters: [7]
+  'Rub' appears in clusters: [7]
+  '202' appears in clusters: [7]
+  'Hawaiian' appears in clusters: [7]
+  'adeon' appears in clusters: [7]
+  '00200000' appears in clusters: [7]
+  'Cups' appears in clusters: [7]
+  'OB' appears in clusters: [7]
+  '&&' appears in clusters: [7]
+  'requesting' appears in clusters: [7]
+  'Bil' appears in clusters: [7]
+  'async' appears in clusters: [7]
+  'EV' appears in clusters: [7]
+  'inside' appears in clusters: [7]
+  'Australian' appears in clusters: [7]
+  'Maharashtra' appears in clusters: [7]
+  '();' appears in clusters: [7]
